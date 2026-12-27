@@ -6,6 +6,7 @@ assert.equal(check('2027-06-29','2027-07-20',['2027-06','2027-07']),true)
 assert.equal(check('2027-06-29','2027-08-20',['2027-06','2027-08']),false)
 assert.equal(check('2027-12-29','2028-01-03',['2027-12','2028-01']),true)
 assert.equal(check('2027-12-29','2028-01-03',['2027-12','2027-01']),false)
+assert.equal(check('2035-12-31','2036-01-03',['2035-12','2036-01']),true)
 let p={periods:[['2027-01-03','2027-01-07'],['2027-03-01','2027-03-04']]}
 assert.equal(matchingSessions(p,new Set(['2027-03']),'2027-01-20').length,1)
 assert.equal(matchingSessions(p,new Set(['2027-01']),'2027-01-20').length,0)

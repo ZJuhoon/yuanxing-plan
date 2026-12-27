@@ -10,7 +10,7 @@ let level=''
 const months=new Set()
 const today=()=>stamp(Date.now()).slice(0,10)
 const thisYear=Number(today().slice(0,4))
-for(let y=thisYear;y<=thisYear+3;y++)$('year').add(new Option(y+' 年',y))
+for(let y=thisYear;y<=thisYear+10;y++)$('year').add(new Option(y+' 年',y))
 $('year').value=Number(today().slice(5,7))>=10?thisYear+1:thisYear
 function drawTime(){
  const y=$('year').value
