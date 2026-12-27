@@ -29,6 +29,12 @@ jobs:
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.PLAN }}
         run: python enrich.py
+      - name: Search and cross-check participant reviews
+        continue-on-error: true
+        timeout-minutes: 9
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.PLAN }}
+        run: python reviews.py
       - run: python update.py
       - run: node --check site/app.js && node --check site/data.js && node --check site/discoveries.js
       - run: node test_time.cjs
@@ -36,7 +42,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data.js site/discoveries.js
+          git add site/data.js site/discoveries.js review-data.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh official programme updates"
             git push

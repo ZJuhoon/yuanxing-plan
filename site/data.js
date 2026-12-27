@@ -1,4 +1,5 @@
 window.CATALOG = {
+  "reviewReport": {},
   "run": "2026-12-27T18:37+08:00",
   "projects": [
     {
@@ -48,7 +49,8 @@ window.CATALOG = {
           "when": "2024 年 · 第 11 届",
           "source": "Medium · 个人分享",
           "url": "https://medium.com/@oliviachenxu/the-11th-heidelberg-laureate-forum-f74f83e634c7",
-          "summary": "她喜欢连续几天和同一批人相处的安排，交流逐渐从简单寒暄转向深入讨论。印象最深的一次谈话发生在去晚餐的巴士上。"
+          "summary": "她喜欢连续几天和同一批人相处的安排，交流逐渐从简单寒暄转向深入讨论。印象最深的一次谈话发生在去晚餐的巴士上。",
+          "tone": "好评"
         }
       ]
     },
@@ -225,14 +227,16 @@ window.CATALOG = {
           "when": "2020 年 · 巴哈马",
           "source": "Medium · 个人分享",
           "url": "https://medium.com/@trishofthetrade/disaster-relief-volunteering-in-the-bahamas-926d301a993c",
-          "summary": "她住在有蚊帐和上下铺的帐篷式营房，使用移动厕所，晚上九点熄灯。晚饭后大家一起聊天、玩游戏。这些条件仅对应当时的马什港营地。"
+          "summary": "她住在有蚊帐和上下铺的帐篷式营房，使用移动厕所，晚上九点熄灯。晚饭后大家一起聊天、玩游戏。这些条件仅对应当时的马什港营地。",
+          "tone": "体验记录"
         },
         {
           "author": "Brian Paes-Braga",
           "when": "墨西哥瓦哈卡 · 2019 年发文",
           "source": "Medium · 个人分享",
           "url": "https://medium.com/@brianpaesbraga/earthquake-relief-working-with-all-hands-and-hearts-to-help-rebuild-oaxaca-mexico-371fe322a2d2",
-          "summary": "他参与当地学校重建，觉得现场劳动很辛苦。工程完成后亲自见到孩子们回到新教室的喜悦，让他觉得付出值得。"
+          "summary": "他参与当地学校重建，觉得现场劳动很辛苦。工程完成后亲自见到孩子们回到新教室的喜悦，让他觉得付出值得。",
+          "tone": "体验记录"
         }
       ]
     },
@@ -606,7 +610,8 @@ window.CATALOG = {
           "when": "2020 年 · 特殊线上届",
           "source": "Medium · 个人分享",
           "url": "https://sherrychn.medium.com/uniqlo-2020-gmp-program-7adbaf2ee54",
-          "summary": "这一届取消了东京行程，改成连续半年每月线上交流。她认为与不同国家的同学碰撞想法、了解管理者如何决策很有价值。这篇不涉及东京现场食宿。"
+          "summary": "这一届取消了东京行程，改成连续半年每月线上交流。她认为与不同国家的同学碰撞想法、了解管理者如何决策很有价值。这篇不涉及东京现场食宿。",
+          "tone": "好评"
         }
       ]
     },
@@ -939,7 +944,8 @@ window.CATALOG = {
           "when": "2017 年发文",
           "source": "Medium · 个人分享",
           "url": "https://medium.com/@muyiwacaleb/my-first-icann-fellowship-experience-e01fd540ef33",
-          "summary": "会前导师组织线上讨论并提供预习资料。初到几十人的会场时他仍然紧张，工作人员热情接待让他很快放松下来。"
+          "summary": "会前导师组织线上讨论并提供预习资料。初到几十人的会场时他仍然紧张，工作人员热情接待让他很快放松下来。",
+          "tone": "好评"
         }
       ]
     },
@@ -988,7 +994,8 @@ window.CATALOG = {
           "when": "2026 年 · ICANN87 巴厘岛",
           "source": "Medium · 个人分享",
           "url": "https://medium.com/@anujagyawali000/my-nextgen-icann87-experience-in-bali-indonesia-c49fbfeffec8",
-          "summary": "初听专家讨论时信息量很大，有些内容跟不上。她发现新人可以先记下陌生概念，会后自学，再带着具体问题请教讲者。"
+          "summary": "初听专家讨论时信息量很大，有些内容跟不上。她发现新人可以先记下陌生概念，会后自学，再带着具体问题请教讲者。",
+          "tone": "体验记录"
         }
       ]
     },
@@ -1350,7 +1357,8 @@ window.CATALOG = {
           "when": "2019 年 · openlab",
           "source": "Medium · 个人分享",
           "url": "https://okjuan.medium.com/insider-the-cern-openlab-summer-program-5e8d5a4abc12",
-          "summary": "他把这段暑期经历列为个人难忘的体验。给后来者的建议是先看历年项目短讲，再用具体的技术案例说明自己能完成哪些任务。"
+          "summary": "他把这段暑期经历列为个人难忘的体验。给后来者的建议是先看历年项目短讲，再用具体的技术案例说明自己能完成哪些任务。",
+          "tone": "好评"
         }
       ]
     },
@@ -1492,7 +1500,8 @@ window.CATALOG = {
           "when": "特林冬季场 · 未注明年份",
           "source": "Bergwaldprojekt · 主办方访谈",
           "url": "https://www.bergwaldprojekt.ch/en/paolina-zanatta",
-          "summary": "她当时还在读书，几乎没有园艺或林业经验。第一次用手工工具伐树让她印象很深，和不同年龄的队友互相学习也是一大收获。"
+          "summary": "她当时还在读书，几乎没有园艺或林业经验。第一次用手工工具伐树让她印象很深，和不同年龄的队友互相学习也是一大收获。",
+          "tone": "好评"
         }
       ]
     },
@@ -1985,14 +1994,16 @@ window.CATALOG = {
           "when": "2017 年 · 京都大学",
           "source": "Amgen Scholars · 主办方访谈",
           "url": "https://amgenscholars.com/alumni-profile-nguyen-thu-trang/",
-          "summary": "她觉得八周内和不同文化、学科背景的同伴交流收获很大，同时全日制实验室工作的强度也超出了她过去的经验。"
+          "summary": "她觉得八周内和不同文化、学科背景的同伴交流收获很大，同时全日制实验室工作的强度也超出了她过去的经验。",
+          "tone": "好评"
         },
         {
           "author": "Hiroki Fukuda",
           "when": "2017 年 · 京都大学本校生",
           "source": "Amgen Scholars · 主办方访谈",
           "url": "https://amgenscholars.com/alumni-profile-hiroki-fukuda/",
-          "summary": "研究遇到难题时，实验室成员会和他一起讨论解决办法。国际同学的加入也让他看到了校外合作的可能。"
+          "summary": "研究遇到难题时，实验室成员会和他一起讨论解决办法。国际同学的加入也让他看到了校外合作的可能。",
+          "tone": "好评"
         }
       ]
     },
@@ -2169,7 +2180,8 @@ window.CATALOG = {
           "when": "2026 年发布 · 阿尔托大学",
           "source": "阿尔托大学 · 校方访谈",
           "url": "https://www.aalto.fi/en/news/chinonyelum-igwes-contribution-to-the-frontier-of-medical-ai",
-          "summary": "她刚结束密集考试就抵达芬兰，提前收到入职文件和清晰的流程说明，让她能从容适应新的实验室节奏。"
+          "summary": "她刚结束密集考试就抵达芬兰，提前收到入职文件和清晰的流程说明，让她能从容适应新的实验室节奏。",
+          "tone": "好评"
         }
       ]
     },

@@ -96,6 +96,11 @@ def scan(p,old,texts):
     return out
 def main():
     projects=json.loads((base/'projects.json').read_text(encoding='utf-8-sig'))
+    reviews=base/'review-data.json'
+    archive=json.loads(reviews.read_text('utf8')) if reviews.exists() else {}
+    for project in projects:
+        extra=archive.get('items',{}).get(project['id'],[])
+        if extra:project['reviews']=extra+project.get('reviews',[])
     assert len(set(p['id'] for p in projects))==len(projects)>0
     for p in projects:
         assert all(p.get(k) for k in 'title place age eligibility cover extra tip urls'.split())
@@ -113,6 +118,6 @@ def main():
         logs={u:v for p in projects for u,v in scan(p,logs,texts).items()}
         print('Sources reached:',sum(bool(t) for t in texts.values()),'/',len(urls))
         print('Parsed deadlines:',[v['deadline'] for v in logs.values() if v.get('deadline')])
-    obj={'run':old.get('run','') if '--build' in sys.argv else now,'projects':projects,'logs':logs}
+    obj={'reviewReport':archive.get('report',{}),'run':old.get('run','') if '--build' in sys.argv else now,'projects':projects,'logs':logs}
     dst.write_text(prefix+json.dumps(obj,ensure_ascii=False,indent=2).replace('<',r'\u003c')+'\n',encoding='utf8')
 if __name__=='__main__':main()

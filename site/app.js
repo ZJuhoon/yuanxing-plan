@@ -121,7 +121,9 @@ for(const field of ['place','kind','aid']){
  for(const v of new Set(values))$(field).add(new Option(v,v))
 }
 const warn=p=>p.changed?'官网内容变化，待核实':p.failed?'部分官网未读到':''
+$('reviewTone').onchange=render
 function matches(p){
+ if($('reviewTone').value&&!p.reviews?.some(r=>r.tone===$('reviewTone').value))return false
  if(months.size&&(p.late||p.future||(!matchingSessions(p,months,today()).length&&!($('flex').checked&&canArrange(p,months)))))return false
  if(quick.has('returnBoard')&&(p.late||p.future))return false
  if([...quick].some(k=>k==='noFee'?p.fee||p.id==='oist':!p[k]))return false
@@ -154,6 +156,13 @@ function render(){
  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)))
  const isNews=mode==='news'
  $('filters').hidden=$('intro').hidden=isNews||['fresh','web'].includes(mode)
+ const rpt=window.CATALOG.reviewReport||{}
+ const report=$('reviewReport')
+ report.hidden=!rpt.day
+ if(rpt.day){
+   const titles=projects.filter(p=>rpt.projects.includes(p.id)).map(p=>p.title).join('、')
+   report.textContent='评价巡检 · '+rpt.day+'　搜索成功 '+rpt.searched+'/'+rpt.attempts+' 次，送核 '+rpt.read+' 篇，新增 '+rpt.added+' 条。'+(rpt.errors?'部分复核失败。':'')+'本轮项目包括'+titles+'。'
+ }
  $('freshLink').textContent='每日发现 · '+D.items.filter(i=>!expiry(i)).length+' 条线索'
  document.querySelectorAll('[data-quick]').forEach(b=>b.setAttribute('aria-pressed',String(quick.has(b.dataset.quick))))
  $('feed').hidden=mode!=='fresh'
@@ -191,8 +200,14 @@ function reviewsHTML(p){
  const body='参与年份和地点：\n实际自付及资助到账情况：\n最有收获的部分：\n遇到的困难和给后来者的建议：\n公开来源链接（如有）：\n\n请只分享亲历，不要公开证件、联系方式或其他人的隐私。'
  const submit=repo+'/new?'+new URLSearchParams({title,body})
  const list=repo+'?q='+encodeURIComponent('is:issue in:title "'+key+'"')
- const entries=rows.map(r=>'<article><strong>'+escapeText(r.author)+'</strong><small>'+escapeText(r.when)+'</small><p>'+escapeText(r.summary)+'</p><a href="'+escapeText(r.url)+'" target="_blank" rel="noopener noreferrer">来源 · '+escapeText(r.source)+' ↗</a></article>').join('')
- return '<section id="reviews" tabindex="-1"><h3>往届参与者评价 · '+rows.length+'</h3><p class="muted">'+(rows.length?'以下为个人经历的中文摘要。不同届次、营地与资助条件可能不同。':'暂未找到可核实的亲历评价。')+'</p>'+entries+
+ const labels=['好评','差评','褒贬并存','体验记录']
+ const select=rows.some(r=>r.tone===$('reviewTone').value)?$('reviewTone').value:'全部'
+ const controls=rows.length?'<div class="reviewTabs">'+['全部',...labels].map(t=>{
+   const count=t==='全部'?rows.length:rows.filter(r=>r.tone===t).length
+   return '<button type="button" data-tone="'+t+'" aria-pressed="'+(t===select)+'" '+(count?'':'disabled')+'>'+t+' '+count+'</button>'
+ }).join('')+'</div>':''
+ const entries=rows.map(r=>'<article data-sentiment="'+escapeText(r.tone)+'" '+(select!=='全部'&&r.tone!==select?'hidden':'')+'><b class="tone">'+escapeText(r.tone)+'</b><strong>'+escapeText(r.author)+'</strong><small>'+escapeText(r.when)+' · '+(r.checked?'自动核对 '+escapeText(r.checked):'人工整理')+'</small><p>'+escapeText(r.summary)+'</p><a href="'+escapeText(r.url)+'" target="_blank" rel="noopener noreferrer">来源 · '+escapeText(r.source)+' ↗</a></article>').join('')
+ return '<section id="reviews" tabindex="-1"><h3>往届参与者评价 · '+rows.length+'</h3><p class="muted">'+(rows.length?'以下为个人经历的中文摘要。不同届次、营地与资助条件可能不同。':'暂未找到可核实的亲历评价。')+'</p>'+controls+(rows.length?'<small>自动核对依据搜索返回的原文与署名，不能独立证明身份。零条表示尚未收录。</small>':'')+entries+
  '<div class="contribute"><strong>你参加过这个项目吗？</strong><p>登录 GitHub 后可公开投稿。请保留预填标题，勿附证件或联系方式。投稿经人工核实后才会收录。</p><a href="'+escapeText(submit)+'" target="_blank" rel="noopener noreferrer">分享我的经历 ↗</a><a href="'+escapeText(list)+'" target="_blank" rel="noopener noreferrer">查看社区投稿（未核实）↗</a></div></section>'
 }
 function details(p){
@@ -201,6 +216,7 @@ function details(p){
 }
 function reset(){
  quick.clear()
+ $('reviewTone').value=''
  for(const id of ['announced','freeOnly','within','world','three','recent','rt','ordinary'])$(id).checked=false
  $('order').selectedIndex=$('feedKind').selectedIndex=0
  for(const id of ['age','q','kind','aid','place'])$(id).value=''
@@ -215,6 +231,11 @@ document.addEventListener('click',e=>{
  if(d.mode||b.id==='resetAll'){mode=d.mode||'all';if(b.id==='resetAll'){level='';clearTime()}reset();render();scrollTo(0,0)}
  if(b.id==='run'){mode='news';render();scrollTo(0,0)}
  if(b.id==='clear'){level='';clearTime();reset();render()}
+ if(d.tone){
+   dlg.querySelectorAll('[data-sentiment]').forEach(a=>a.hidden=d.tone!=='全部'&&a.dataset.sentiment!==d.tone)
+   dlg.querySelectorAll('[data-tone]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)))
+   return
+ }
  if(d.reviews){
    details(projects.find(p=>p.id===d.reviews))
    $('reviews').focus({preventScroll:true})

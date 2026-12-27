@@ -29,3 +29,13 @@
 #reviews a{color:#066352;font-size:14px;text-decoration:underline;text-underline-offset:3px}
 #reviews .contribute{padding:15px 0 8px;line-height:1.6}
 #reviews .contribute p,#reviews .muted{font-size:14px;color:#536961}
+.reviewTabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.reviewTabs button,.tone{font-size:13px;background:white;color:#155649;border:1px solid #bdd9d1;border-radius:12px;padding:5px 10px}
+.reviewTabs button[aria-pressed=true]{background:#075849;color:white}
+.reviewTabs button:disabled{opacity:.55;cursor:default}
+#reviews article[hidden]{display:none}
+#reviews [data-sentiment="差评"]{background:#fff1ea}
+#reviews [data-sentiment="差评"] .tone{color:#943610;border-color:#eecdbb}
+#reviews [data-sentiment="褒贬并存"]{background:#fff7e3}
+.tone{margin-right:8px}
+#reviewReport{font-size:13px;line-height:1.6;margin:9px 0}
