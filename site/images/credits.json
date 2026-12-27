@@ -1,0 +1,178 @@
+{
+  "alps.jpg": {
+    "alt": "林间小木屋和高山湖倒影",
+    "source": "Unsplash",
+    "author": null,
+    "url": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?fit=crop&w=960&h=600&auto=format&q=82",
+    "download": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?fit=crop&w=960&h=600&auto=format&q=82",
+    "license": "https://unsplash.com/license"
+  },
+  "backpack.jpg": {
+    "alt": "背包客在雪山谷地徒步",
+    "source": "Unsplash",
+    "author": null,
+    "url": "https://images.unsplash.com/photo-1551632811-561732d1e306?fit=crop&w=960&h=600&auto=format&q=82",
+    "download": "https://images.unsplash.com/photo-1551632811-561732d1e306?fit=crop&w=960&h=600&auto=format&q=82",
+    "license": "https://unsplash.com/license"
+  },
+  "books.jpg": {
+    "alt": "大学图书馆的书架与走道",
+    "source": "Pexels",
+    "author": "Zetong Li",
+    "url": "https://www.pexels.com/photo/view-of-rows-of-bookshelves-in-a-college-library-16689057/",
+    "download": "https://images.pexels.com/photos/16689057/pexels-photo-16689057.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "campus.jpg": {
+    "alt": "阳光下的牛津校园石楼与阶梯",
+    "source": "Pexels",
+    "author": "Hernan Berwart",
+    "url": "https://www.pexels.com/photo/historic-architecture-at-oxford-university-33778028/",
+    "download": "https://images.pexels.com/photos/33778028/pexels-photo-33778028.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "college.jpg": {
+    "alt": "剑桥圣约翰学院的桥与河岸建筑",
+    "source": "Pexels",
+    "author": "Jean-Luc Benazet",
+    "url": "https://www.pexels.com/photo/river-and-st-johns-college-in-cambridge-in-usa-19025312/",
+    "download": "https://images.pexels.com/photos/19025312/pexels-photo-19025312.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "creator.jpg": {
+    "alt": "夕阳下的创作者手持相机远眺山间",
+    "source": "Pexels",
+    "author": "Rachel Claire",
+    "url": "https://www.pexels.com/photo/man-standing-on-the-mountain-holding-a-camera-5864620/",
+    "download": "https://images.pexels.com/photos/5864620/pexels-photo-5864620.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "design.jpg": {
+    "alt": "用于团队头脑风暴的彩色便签",
+    "source": "Pexels",
+    "author": "Walls.io",
+    "url": "https://www.pexels.com/photo/sticky-notes-on-a-white-board-15505474/",
+    "download": "https://images.pexels.com/photos/15505474/pexels-photo-15505474.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "forest.jpg": {
+    "alt": "伙伴围坐在森林营地的篝火旁",
+    "source": "Unsplash",
+    "author": null,
+    "url": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?fit=crop&w=960&h=600&auto=format&q=82",
+    "download": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?fit=crop&w=960&h=600&auto=format&q=82",
+    "license": "https://unsplash.com/license"
+  },
+  "geneva.jpg": {
+    "alt": "瑞士日内瓦湖喷泉与湖畔群山",
+    "source": "Pexels",
+    "author": "Christopher Politano",
+    "url": "https://www.pexels.com/photo/fountain-and-city-on-shore-with-hill-behind-17190958/",
+    "download": "https://images.pexels.com/photos/17190958/pexels-photo-17190958.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "grad.jpg": {
+    "alt": "毕业生在校园草坪上抛帽",
+    "source": "Pexels",
+    "author": "clmcdk fejcn",
+    "url": "https://www.pexels.com/photo/joyful-graduation-celebration-outdoors-29229897/",
+    "download": "https://images.pexels.com/photos/29229897/pexels-photo-29229897.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "japan.jpg": {
+    "alt": "黄昏时分的京都街道与五重塔",
+    "source": "Unsplash",
+    "author": "BOONTOhh",
+    "url": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1050&q=82",
+    "download": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1050&q=82",
+    "license": "https://unsplash.com/license"
+  },
+  "lab.jpg": {
+    "alt": "实验室内的移液器与试管架",
+    "source": "Unsplash",
+    "author": null,
+    "url": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?fit=crop&w=960&h=600&auto=format&q=82",
+    "download": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?fit=crop&w=960&h=600&auto=format&q=82",
+    "license": "https://unsplash.com/license"
+  },
+  "lake.jpg": {
+    "alt": "群山环绕的湖面与木舟",
+    "source": "Unsplash",
+    "author": null,
+    "url": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?fit=crop&w=960&h=600&auto=format&q=82",
+    "download": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?fit=crop&w=960&h=600&auto=format&q=82",
+    "license": "https://unsplash.com/license"
+  },
+  "meeting.jpg": {
+    "alt": "科学课堂上小组成员对照板书讨论",
+    "source": "Pexels",
+    "author": "Mikhail Nilov",
+    "url": "https://www.pexels.com/photo/people-doing-work-presentation-7988209/",
+    "download": "https://images.pexels.com/photos/7988209/pexels-photo-7988209.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "office.jpg": {
+    "alt": "工作伙伴在桌前用电脑讨论项目",
+    "source": "Unsplash",
+    "author": null,
+    "url": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?fit=crop&w=960&h=600&auto=format&q=82",
+    "download": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?fit=crop&w=960&h=600&auto=format&q=82",
+    "license": "https://unsplash.com/license"
+  },
+  "oxford.jpg": {
+    "alt": "牛津大学拉德克利夫图书馆外景",
+    "source": "Pexels",
+    "author": "Sergei Gussev",
+    "url": "https://www.pexels.com/photo/radcliffe-camera-in-oxford-england-38017224/",
+    "download": "https://images.pexels.com/photos/38017224/pexels-photo-38017224.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "singapore.jpg": {
+    "alt": "新加坡滨海湾的城市天际线",
+    "source": "Pexels",
+    "author": "Arian Fernandez",
+    "url": "https://www.pexels.com/photo/skyline-of-singapore-with-iconic-marina-bay-buildings-37182562/",
+    "download": "https://images.pexels.com/photos/37182562/pexels-photo-37182562.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "students.jpg": {
+    "alt": "在大学阶梯教室中听讲的学生",
+    "source": "Pexels",
+    "author": "Yusuf Çelik",
+    "url": "https://www.pexels.com/photo/diverse-university-lecture-hall-audience-31367498/",
+    "download": "https://images.pexels.com/photos/31367498/pexels-photo-31367498.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "team.jpg": {
+    "alt": "面对山景缆车站并肩而坐的青年",
+    "source": "Unsplash",
+    "author": "Duy Pham",
+    "url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?fit=crop&w=960&h=600&auto=format&q=82",
+    "download": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?fit=crop&w=960&h=600&auto=format&q=82",
+    "license": "https://unsplash.com/license"
+  },
+  "venice.jpg": {
+    "alt": "威尼斯大运河与教堂穹顶",
+    "source": "Unsplash",
+    "author": null,
+    "url": "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?fit=crop&w=960&h=600&auto=format&q=82",
+    "download": "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?fit=crop&w=960&h=600&auto=format&q=82",
+    "license": "https://unsplash.com/license"
+  },
+  "volunteer.jpg": {
+    "alt": "参加公园清洁的志愿者团队",
+    "source": "Pexels",
+    "author": "Vitaly Gariev",
+    "url": "https://www.pexels.com/photo/group-of-volunteers-cleaning-park-together-36713507/",
+    "download": "https://images.pexels.com/photos/36713507/pexels-photo-36713507.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  },
+  "yale.jpg": {
+    "alt": "耶鲁大学校园中的建筑与草坪",
+    "source": "Pexels",
+    "author": "Line Knipst",
+    "url": "https://www.pexels.com/photo/the-yale-university-building-new-haven-usa-18668992/",
+    "download": "https://images.pexels.com/photos/18668992/pexels-photo-18668992.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=600",
+    "license": "https://www.pexels.com/license/"
+  }
+}

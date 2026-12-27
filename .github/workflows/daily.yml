@@ -1,0 +1,58 @@
+name: Daily updates and Pages
+on:
+  schedule:
+    - cron: '23 22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: horizon-pages
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -q
+      - run: python discover.py
+      - name: Optional DeepSeek summaries
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python enrich.py
+      - run: python update.py
+      - run: node --check site/app.js && node --check site/data.js && node --check site/discoveries.js
+      - run: node test_time.cjs
+      - name: Save history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data.js site/discoveries.js
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh official programme updates"
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+  publish:
+    needs: refresh
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
