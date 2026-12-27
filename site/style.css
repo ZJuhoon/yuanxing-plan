@@ -39,3 +39,37 @@
 #reviews [data-sentiment="褒贬并存"]{background:#fff7e3}
 .tone{margin-right:8px}
 #reviewReport{font-size:13px;line-height:1.6;margin:9px 0}
+
+/* 专业匹配 */
+#majorPanel{border-bottom:1px solid #dfede7;margin-bottom:15px;padding-bottom:14px}
+.majorRow,#majorQuick{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.majorRow strong{margin-right:12px}
+#majorPicker{position:relative;width:255px;max-width:100%;margin:0;padding:0}
+#majorName{display:flex;justify-content:space-between;align-items:center;gap:8px;border:1px solid #8dc9b8;background:#f3fbf7;border-radius:10px;padding:7px 13px;cursor:pointer;color:#065943;font-weight:600;list-style:none}
+#majorName::-webkit-details-marker{display:none}
+#majorName:after{content:"";border:solid currentColor;border-width:0 2px 2px 0;padding:3px;transform:rotate(45deg);margin:-3px 4px 0 0}
+#majorPicker[open] summary:after{transform:rotate(225deg);margin-top:4px}
+.majorMenu{position:absolute;z-index:30;left:0;top:calc(100% + 7px);width:min(650px,75vw);border:1px solid #afd7cb;background:white;padding:14px;border-radius:15px;box-shadow:0 14px 44px #123c3326}
+#majorQuery{width:100%;border:1px solid #a9cabe;background:#fafdfc;padding:9px 12px;border-radius:9px;outline-color:#008169}
+#majorList{max-height:min(350px,42vh);overflow:auto;overscroll-behavior:contain}
+#majorList div{margin:10px 0}
+#majorList b{display:block;margin:6px;color:#537069;font-size:14px}
+#majorQuick button,#majorList button{border-radius:8px;background:#f1f6f4;padding:6px 11px;font-size:15px}
+#majorList button{margin:3px}
+#majorList button[aria-pressed=true],#majorList button:hover,#majorQuick button:hover{background:#007b60;color:white}
+#majorClear{color:#08755d;text-decoration:underline;text-underline-offset:4px;padding:5px 10px}
+#majorCount{margin-left:auto;color:#00654e;font-weight:600}
+#majorHelp{font-size:14px;color:#526b64;margin-top:10px}
+#majorHelp label{margin-right:12px}
+.fitReason{background:#e9f6f0;border-radius:10px;padding:10px 13px;margin:10px 0;color:#105d4b;font-size:15px;line-height:1.55}
+.fitReason strong{color:#00644c}
+.card .fitReason p,#detail .fitReason p{color:#214d42;margin:3px 0 0;font-size:15px;line-height:1.55}
+#majorPanel [hidden],#majorPanel[hidden]{display:none}
+@media(max-width:850px){
+ #majorPicker{width:100%}
+ .majorMenu{width:100%}
+ #majorQuick{gap:5px}
+ #majorQuick button{font-size:13px;padding:5px 8px}
+ #majorCount{font-size:14px}
+ #majorHelp span{display:block}
+}

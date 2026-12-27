@@ -126,7 +126,63 @@ for(const field of ['place','kind','aid']){
 }
 const warn=p=>p.changed?'官网内容变化，待核实':p.failed?'部分官网未读到':''
 $('reviewTone').onchange=render
+const fit=window.MajorFit
+let major=''
+const picker=$('majorPicker'),query=$('majorQuery')
+const usesMajor=()=>mode==='all'||mode==='saved'
+const recommendation=p=>major&&usesMajor()?fit.match(major,p.id):null
+function majorButton(name){
+ return '<button data-major="'+escapeText(name)+'" aria-pressed="'+(major===name)+'">'+escapeText(name)+'</button>'
+}
+function listMajors(){
+ const key=query.value.trim().toLowerCase()
+ $('majorList').innerHTML=fit.groups.map(({label,members})=>{
+  const hits=members.filter(name=>(label+' '+name).toLowerCase().includes(key))
+  return hits.length?'<div><b>'+label+'</b>'+hits.map(majorButton).join('')+'</div>':''
+ }).join('')||'<p>暂未收录这个专业，试试相近的学科名称。</p>'
+ $('majorList').scrollTop=0
+}
+function chooseMajor(name){
+ major=name
+ picker.open=false
+ query.value=''
+ $('majorName').textContent=name||'选择或搜索专业'
+ $('majorClear').hidden=!name
+ $('majorHelp').hidden=!name
+ $('majorQuick').hidden=!!name
+ if(!name)$('includeOpen').checked=false
+}
+$('majorQuick').innerHTML=['新闻学','视觉传达设计','计算机科学与技术','市场营销','英语'].map(majorButton).join('')
+picker.ontoggle=()=>{if(picker.open){query.value='';listMajors();query.focus({preventScroll:true})}}
+query.oninput=listMajors
+picker.onkeydown=e=>{
+ if(e.key==='Escape'){e.preventDefault();picker.open=false;$('majorName').focus()}
+ if(e.key==='Enter'&&e.target===query&&!e.isComposing)$('majorList').querySelector('button')?.click()
+}
+document.addEventListener('click',e=>{
+ if(!picker.contains(e.target))picker.open=false
+ const button=e.target.closest('[data-major],#majorClear')
+ if(!button)return
+ chooseMajor(button.dataset.major||'')
+ render()
+ $('majorName').focus({preventScroll:true})
+})
+$('includeOpen').onchange=render
+function fitText(p){
+ const m=recommendation(p)
+ if(!m)return ''
+ return '<div class="fitReason"><strong>'+m.label+' · '+escapeText(major)+'</strong><p>'+(m.topic?m.topic+'。':'')+m.task+'</p></div>'
+}
+function fitDetails(p){
+ const names=fit.majors(p.id)
+ if(!names.length&&!fit.open[p.id])return ''
+ return '<h3>专业匹配</h3>'+fitText(p)+'<p>'+(fit.open[p.id]||'可关注的专业：'+names.join('、'))+'</p><p class="muted">这些是实践方向建议，不能代替主办方的专业、学历和经历要求。</p>'
+}
 function matches(p){
+ if(major){
+  const m=recommendation(p)
+  if(!m||(m.rank===2&&!$('includeOpen').checked))return false
+ }
  if($('reviewTone').value&&!p.reviews?.some(r=>r.tone===$('reviewTone').value))return false
  if(months.size&&(p.late||p.future||(!matchingSessions(p,months,today()).length&&!($('flex').checked&&canArrange(p,months)))))return false
  if(quick.has('returnBoard')&&(p.late||p.future))return false
@@ -144,7 +200,7 @@ function audience(p){
 }
 function card(p){
  const on=saved.has(p.id),deadline=(p.localDate||p.end)?(p.id==='epfl'?'下轮 ':'')+fmt(p).slice(0,10)+' 截止':'查看申请条件'
- return '<article class="card"><img class="pic" alt="" src="images/'+p.photo+'.jpg"><span class="badge">'+p.kind+'</span><button class="save" data-save="'+p.id+'" aria-label="'+(on?'取消收藏':'收藏')+p.title+'" aria-pressed="'+on+'"><svg width="20" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="'+(on?'currentColor':'none')+'"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><div class="copy"><div class="muted">'+p.place+(p.duration?' · '+p.duration:'')+'</div><h3><button data-open="'+p.id+'">'+p.title+'</button></h3><p class="period">'+period(p)+'</p><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><p class="muted">'+(p.flight?'机票 · '+p.flight+'　住宿 · '+p.bed+'　用餐 · '+p.food:'资助 · '+p.aid)+'</p><div class="tags">'+(p.hasReviews?'<button class="reviewLink" data-reviews="'+p.id+'">往届评价 · '+p.reviews.length+'</button>':'')+'<span>'+p.aid+'</span>'+(p.fee?'<span class="warn">'+p.fee+'</span>':'')+(p.id==='oist'?'<span class="warn">有申请费</span>':'')+(warn(p)?'<span class="warn">'+warn(p)+'</span>':'')+'</div>'+(p.late?nextHTML(p):'')+'</div><div class="bottom"><strong class="'+(p.late?'expired':'')+'">'+p.phase+'</strong><span>'+deadline+'</span></div></article>'
+ return '<article class="card"><img class="pic" alt="" src="images/'+p.photo+'.jpg"><span class="badge">'+p.kind+'</span><button class="save" data-save="'+p.id+'" aria-label="'+(on?'取消收藏':'收藏')+p.title+'" aria-pressed="'+on+'"><svg width="20" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="'+(on?'currentColor':'none')+'"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><div class="copy"><div class="muted">'+p.place+(p.duration?' · '+p.duration:'')+'</div><h3><button data-open="'+p.id+'">'+p.title+'</button></h3>'+fitText(p)+'<p class="period">'+period(p)+'</p><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><p class="muted">'+(p.flight?'机票 · '+p.flight+'　住宿 · '+p.bed+'　用餐 · '+p.food:'资助 · '+p.aid)+'</p><div class="tags">'+(p.hasReviews?'<button class="reviewLink" data-reviews="'+p.id+'">往届评价 · '+p.reviews.length+'</button>':'')+'<span>'+p.aid+'</span>'+(p.fee?'<span class="warn">'+p.fee+'</span>':'')+(p.id==='oist'?'<span class="warn">有申请费</span>':'')+(warn(p)?'<span class="warn">'+warn(p)+'</span>':'')+'</div>'+(p.late?nextHTML(p):'')+'</div><div class="bottom"><strong class="'+(p.late?'expired':'')+'">'+p.phase+'</strong><span>'+deadline+'</span></div></article>'
 }
 function news(p){
  const r=sources(p)[0],last=sources(p).map(x=>x.changed||'').sort().pop()
@@ -154,6 +210,8 @@ function render(){
  document.querySelectorAll('[data-level]').forEach(b=>b.setAttribute('aria-pressed',String(level===b.dataset.level)))
  projects.forEach(refresh)
  $('availability').hidden=mode==='news'
+ $('majorPanel').hidden=!usesMajor()
+ $('majorCount').hidden=!major||!usesMajor()
  drawTime()
  $('summary').textContent=months.size?(mode==='fresh'?'仅显示自动识别出完整活动日期的线索，时间请再向主办方核实。':'仅匹配未来完整场次，自动排除已截止和往届。'):''
 
@@ -190,10 +248,15 @@ function render(){
    const n=rows.filter(p=>p.periods?.length).length
    $('summary').textContent+=' 日期符合 '+n+' 项'+(rows.length>n?'，另有 '+(rows.length-n)+' 项需联系确认。':'。')
  }
- $('heading').innerHTML=({all:level?level+'可关注':'本硕博海外项目',saved:'我的收藏',news:'更新动态'})[mode]+' <span>'+rows.length+'</span>'
+ if(major&&usesMajor()){
+   rows.sort((a,b)=>Number(a.late||a.future)-Number(b.late||b.future)||recommendation(a).rank-recommendation(b).rank)
+   const current=rows.filter(p=>!p.late&&!p.future)
+   $('majorCount').textContent='查看 '+rows.length+' 项匹配 ↓'+(current.length<rows.length?' · 含往届或待下届 '+(rows.length-current.length)+' 项':'')
+ }
+ $('heading').innerHTML=(major&&usesMajor()?escapeText(major)+' · ':'')+({all:level?level+'可关注':'本硕博海外项目',saved:'我的收藏',news:'更新动态'})[mode]+' <span>'+rows.length+'</span>'
  $('run').textContent='最近巡检 · '+stamp(run)+' 北京时间'
  $('hint').textContent=isNews?'自动检查 '+Object.keys(logs).length+' 个来源。读取成功不代表正在招募，官网变化可能来自排版调整。年龄和资助条件仍需人工核实。':$('age').value?'年龄仅作初筛。没有公布年龄的项目会保留，夏令营按出生日期、学位项目按拟读层次核实。':''
- $('results').innerHTML=rows.map(isNews?news:card).join('')||'<div class="empty">'+(mode==='saved'&&!saved.size?'点击项目照片右上角的书签即可收藏。':'暂时没有符合这些条件的项目。')+'<button class="primary" id="resetAll">查看全部项目</button></div>'
+ $('results').innerHTML=rows.map(isNews?news:card).join('')||'<div class="empty">'+(mode==='saved'&&!saved.size?'点击项目照片右上角的书签即可收藏。':major?'没有同时符合这些条件的项目。可清除专业或放宽月份和资助要求。':'暂时没有符合这些条件的项目。')+'<button class="primary" id="resetAll">查看全部项目</button></div>'
 }
 function show(content){$('detail').innerHTML=content;dlg.showModal();dlg.scrollTop=0}
 function reviewsHTML(p){
@@ -216,9 +279,10 @@ function reviewsHTML(p){
 }
 function details(p){
  const r=sources(p)[0]
- show('<div class="muted">'+p.place+' · '+p.phase+'</div><h2>'+p.title+'</h2>'+(warn(p)?'<p class="warn">'+warn(p)+'，请优先查看主办方原文。</p>':'')+(p.late?nextHTML(p,true):'')+'<h3>活动日期 · 当地时间</h3><p>'+period(p)+'</p><h3>适合学段</h3><p>'+audience(p)+'。'+(p.campus?'提前核对注册日期，准备英文在读证明和成绩单。':p.public?'可用校园社团、志愿服务或课程作品说明你能做出的贡献。':'确认年级、专业与预计毕业日期是否符合本届要求。')+'</p><h3>招收年龄</h3><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><h3>中国申请人需要满足什么条件？</h3><p>'+p.eligibility+'</p><h3>资助覆盖</h3><p>'+p.cover+'</p><h3>可能需要自付</h3><p>'+p.extra+'</p><h3>申请时间与准备</h3><p>'+(p.localDate?p.localDate+' 截止（原公告日期，具体时区和时刻请向主办方核实）':p.end?fmt(p)+' 截止（北京时间） · '+(r.deadline?'官网自动提取':'人工核对'):p.phase+'，请查看当届公告')+'</p><p>'+p.tip+'</p><h3>官方来源</h3>'+p.urls.map((url,i)=>'<a class="'+(!i?'primary':'')+'" target="_blank" rel="noopener noreferrer" href="'+escapeText(url)+'">'+(i?(p.id==='ice'&&i===2?'第三方线索':'补充条款 '+i):'查看项目官网 ↗')+'</a>').join('')+'<p class="muted">资料整理于 '+p.reviewed+'。'+(r.checked?'主页面上次读取成功于 '+stamp(r.checked)+'。':'')+'申请和资助均需主办方审核。</p>'+reviewsHTML(p))
+ show('<div class="muted">'+p.place+' · '+p.phase+'</div><h2>'+p.title+'</h2>'+(warn(p)?'<p class="warn">'+warn(p)+'，请优先查看主办方原文。</p>':'')+(p.late?nextHTML(p,true):'')+fitDetails(p)+'<h3>活动日期 · 当地时间</h3><p>'+period(p)+'</p><h3>适合学段</h3><p>'+audience(p)+'。'+(p.campus?'提前核对注册日期，准备英文在读证明和成绩单。':p.public?'可用校园社团、志愿服务或课程作品说明你能做出的贡献。':'确认年级、专业与预计毕业日期是否符合本届要求。')+'</p><h3>招收年龄</h3><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><h3>中国申请人需要满足什么条件？</h3><p>'+p.eligibility+'</p><h3>资助覆盖</h3><p>'+p.cover+'</p><h3>可能需要自付</h3><p>'+p.extra+'</p><h3>申请时间与准备</h3><p>'+(p.localDate?p.localDate+' 截止（原公告日期，具体时区和时刻请向主办方核实）':p.end?fmt(p)+' 截止（北京时间） · '+(r.deadline?'官网自动提取':'人工核对'):p.phase+'，请查看当届公告')+'</p><p>'+p.tip+'</p><h3>官方来源</h3>'+p.urls.map((url,i)=>'<a class="'+(!i?'primary':'')+'" target="_blank" rel="noopener noreferrer" href="'+escapeText(url)+'">'+(i?(p.id==='ice'&&i===2?'第三方线索':'补充条款 '+i):'查看项目官网 ↗')+'</a>').join('')+'<p class="muted">资料整理于 '+p.reviewed+'。'+(r.checked?'主页面上次读取成功于 '+stamp(r.checked)+'。':'')+'申请和资助均需主办方审核。</p>'+reviewsHTML(p))
 }
 function reset(){
+ chooseMajor('')
  quick.clear()
  $('reviewTone').value=''
  for(const id of ['announced','freeOnly','within','world','three','recent','rt','ordinary'])$(id).checked=false
