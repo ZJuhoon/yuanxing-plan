@@ -245,7 +245,11 @@ def main():
                 result.update({k:prev[k] for k in ('flight','bed','meals','round','globalHint','fee','age','checked')})
             if prev and not result['periods'] and prev.get('periods'):result['periods']=prev['periods']
             if prev and not result['deadline']:result['deadline']=prev['deadline']
-            if prev and 'ai' in prev:result['ai']=prev['ai']
+            # Keep the queue across runner instances, but recheck changed eligibility or costs.
+            tracked=('title','deadline','periods','levels','age','globalHint','flight','bed','meals','round','fee','selfFlight')
+            if prev and all(result.get(k)==prev.get(k) for k in tracked):
+                for k in ('ai','attempt'):
+                    if k in prev:result[k]=prev[k]
             result['found']=prev['found'] if prev else DAY
             pool[row['url']]=result
     def rank(r):return (r.get('studentHint',False)*4+r['globalHint']*3+r['flight']+r['bed']+r['meals']+r['round']*3-r['fee']*2-6*r.get('selfFlight',False)+int(r['kind']!='青年论坛'),r['published'])
@@ -262,6 +266,7 @@ def main():
     if 'web' in old:
         data['web']=old['web']
         data['web']['rows']=[r for r in old['web'].get('rows',[]) if not editions.closed(r,DAY)]
+    if 'weekly' in old:data['weekly']=old['weekly']
     if 'aiUsage' in old:data['aiUsage']=old['aiUsage']
     OUT.write_text(PREFIX+json.dumps(data,ensure_ascii=False,indent=2).replace('<',r'\u003c')+'\n',encoding='utf8')
     print('Discovery:',sum(x is not None for x in feeds),'feeds,',len(data['items']),'candidates')

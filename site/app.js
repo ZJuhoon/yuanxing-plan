@@ -83,18 +83,22 @@ $('clearTime').onclick=()=>{clearTime();render()}
 function summaryPanel(ai){
  if(!ai)return ''
  const fields=[['申请资格','eligibility'],['费用范围','cost'],['申请建议','advice']]
- return '<details class="analysis"><summary>AI 中文解读 · 待核实</summary>'+fields.map(([label,k])=>'<p><b>'+label+'</b> '+escapeText(ai[k])+'</p>').join('')+'<small>DeepSeek · '+escapeText(ai.day)+' · 以主办方公告为准</small></details>'
+ return '<details class="analysis"><summary>AI 中文解读 · 待核实</summary>'+fields.map(([label,k])=>'<p><b>'+label+'</b> '+escapeText(ai[k])+'</p>').join('')+(ai.proof?.length?'<p><b>原文依据</b></p>'+ai.proof.map(q=>'<p lang="en">“'+escapeText(q)+'”</p>').join(''):'')+'<small>DeepSeek · '+escapeText(ai.day)+' · 以主办方公告为准</small></details>'
 }
 function feedCard(r){
  const esc=escapeText
  const title=r.title.replace(/fully[- ]funded/ig,'资助待核').replace(/[(|]?\s*fully[- ]funded\)?/ig,'').replace(/\s*[:|–-]\s*$/,'')
  const bits=[r.selfFlight?'疑需自付机票':r.round?'提及往返机票':r.flight?'提及航班':'',r.bed?'提及住宿':'',r.meals?'提及餐食':''].filter(Boolean)
- return '<article class="lead"><div class="muted">'+esc(r.kind)+' · '+esc(r.published)+' 发布</div><h3>'+esc(r.ai?.title||title)+'</h3>'+(r.ai?'<small>'+esc(title)+'</small>':'')+summaryPanel(r.ai)+'<p class="period">'+(r.periods?.length?'待复核 · ':'')+esc(period(r))+'</p><div class="tags"><span>'+ (r.globalHint?'提及全球申请':'地区待核实')+'</span><span>'+esc(r.age)+'</span>'+'<span>'+esc(r.levels?.length?'提及'+r.levels.join('、'):r.studentHint?'提及高校学生':'学段待核实')+'</span>'+(r.fee?'<span class="warn">疑有申请费</span>':'')+'</div><p>'+esc(bits.join(' / ')||'机票与食宿信息待核实')+'</p><p class="muted">'+(r.deadline?'可能截止于 '+esc(r.deadline):'截止日期待核实')+' · '+esc(r.found)+' 收录</p><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">查看线索 · '+esc(r.source)+' ↗</a></article>'
+ return '<article class="lead"><div class="muted">'+esc(r.kind)+' · '+esc(r.published)+' 发布 · '+(r.ai?'已整理':r.attempt?'待重试':'待周日整理')+'</div><h3>'+esc(r.ai?.title||title)+'</h3>'+(r.ai?'<small>'+esc(title)+'</small>':'')+summaryPanel(r.ai)+'<p class="period">'+(r.periods?.length?'待复核 · ':'')+esc(period(r))+'</p><div class="tags"><span>'+ (r.globalHint?'提及全球申请':'地区待核实')+'</span><span>'+esc(r.age)+'</span>'+'<span>'+esc(r.levels?.length?'提及'+r.levels.join('、'):r.studentHint?'提及高校学生':'学段待核实')+'</span>'+(r.fee?'<span class="warn">疑有申请费</span>':'')+'</div><p>'+esc(bits.join(' / ')||'机票与食宿信息待核实')+'</p><p class="muted">'+(r.deadline?'可能截止于 '+esc(r.deadline):'截止日期待核实')+' · '+esc(r.found)+' 收录</p><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">查看线索 · '+esc(r.source)+' ↗</a></article>'
 }
 function freshRows(){
- const rows=D.items.filter(x=>(!level||!x.levels?.length||x.levels.includes(level))&&(!months.size||matchingSessions(x,months,today()).length>0)&&!expiry(x)&&(!$('feedKind').value||x.kind===$('feedKind').value)&&(!$('world').checked||x.globalHint)&&(!$('three').checked||(x.flight&&x.bed&&x.meals&&!x.selfFlight))&&(!$('ordinary').checked||x.studentHint)&&(!$('rt').checked||(x.round&&x.bed&&x.meals&&!x.selfFlight))&&(!$('recent').checked||Date.now()-Date.parse(x.published+'T00:00:00+08:00')<7*86400000))
+ const state=$('queueState').value
+ const rows=D.items.filter(x=>(!state||(state==='done'?!!x.ai:!x.ai))&&(!level||!x.levels?.length||x.levels.includes(level))&&(!months.size||matchingSessions(x,months,today()).length>0)&&!expiry(x)&&(!$('feedKind').value||x.kind===$('feedKind').value)&&(!$('world').checked||x.globalHint)&&(!$('three').checked||(x.flight&&x.bed&&x.meals&&!x.selfFlight))&&(!$('ordinary').checked||x.studentHint)&&(!$('rt').checked||(x.round&&x.bed&&x.meals&&!x.selfFlight))&&(!$('recent').checked||Date.now()-Date.parse(x.published+'T00:00:00+08:00')<7*86400000))
  if($('order').selectedIndex)rows.sort((a,b)=>b.published.localeCompare(a.published))
  $('report').textContent=stamp(D.run)+' 北京时间 · '+D.feeds.filter(f=>f.count!==null).length+' / '+D.feeds.length+' 个采集入口读取成功 · 当前收录 '+D.items.length+' 条 · AI 解读 '+D.items.filter(x=>x.ai).length+' 条'
+ const batch=D.weekly
+ const waiting=D.items.filter(x=>!x.ai&&!expiry(x)).length
+ $('queueInfo').textContent='每天免费采集 · '+waiting+' 条待整理。每周日优先处理临近截止、适合学生和有旅费食宿支持的线索，每次最多 10 条，余下顺延。'+(batch?'上次 '+batch.day+' 提交 '+batch.submitted+' 条，附原文依据的解读 '+batch.accepted+' 条。'+(batch.errors?'部分批次失败，将重试。':''):'')
  $('feeds').innerHTML=D.feeds.map(f=>'<p>'+escapeText(f.source)+' · '+(f.count===null?'读取失败':f.count+' 条候选记录')+'</p>').join('')
  $('heading').innerHTML='待核实线索 <span>'+rows.length+'</span>'
  $('hint').textContent=''
@@ -218,7 +222,7 @@ function reset(){
  quick.clear()
  $('reviewTone').value=''
  for(const id of ['announced','freeOnly','within','world','three','recent','rt','ordinary'])$(id).checked=false
- $('order').selectedIndex=$('feedKind').selectedIndex=0
+ $('order').selectedIndex=$('queueState').selectedIndex=$('feedKind').selectedIndex=0
  for(const id of ['age','q','kind','aid','place'])$(id).value=''
  $('travel').checked=$('active').checked=false
 }

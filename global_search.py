@@ -212,7 +212,8 @@ def refresh(data,token,day):
         if code not in web['errors']:web['errors'].append(code)
         print('Global search issue:',code)
     extra=[]
-    if used<4:
+    # Skip optional query generation when two batches have already consumed budget.
+    if used<2:
         budget['calls']+=1
         try:
             extra=chat(token,PLAN,dict(today=today,theme=ROTATE[day.toordinal()%len(ROTATE)]),350)['queries']

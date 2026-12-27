@@ -25,6 +25,9 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest -q
       - run: python discover.py
+      - name: Prepare weekly public notices without secrets
+        if: github.event_name == 'schedule' && github.event.schedule == '23 22 * * 6' && github.run_attempt == '1'
+        run: python weekly.py
       - name: Optional DeepSeek summaries
         if: github.event_name == 'schedule' && github.event.schedule == '23 22 * * 6' && github.run_attempt == '1'
         continue-on-error: true
