@@ -179,6 +179,16 @@ def student_signals(text):
         levels=list(dict.fromkeys(levels+['硕士生','博士生']))
     hint=bool(levels or re.search(r'\b(?:university|college) students?|enrolled (?:at|in) (?:a |an )?(?:university|college)|student exchange|university enrollment',text,re.I))
     return dict(levels=levels,studentHint=hint)
+def china_signal(text):
+    """Conservative gate for unverified leads, not proof of acceptance."""
+    t=' '.join(unicodedata.normalize('NFKC',text).lower().split())
+    if re.search(r'(?:except|excluding|ineligible|not open to|restricted to|only available to|only for|only open to)\b|(?:china|chinese)[^.]{0,80}(?:not eligible|cannot apply|ineligible)|不含中国|不接受中国|中国.{0,12}不得申请',t):
+        return False
+    return bool(re.search(
+        r'\b(?:open to|eligible countries:?|nationality:?|applicants? (?:from|of)|students? (?:from|of)|participants? from|citizens? of|nationals? of|applications? from)\s+(?:students? from |applicants? from |citizens? of )?(?:mainland china|china|chinese (?:nationals|students|citizens)|all (?:countries|nationalities)|any (?:country|nationality)|anywhere in the world)\b'
+        r'|\b(?:chinese (?:students|nationals|citizens)|students from china|all nationalities|students worldwide) (?:are (?:welcome|eligible|invited)|can apply|may apply)'
+        r'|(?:欢迎|面向|接受|招收)(?:中国(?:大陆)?|全球)(?:高校)?(?:在读|在校)?(?:学生|本科生|硕士生|博士生|研究生)|中国学生可申请',t))
+
 def analyze(r):
     body=r.pop('body')
     if not r.pop('full',False) and len(body)<1100:
@@ -208,6 +218,7 @@ def analyze(r):
     if 'ocean decade conference in rio' in r['title'].lower():age='年龄待核实';deadline=''
     # Keep the excerpt outside Pages, for the isolated summarizer step.
     r['_excerpt']=re.sub(r'(?i)https?://\S+|\S+@\S+|(?:\+?\d[\s()-]*){9,}', '[removed]', r['title']+'\n'+t[:5500])
+    r['chinaSignal']=china_signal(t)
     r.update(student_signals(r['title']+' '+t))
     r.update(periods=event_dates(t),age=age,deadline=deadline,globalHint=has(r'all (?:countries|nationalities)|any country|from (?:around|across) the world|all over the world|any nationality|worldwide|all nationalities'),
         fee=has(r'(?:application|registration|processing|participation) fee.{0,28}(?:\$|USD|EUR|£|€|\d+ )'),
@@ -234,7 +245,7 @@ def main():
         feeds.extend(extra)
         urls=list(dict.fromkeys(u for rows in extra if rows for u in rows))
         # Recheck older listings weekly, always parse genuinely new announcements.
-        urls=[u for u in urls if u not in pool or pool[u]['checked']<=(TODAY-timedelta(days=7)).isoformat()]
+        urls=[u for u in urls if u not in pool or 'chinaSignal' not in pool[u] or pool[u]['checked']<=(TODAY-timedelta(days=7)).isoformat()]
         for item in workers.map(article,urls):
             if item and eligible(dict(item,deadline='')):batch[item['url']]=item
         fresh=list(batch.values())
@@ -246,7 +257,7 @@ def main():
             if prev and not result['periods'] and prev.get('periods'):result['periods']=prev['periods']
             if prev and not result['deadline']:result['deadline']=prev['deadline']
             # Keep the queue across runner instances, but recheck changed eligibility or costs.
-            tracked=('title','deadline','periods','levels','age','globalHint','flight','bed','meals','round','fee','selfFlight')
+            tracked=('chinaSignal','title','deadline','periods','levels','age','globalHint','flight','bed','meals','round','fee','selfFlight')
             if prev and all(result.get(k)==prev.get(k) for k in tracked):
                 for k in ('ai','attempt'):
                     if k in prev:result[k]=prev[k]

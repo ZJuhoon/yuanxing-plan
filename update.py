@@ -96,6 +96,8 @@ def scan(p,old,texts):
     return out
 def main():
     projects=json.loads((base/'projects.json').read_text(encoding='utf-8-sig'))
+    # Keep unconfirmed legacy listings for re-verification, not in the public feed.
+    projects=[p for p in projects if not p.get('chinaPending')]
     reviews=base/'review-data.json'
     archive=json.loads(reviews.read_text('utf8')) if reviews.exists() else {}
     for project in projects:

@@ -5,7 +5,11 @@ const escapeText=s=>String(s).replace(/[<>&"']/g,c=>'&#'+c.charCodeAt(0)+';')
 const stamp=t=>t?new Date(new Date(t).getTime()+28800000).toISOString().slice(0,16).replace('T',' '):'尚未同步'
 const fmt=p=>p.localDate||stamp(p.end)
 const quick=new Set()
-const D=window.DISCOVERY
+const rawDiscovery=window.DISCOVERY
+const verifiedRegion=r=>['explicit','world'].includes(r.china)
+const D={...rawDiscovery,items:rawDiscovery.items.filter(r=>r.chinaSignal),
+ history:(rawDiscovery.history||[]).filter(r=>r.chinaSignal||verifiedRegion(r)),
+ web:{...rawDiscovery.web,rows:(rawDiscovery.web?.rows||[]).filter(verifiedRegion)}}
 let level=''
 const months=new Set()
 const today=()=>stamp(Date.now()).slice(0,10)
@@ -23,6 +27,7 @@ function drawTime(){
  $('flex').parentElement.hidden=['fresh','web'].includes(mode)
 }
 function expiry(r,day=today(),now=Date.now()){
+ if(r.validUntil&&r.validUntil<day)return '年度指南已到期'
  const periods=r.periods||[]
  if(periods.length&&periods.every(pair=>pair[1]<day))return '活动已结束'
  const end=r.localDate||r.end||r.deadline
@@ -39,6 +44,7 @@ function nextInfo(r){
 }
 function nextHTML(r,link=false){
  const n=nextInfo(r)
+ if(!n&&r.id==='asigrant')return '<div class="renew unknown">官网建议 1 月回看，具体时间待公布</div>'
  if(!n)return '<div class="renew unknown">下一届时间待公布</div>'
  const parts=[n.opens&&'开放申请 '+n.opens,n.deadline&&'报名截止 '+n.deadline+(n.zone||''),n.start&&'活动 '+n.start+(n.end?' 至 '+n.end:'')].filter(Boolean)
  return '<div class="renew"><b>下一届'+(n.official?' · 官网信息':' · 线索待核实')+'</b><br>'+escapeText(parts.join('　'))+(link?'<br><a href="'+escapeText(n.url)+'" target="_blank" rel="noopener noreferrer">查看日期来源 ↗</a>':'')+'</div>'
@@ -65,6 +71,7 @@ function historyRows(){
 
 function period(p){
  const sessions=mode==='history'?(p.periods||[]):matchingSessions(p,months,today()).filter(pair=>!months.size||!p.deadlines||p.deadlines[p.periods.indexOf(pair)]>=today())
+ if(!sessions.length&&p.kind==='高校交换')return '具体起止日以接收院系校历为准'
  if(!sessions.length)return p.flex?'日期可协商或按批次核实':'活动日期待核实'
  return sessions.map(([a,b])=>a+' 至 '+(a.slice(0,4)===b.slice(0,4)?b.slice(5):b)+(p.deadlines?'（'+p.deadlines[p.periods.findIndex(pair=>pair[0]===a)]+(p.deadlines[p.periods.findIndex(pair=>pair[0]===a)]<today()?' 已过期）':' 截止）'):'')).join(' / ')
 }
@@ -95,7 +102,7 @@ function freshRows(){
  const state=$('queueState').value
  const rows=D.items.filter(x=>(!state||(state==='done'?!!x.ai:!x.ai))&&(!level||!x.levels?.length||x.levels.includes(level))&&(!months.size||matchingSessions(x,months,today()).length>0)&&!expiry(x)&&(!$('feedKind').value||x.kind===$('feedKind').value)&&(!$('world').checked||x.globalHint)&&(!$('three').checked||(x.flight&&x.bed&&x.meals&&!x.selfFlight))&&(!$('ordinary').checked||x.studentHint)&&(!$('rt').checked||(x.round&&x.bed&&x.meals&&!x.selfFlight))&&(!$('recent').checked||Date.now()-Date.parse(x.published+'T00:00:00+08:00')<7*86400000))
  if($('order').selectedIndex)rows.sort((a,b)=>b.published.localeCompare(a.published))
- $('report').textContent=stamp(D.run)+' 北京时间 · '+D.feeds.filter(f=>f.count!==null).length+' / '+D.feeds.length+' 个采集入口读取成功 · 当前收录 '+D.items.length+' 条 · AI 解读 '+D.items.filter(x=>x.ai).length+' 条'
+ $('report').textContent='仅展示原文提及中国学生或明确面向全球申请的线索，报名须核对官网。'+stamp(D.run)+' 北京时间 · '+D.feeds.filter(f=>f.count!==null).length+' / '+D.feeds.length+' 个采集入口读取成功 · 当前收录 '+D.items.length+' 条 · AI 解读 '+D.items.filter(x=>x.ai).length+' 条'
  const batch=D.weekly
  const waiting=D.items.filter(x=>!x.ai&&!expiry(x)).length
  $('queueInfo').textContent='每天免费采集 · '+waiting+' 条待整理。每周日优先处理临近截止、适合学生和有旅费食宿支持的线索，每次最多 10 条，余下顺延。'+(batch?'上次 '+batch.day+' 提交 '+batch.submitted+' 条，附原文依据的解读 '+batch.accepted+' 条。'+(batch.errors?'部分批次失败，将重试。':''):'')
@@ -116,6 +123,7 @@ function refresh(p){
  const reason=expiry(p)
  p.late=!!reason
  p.phase=reason?'已过期 · '+reason:row.phase||p.status
+ if(p.id==='ntugcf'&&!p.late&&today()>='2027-01-15')p.phase='计划申请期 · 请核实'
  if(p.opens&&!p.late)p.phase=Date.parse(p.opens)<=Date.now()?'计划申请期 · 请核实':stamp(p.opens).slice(0,10)+' 开放（北京时间）'
  p.future=p.status==='关注下届'
  p.ticket=p.ticket||['kaust','oist','uk','turkey','epfl'].includes(p.id)
@@ -151,6 +159,7 @@ function chooseMajor(name){
  $('majorHelp').hidden=!name
  $('majorQuick').hidden=!!name
  if(!name)$('includeOpen').checked=false
+ else if(route==='exchange')$('includeOpen').checked=true
 }
 $('majorQuick').innerHTML=['新闻学','视觉传达设计','计算机科学与技术','市场营销','英语'].map(majorButton).join('')
 picker.ontoggle=()=>{if(picker.open){query.value='';listMajors();query.focus({preventScroll:true})}}
@@ -173,12 +182,33 @@ function fitText(p){
  if(!m)return ''
  return '<div class="fitReason"><strong>'+m.label+' · '+escapeText(major)+'</strong><p>'+(m.topic?m.topic+'。':'')+m.task+'</p></div>'
 }
+function chinaInfo(p,detail=false){
+ if(!p.chinaNote)return ''
+ const link=detail?'<a target="_blank" rel="noopener noreferrer" href="'+escapeText(p.chinaSource)+'">核对中国学生申请依据 ↗</a>':''
+ return '<div class="chinaInfo"><b>中国学生</b> '+escapeText(p.chinaNote)+link+'</div>'
+}
 function fitDetails(p){
  const names=fit.majors(p.id)
  if(!names.length&&!fit.open[p.id])return ''
  return '<h3>专业匹配</h3>'+fitText(p)+'<p>'+(fit.open[p.id]||'可关注的专业：'+names.join('、'))+'</p><p class="muted">这些是实践方向建议，不能代替主办方的专业、学历和经历要求。</p>'
 }
+const routes={
+ exchange:{kinds:['高校交换'],note:'先查本校协议和提名截止时间。免外方学费不等于免机票食宿。无协议可了解赫尔辛基大学独立访学。'},
+ polar:{kinds:['南极科研资助'],note:'以下为中国学生有资格路径的研究资助、研修及参会项目，没有已核实的个人免费登船名额。'},
+ funded:{kinds:['交换资助','国际实习','科研实习','短期交流'],note:'核对津贴与报销范围，部分项目须先取得学校推荐、交换资格或实习邀请。'}
+}
+const initial=new URLSearchParams(location.search).get('topic')
+let route=Object.hasOwn(routes,initial)?initial:''
+function setRoute(value){
+ route=value
+ if(location.protocol==='file:')return
+ const url=new URL(location.href)
+ if(value)url.searchParams.set('topic',value)
+ else url.searchParams.delete('topic')
+ history.replaceState(null,'',url)
+}
 function matches(p){
+ if(route&&!routes[route].kinds.includes(p.kind))return false
  if(major){
   const m=recommendation(p)
   if(!m||(m.rank===2&&!$('includeOpen').checked))return false
@@ -191,7 +221,7 @@ function matches(p){
  if(a&&((p.min&&a<p.min)||(p.max&&a>p.max)))return false
  if($('active').checked&&(p.late||p.future))return false
  if($('travel').checked&&!p.ticket)return false
- return p.group.includes(level)&&p.place.startsWith($('place').value)&&['kind','aid'].every(k=>!$(k).value||$(k).value===p[k])&&$('q').value.trim().toLowerCase().split(/\s+/).every(s=>[p.title,p.place,p.kind,p.eligibility,p.cover,p.duration,p.flight,p.food,p.tip,p.urls[0],p.group].join(' ').toLowerCase().includes(s))
+ return p.group.includes(level)&&p.place.startsWith($('place').value)&&['kind','aid'].every(k=>!$(k).value||$(k).value===p[k])&&$('q').value.trim().toLowerCase().split(/\s+/).every(s=>[p.title,p.place,p.kind,p.eligibility,p.cover,p.duration,p.flight,p.food,p.tip,p.status,p.chinaNote,p.aid,p.urls[0],p.group].join(' ').toLowerCase().includes(s))
 }
 function audience(p){
  const type=p.campus?'在读限定':p.public?'不限在读':'按项目条件'
@@ -200,7 +230,9 @@ function audience(p){
 }
 function card(p){
  const on=saved.has(p.id),deadline=(p.localDate||p.end)?(p.id==='epfl'?'下轮 ':'')+fmt(p).slice(0,10)+' 截止':'查看申请条件'
- return '<article class="card"><img class="pic" alt="" src="images/'+p.photo+'.jpg"><span class="badge">'+p.kind+'</span><button class="save" data-save="'+p.id+'" aria-label="'+(on?'取消收藏':'收藏')+p.title+'" aria-pressed="'+on+'"><svg width="20" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="'+(on?'currentColor':'none')+'"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><div class="copy"><div class="muted">'+p.place+(p.duration?' · '+p.duration:'')+'</div><h3><button data-open="'+p.id+'">'+p.title+'</button></h3>'+fitText(p)+'<p class="period">'+period(p)+'</p><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><p class="muted">'+(p.flight?'机票 · '+p.flight+'　住宿 · '+p.bed+'　用餐 · '+p.food:'资助 · '+p.aid)+'</p><div class="tags">'+(p.hasReviews?'<button class="reviewLink" data-reviews="'+p.id+'">往届评价 · '+p.reviews.length+'</button>':'')+'<span>'+p.aid+'</span>'+(p.fee?'<span class="warn">'+p.fee+'</span>':'')+(p.id==='oist'?'<span class="warn">有申请费</span>':'')+(warn(p)?'<span class="warn">'+warn(p)+'</span>':'')+'</div>'+(p.late?nextHTML(p):'')+'</div><div class="bottom"><strong class="'+(p.late?'expired':'')+'">'+p.phase+'</strong><span>'+deadline+'</span></div></article>'
+ const channel=p.kind==='高校交换'||p.kind.startsWith('南极')||p.kind==='交换资助'
+ const aidText=channel?escapeText(p.cover):''
+ return '<article class="card"><img class="pic" alt="" src="images/'+p.photo+'.jpg"><span class="badge">'+p.kind+'</span><button class="save" data-save="'+p.id+'" aria-label="'+(on?'取消收藏':'收藏')+p.title+'" aria-pressed="'+on+'"><svg width="20" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="'+(on?'currentColor':'none')+'"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><div class="copy"><div class="muted">'+p.place+(p.duration?' · '+p.duration:'')+'</div><h3><button data-open="'+p.id+'">'+p.title+'</button></h3>'+chinaInfo(p)+fitText(p)+'<p class="period">'+period(p)+'</p><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><p class="muted">'+(aidText|| (p.flight?'机票 · '+p.flight+'　住宿 · '+p.bed+'　用餐 · '+p.food:'资助 · '+p.aid))+'</p><div class="tags">'+(p.hasReviews?'<button class="reviewLink" data-reviews="'+p.id+'">往届评价 · '+p.reviews.length+'</button>':'')+'<span>'+p.aid+'</span>'+(p.fee?'<span class="warn">'+p.fee+'</span>':'')+(p.id==='oist'?'<span class="warn">有申请费</span>':'')+(warn(p)?'<span class="warn">'+warn(p)+'</span>':'')+'</div>'+(p.late?nextHTML(p):'')+'</div><div class="bottom"><strong class="'+(p.late?'expired':'')+'">'+p.phase+'</strong><span>'+deadline+'</span></div></article>'
 }
 function news(p){
  const r=sources(p)[0],last=sources(p).map(x=>x.changed||'').sort().pop()
@@ -211,6 +243,10 @@ function render(){
  projects.forEach(refresh)
  $('availability').hidden=mode==='news'
  $('majorPanel').hidden=!usesMajor()
+ document.querySelectorAll('[data-route]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.route===route)))
+ $('routeNote').hidden=!route
+ $('polarPath').hidden=route!=='polar'
+ $('routeNote').textContent=route?routes[route].note+(months.size?' 未公布完整日期的机会不参与月份匹配。':''):''
  $('majorCount').hidden=!major||!usesMajor()
  drawTime()
  $('summary').textContent=months.size?(mode==='fresh'?'仅显示自动识别出完整活动日期的线索，时间请再向主办方核实。':'仅匹配未来完整场次，自动排除已截止和往届。'):''
@@ -279,9 +315,10 @@ function reviewsHTML(p){
 }
 function details(p){
  const r=sources(p)[0]
- show('<div class="muted">'+p.place+' · '+p.phase+'</div><h2>'+p.title+'</h2>'+(warn(p)?'<p class="warn">'+warn(p)+'，请优先查看主办方原文。</p>':'')+(p.late?nextHTML(p,true):'')+fitDetails(p)+'<h3>活动日期 · 当地时间</h3><p>'+period(p)+'</p><h3>适合学段</h3><p>'+audience(p)+'。'+(p.campus?'提前核对注册日期，准备英文在读证明和成绩单。':p.public?'可用校园社团、志愿服务或课程作品说明你能做出的贡献。':'确认年级、专业与预计毕业日期是否符合本届要求。')+'</p><h3>招收年龄</h3><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><h3>中国申请人需要满足什么条件？</h3><p>'+p.eligibility+'</p><h3>资助覆盖</h3><p>'+p.cover+'</p><h3>可能需要自付</h3><p>'+p.extra+'</p><h3>申请时间与准备</h3><p>'+(p.localDate?p.localDate+' 截止（原公告日期，具体时区和时刻请向主办方核实）':p.end?fmt(p)+' 截止（北京时间） · '+(r.deadline?'官网自动提取':'人工核对'):p.phase+'，请查看当届公告')+'</p><p>'+p.tip+'</p><h3>官方来源</h3>'+p.urls.map((url,i)=>'<a class="'+(!i?'primary':'')+'" target="_blank" rel="noopener noreferrer" href="'+escapeText(url)+'">'+(i?(p.id==='ice'&&i===2?'第三方线索':'补充条款 '+i):'查看项目官网 ↗')+'</a>').join('')+'<p class="muted">资料整理于 '+p.reviewed+'。'+(r.checked?'主页面上次读取成功于 '+stamp(r.checked)+'。':'')+'申请和资助均需主办方审核。</p>'+reviewsHTML(p))
+ show('<div class="muted">'+p.place+' · '+p.phase+'</div><h2>'+p.title+'</h2>'+(warn(p)?'<p class="warn">'+warn(p)+'，请优先查看主办方原文。</p>':'')+(p.late?nextHTML(p,true):'')+chinaInfo(p,true)+fitDetails(p)+'<h3>活动日期 · 当地时间</h3><p>'+period(p)+'</p><h3>适合学段</h3><p>'+audience(p)+'。'+(p.campus?'提前核对注册日期，准备英文在读证明和成绩单。':p.public?'可用校园社团、志愿服务或课程作品说明你能做出的贡献。':'确认年级、专业与预计毕业日期是否符合本届要求。')+'</p><h3>招收年龄</h3><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><h3>中国申请人需要满足什么条件？</h3><p>'+p.eligibility+'</p><h3>资助覆盖</h3><p>'+p.cover+'</p><h3>可能需要自付</h3><p>'+p.extra+'</p><h3>申请时间与准备</h3><p>'+(p.localDate?p.localDate+' 截止（原公告日期，具体时区和时刻请向主办方核实）':p.end?fmt(p)+' 截止（北京时间） · '+(r.deadline?'官网自动提取':'人工核对'):p.phase+'，请查看当届公告')+'</p><p>'+p.tip+'</p><h3>官方来源</h3>'+p.urls.map((url,i)=>'<a class="'+(!i?'primary':'')+'" target="_blank" rel="noopener noreferrer" href="'+escapeText(url)+'">'+(i?(p.id==='ice'&&i===2?'第三方线索':'补充条款 '+i):'查看项目官网 ↗')+'</a>').join('')+'<p class="muted">资料整理于 '+p.reviewed+'。'+(r.checked?'主页面上次读取成功于 '+stamp(r.checked)+'。':'')+'申请和资助均需主办方审核。</p>'+reviewsHTML(p))
 }
 function reset(){
+ if(route)setRoute('')
  chooseMajor('')
  quick.clear()
  $('reviewTone').value=''
@@ -295,9 +332,15 @@ document.addEventListener('click',e=>{
  const d=b.dataset
  if(d.level!==undefined){level=d.level;render()}
  if(d.scope){scope=d.scope;render();return}
+ if(d.route!==undefined){
+   setRoute(d.route)
+   $('kind').value=''
+   if(route==='exchange'&&major)$('includeOpen').checked=true
+   render();return
+ }
  if(d.quick){quick.has(d.quick)?quick.delete(d.quick):quick.add(d.quick);render()}
  if(d.mode||b.id==='resetAll'){mode=d.mode||'all';if(b.id==='resetAll'){level='';clearTime()}reset();render();scrollTo(0,0)}
- if(b.id==='run'){mode='news';render();scrollTo(0,0)}
+ if(b.id==='run'){if(route)setRoute('');mode='news';render();scrollTo(0,0)}
  if(b.id==='clear'){level='';clearTime();reset();render()}
  if(d.tone){
    dlg.querySelectorAll('[data-sentiment]').forEach(a=>a.hidden=d.tone!=='全部'&&a.dataset.sentiment!==d.tone)

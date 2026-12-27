@@ -24,7 +24,7 @@ const plans=[
 ['化学与药学','化学 应用化学 化学工程与工艺 药学 制药工程','merck kaust','kaix oist asci','对照课题要求梳理研究经历，准备一页研究计划。'],
 ['生命科学','生物科学 生物技术 生物工程 生物信息学 生物医学工程 神经科学 基础医学','riken tokyoam kyotoam nusam vbcopen iiitam merck','oist kaix turtle','围绕研究主题整理文献、研究问题与海报提纲。'],
 ['医疗与健康','临床医学 预防医学 公共卫生与预防医学 公共卫生 护理学 口腔医学 中医学 康复治疗学','ias','riken tokyoam kyotoam nusam','比较健康传播和研究证据，尝试写面向公众的科普稿。'],
-['环境与地理','环境科学 环境工程 自然地理与资源环境 地理科学 地理信息科学 生态学 人文地理与城乡规划','turtle ice faroe pfyn calanca biasca nyydf berlin gyis','farm grindel matona mustair naters montreux','观察人类活动与生境变化，用地图或照片做环境记录。'],
+['环境与地理','环境科学 环境工程 自然地理与资源环境 地理科学 地理信息科学 测绘工程 测绘科学与技术 地球物理学 遥感科学与技术 生态学 人文地理与城乡规划','turtle ice faroe pfyn calanca biasca nyydf berlin gyis','farm grindel matona mustair naters montreux','观察人类活动与生境变化，用地图或照片做环境记录。'],
 ['海洋与动物','海洋科学 海洋技术 水产养殖学 动物科学 动物医学 野生动物与自然保护区管理','turtle','nao farm pfyn','了解物种与栖息环境，记录当地的保护方式。'],
 ['农林与食品','农学 林学 园艺 园林 草业科学 植物保护 食品科学与工程 食品质量与安全 农林经济管理','farm biasca calanca trin gallenat rellstal alpila grindel mustair montreux pfyn','naters haslen','记录生产与生态维护的关系，整理一份田野观察日志。'],
 ['建筑与空间','建筑学 城乡规划 土木工程 风景园林 环境设计 工程管理 道路桥梁与渡河工程 交通工程','aha haslen ice faroe matona naters','grindel gmp games','观察施工、空间布局和人流，画出场地问题与改善草图。']
@@ -53,6 +53,30 @@ const projectTips={
  icann:'选一个域名治理议题，比较技术社群与公众的不同诉求。',
 
 }
+// Institution-wide exchanges depend on the sending agreement. Never claim
+// that a specific department is available without checking that agreement.
+for(const id of 'pennex ubcex torontoex unimelbex anuex auckex uctoyo ustepg kyotoex snuex ntuex ethworld tumex helsinkiex uclx ediex aarhusex saclayex uniboex uspex suex kanazawax toyox'.split(' ')){
+ open[id]='跨院系交换：先核对本校派出资格和对方开放课程，再确认学分转换。'
+}
+open.helsinkiex='按院系查可修课程；没有交换协议时可了解独立访学的接收条件。'
+open.jassoex='需要先取得符合条件的赴日交换资格，再向学校了解资助配额。'
+open.cscio='按国际组织岗位职责匹配专业，拿到合格的实习邀请后再核对资助资格。'
+const science=['计算与软件','数学与统计','电子与通信','机械与物理','化学与药学','生命科学','环境与地理','海洋与动物']
+const polar=['环境与地理','海洋与动物','生命科学']
+const pathways=[
+ [science,'sakurajst ntugcf','对照课题方向梳理一份课程项目摘要，说明想在交流中解决的问题。'],
+ [['计算与软件','数学与统计','电子与通信','机械与物理'],'mgrip ethssrf','把编程或建模经验整理成可演示的小项目，对照课题要求选导师。'],
+ [science,'utrip istasci','按接收实验室方向核对先修课，准备一页研究兴趣说明。'],
+ [['生命科学','化学与药学','医疗与健康'],'epflsv','准备与生命科学课题对应的研究经历和推荐人信息。'],
+ [polar,'asigrant comnapf iaatof','与导师确认南极研究问题、接收机构和实地后勤支持，学籍本身不足以获得资助。'],
+ [polar,'ccamlrs','优先了解南大洋生态与保护议题，联系本国科学委员会代表。'],
+ [['新闻传播','影像创作'],'iaatof','非商业影像选题需与南极研究机构合作，说明公众教育价值。'],
+ [['生命科学','环境与地理'],'whupolar','核对武大选派资格，结合极地生态或测绘方向准备联合培养计划。']
+]
+for(const name of ['法学','知识产权']){
+ extra.push([name,'thulaw','先核清华法学院的派出限制，再比对目标校的法律课程。'])
+ extra.push([name,'whupolar','可关注极地治理与国际法，先向武大中心确认学科和校内资格。'])
+}
 const index=new Map(),groups=[]
 for(const [label,names,primary,secondary,task] of plans){
  const members=names.split(' ')
@@ -62,6 +86,9 @@ for(const [label,names,primary,secondary,task] of plans){
   for(const id of secondary.split(' '))links.set(id,{rank:1,task})
   if(links.has('biasca')&&['新闻传播','影像创作'].includes(label))links.set('biasca',{rank:1,task:'记录高山牧场的一天，征得同意后用影像讲述维护工作。'})
   for(const id of primary.split(' '))links.set(id,{rank:0,task})
+  for(const [fields,ids,action] of pathways)if(fields.includes(label)){
+   for(const id of ids.split(' '))links.set(id,{rank:0,task:action})
+  }
   for(const [majors,id,action] of extra)if(majors.split(' ').includes(name))links.set(id,{rank:links.get(id)?.rank??0,task:action})
   for(const [id,action] of Object.entries(open))links.set(id,{rank:2,task:action})
   index.set(name,links)

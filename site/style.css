@@ -73,3 +73,12 @@
  #majorCount{font-size:14px}
  #majorHelp span{display:block}
 }
+
+#routes{margin-bottom:10px}
+#routes strong{margin-right:5px}
+#routeNote{font-size:15px;padding:10px 14px;border-left:3px solid #18866c;background:#e7f4ee;color:#194f43;border-radius:5px}
+@media(max-width:620px){#routes strong{width:100%}#routes button{font-size:13px;padding:6px 8px}}
+.chinaInfo,#polarPath{font-size:14px;color:#36544b;line-height:1.6;margin:9px 0}
+.chinaInfo b{display:inline-block;font-size:13px;padding:1px 6px;background:#e5f4ed;color:#06654f;border-radius:5px;margin-right:4px}
+.chinaInfo a{display:block;margin:5px 0}
+#polarPath{padding:6px 13px}
