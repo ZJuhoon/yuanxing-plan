@@ -1,5 +1,5 @@
 window.CATALOG = {
-  "run": "2026-12-27T18:02+08:00",
+  "run": "2026-12-27T18:03+08:00",
   "projects": [
     {
       "id": "hlf",
@@ -1367,12 +1367,12 @@ window.CATALOG = {
   "logs": {
     "https://www.heidelberg-laureate-forum.org/forum/14th-hlf-2027/": {
       "hash": "4af526fa42028725d7bbbc701056663874e25a3dd6fb8f423222eb032ba10617",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.heidelberg-laureate-forum.org/young-researchers/faq/": {
       "hash": "0be96923123e302376ea92d0c2c7f6254df319c6b2ea007ca7c70664078ccea5",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.merckgroup.com/en/research/open-innovation/innovation-cup.html": {
@@ -1380,155 +1380,156 @@ window.CATALOG = {
     },
     "https://cbs.riken.jp/en/summer/index.html": {
       "hash": "ca2dc8ffb7a55333fb92586c6b26fb2a28da7fdd63d90dfcaf593e177e522c62",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://cbs.riken.jp/en/summer/before-applying.html": {
       "hash": "80be93a3589c3dc3d04d6f1527ac67b3bc5418a388a5ea0e55b7a9318a92e898",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://cbs.riken.jp/en/summer/apply.html": {
       "hash": "05dca2184b7ecce803e7ffba9ece2cd067e94a189fcc1b9f0fa5975a2ecd3819",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://kindlingglobalsummit.com/": {
       "hash": "7747206ef11f09d6c5d341a8d6be0ffbc63741f569124a123d5c6dfde8f9899c",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://kindlingglobalsummit.com/terms-of-application": {
       "hash": "0791ba6a19906c9ec7d345087afdfda849c219576e9b75674887a9087cd7d913",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.allhandsandhearts.org/volunteer/": {
       "hash": "a3a821098b3b6d30a0f2f5293675aed2be0951da8c2cb1d1c067e4d20d63f528",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://thecda.co/european-youth-summit-2027-madrid/": {
       "hash": "6b02a4b861e5bebd19dc51ce4681eceba7e642c1f4152f77f0d1da83679af5ff",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "notice": "DEADLINE IN Days Hours Minutes Seconds Summit dates 13–16 April 2027 Location Madrid, Spain"
     },
     "https://conserveturtles.org/job-posting/research-assistantships-in-tortuguero/": {
       "hash": "5fd3c069343166b6c72ce1a36f76c780d6370f4deaa73683abeb6d079130095f",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "notice": "Deadline: March 9, 2027 Evaluation of applications will begin on March 16, 2027 These"
     },
     "https://theogpd.org/gcs-2027/": {
       "hash": "1dec55b2cf42820c4e6282d0c5af98ddbc5c6a9bfa9b34fed8f28b967bebbb5d",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "notice": "Deadline APR 10 000 Days 00 Hours 00 Minutes 00 Seconds Application Deadline April"
     },
     "https://www.fundacionnaovictoria.org/volunteering/": {
       "hash": "62c826a477256fd02c14037ecba395bb3ceed38a17e292e4104e7a5ecc4d17f3",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://thecgad.org/european-diplomacy-summit-2027/": {
       "hash": "77b6847ee3ce9fcea4e4086abd9b1bb900319f5c5bcc57d326170137dd65c467",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "notice": "Deadline 26 February 2027 Dates 23–26 April 2027 Host city Brussels, Belgium Delegate seats"
     },
     "https://hansenleadershipinstitute.org/apply-now/": {
       "hash": "d81dfff26478177725a63228e095686bb98c1ba1ed534e717988d6d3984b6a17",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "deadline": "2027-01-15T23:55:00-08:00",
       "notice": "deadline is 11:55 PM Pacific Time on March 15, 2027. Apply now !"
     },
     "https://hansenleadershipinstitute.org/faq/": {
       "hash": "1526dbbce0222d01181fcb5a3f48e4b0c55411cef9e59f094090856fd3d13b3f",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://apngcamp.asia/19/index.html": {
       "hash": "89521b0fb421b24fe8f39480267bd12dabae653071de30eefff9703fdbab887e",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "notice": "Applications Open Friday, 11 December 2026 Fellowship Applications Close Monday, 4 January 2027 Review"
     },
     "https://symposium.org/initiatives/global-ideas-competition/": {
       "hash": "f70ef87f9c037842622687f5e5a001333dc73dad77cfabd23ccb08ac236a3d09",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "deadline": "2027-02-01T23:59:00-12:00",
       "notice": "DEADLINE: 1 FEBRUARY 2027 For any unanswered questions please contact us via e-mail at"
     },
     "https://www.fastretailing.com/employment/en/uniqlo/graduate/gmp/": {
       "hash": "307858f8966222d9c8ba5bde59c78ec509985c9d9ee3d0c0a2e3df7efd06713e",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "deadline": "2027-02-28T09:00:00+09:00",
       "notice": "Deadline: 28 February GLOBAL MANAGEMENT PROGRAM 2027 Fast Retailing Global Headquarters, Tokyo ["
     },
     "https://www.bergwaldprojekt.ch/en/haslen-dry-stone-walls-gl": {
       "hash": "e0a27fd80bc665f2848f3fec732dec1d0ceaa3c96771d3caaa60f83410a04465",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/faqs": {
       "hash": "4fba37e591ff32e5e4ac1421c1f4fe3b0ced67e833b4f13f5871405656614a2e",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://visitfaroeislands.com/en/closedformaintenance/sign-up-for-closed-for-maintenance": {
       "hash": "a655743db78f2a5aa6ad1400da8c2564f14960c9e34f08ef07cc9606df044722",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.nattura.is/en/conservation/long-term-placement-as-a-volunteer": {
       "hash": "e15ce3697fc9f5a51b6abef0010c171b8a8ab2977853f783c1b96cb61c14ff4c",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "notice": "deadline is February 10th 2027 at 23:59 Online application form Resources The ICV Trail"
     },
     "https://nattura-is.payload.is/api/media/file/27-icv-tt-outlinepdf.pdf": {
       "hash": "a7fef5dc7cef36d9efafed83e49415f4ffd105eacffab6ced9db4fb71c5f20e3",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://voluntouring.org/2026/12/08/iceland-nature-conservation-volunteering/": {
       "hash": "29bacca6ce495b75a98facc17b9c034a3ff1092fd199edfa1ed901fc9f5aac16",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/en/wcj_list/": {
       "hash": "bb97ec7884b8d797e48322bfc67d58db7844ac4f0863220c6ccdb719ca2f3742",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/en/wcj_fee/": {
       "hash": "37f03245e15e1d60d65f6ec32eaf63a3932ec6265d881b4c8a78c2f6ac4fab48",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.unv.org/become-volunteer/volunteer-abroad": {
       "hash": "d1bbd531346ecbe13abaa8f90850bab448fce66725a31aa36feddb2a53feb225",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://explore.unv.org/cos/": {
       "hash": "cdd6c0e9ba7ab4107cdb8661904437190b9b8d933dc5280623b4847e98a723ce",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.unv.org/member-states/china": {
       "hash": "a711920fc6e82e92c7ac582b1fa39e0c769cce16e4e301730dc9e29428b99c90",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://wwoof.net/": {
       "hash": "ab8ef2dc42ce817cac8627f1477b0a1e79fe139ae53d717ba2cb0a61c20dbd18",
       "checked": "2026-12-27T18:02+08:00",
-      "changed": "2026-12-27T17:48+08:00"
+      "changed": "2026-12-27T17:48+08:00",
+      "failed": true
     },
     "https://help.wwoof.net/hc/en-us/articles/16654294014365-Is-there-an-age-limit-for-WWOOFing": {
       "failed": true
@@ -1538,22 +1539,22 @@ window.CATALOG = {
     },
     "https://volunteer.2027istanbul.org/": {
       "hash": "b9a4ad27951af2424b8248f0e441a1160d8696586258ee945e5744e3073c52db",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.icann.org/en/fellowship/how-to-apply": {
       "hash": "9f9829f57f493db4432c43bab378f5dc82af4a3a018eb15164732afda7ef653c",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.icann.org/en/fellowship/program-terms-and-conditions": {
       "hash": "18a3d8706cc20bdae88d74826b7934a06e67720bc9ced9270f794af00eb2491c",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.icann.org/en/nextgen/how-to-apply": {
       "hash": "e08ba3d83223eae7c88e3eb36c45352e5a74eaba29bfea3151c608a77dbaf8d9",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://iasociety.org/scholarships": {
@@ -1561,7 +1562,7 @@ window.CATALOG = {
     },
     "https://www.iasociety.org/sites/default/files/hivscience2027/GENEVA-2027_Terms-conditions_scholarships.pdf": {
       "hash": "4220e9e564bf9687b2f83cc94fcc2d628b30273290d64c2db8205431c7abe21c",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.iasociety.org/conferences/hivscience2027/about/key-dates": {
@@ -1569,40 +1570,40 @@ window.CATALOG = {
     },
     "https://ayfnhq.org/funded-track-spring-japan-culture-camp-2027/": {
       "hash": "a96cfd132164c637905150ef74a4f2fe9334214dcec7e07252cfd80680a1ac36",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "notice": "Deadline of submission: 15 January 2027 STEP 3 STEP 4 Announcement of phase 1"
     },
     "https://ayfnhq.org/fully-funded-vs-self-funded-japan-camp-2027-spring-winter/": {
       "hash": "550bcc90b342355b0abfcbbe95f73a1a5a03ac142b26537a8c084777308c6774",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://internationalvolunteerfellowship.org/international-volunteer-fellowship-azerbaijan-2027/": {
       "hash": "9d7a7869a32986132d383bba15fc9830a32ab58f311e105d10d5c3002f3b7642",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "notice": "Applications now open Apply for a Fully Funded Cultural Exchange Opportunity 120 Scholarships 15"
     },
     "https://internationalvolunteerfellowship.org/fullyfunded/": {
       "hash": "c5ece7bff630a947910f80c53d2fe5e6d3a11785bbdd1e84e63bb3628ab36fda",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://london.globalpeacechain.org/": {
       "hash": "5d6a64b6d963e5167ec2730d78f36da481e67ba739ec5f28c10351ca09b21b86",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "notice": "deadline 20 February 2027 What comes with your place Each card shows which places"
     },
     "https://london.globalpeacechain.org/apply/": {
       "hash": "ccadad4f97c0ea3dc559e4d9713cb4e34ca1e9a6afd980cfebc97fcf368d3a2a",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://peaceboat.org/english/volunteer/interpreter": {
       "hash": "6ebb40e54589b65b3fe350cf039a4411d0ea00549fea54098fce8fed5012a66c",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://tyen.tcs-asia.org/": {
@@ -1612,9 +1613,9 @@ window.CATALOG = {
       "failed": true
     },
     "https://admissions.kaust.edu.sa/study/internships": {
-      "hash": "fa71b051489efa7dd7e6f5cb1b73ec062df522199ba8c0be86829bc964e11720",
-      "checked": "2026-12-27T18:02+08:00",
-      "changed": "2026-12-27T18:02+08:00"
+      "hash": "94d0e820d2c46979c22c4cc64328dfb2926700c47a7a706efac5d15802baf0c3",
+      "checked": "2026-12-27T18:03+08:00",
+      "changed": "2026-12-27T18:03+08:00"
     },
     "https://www.oist.jp/admissions/research-internship/apply-research-internship": {
       "failed": true
@@ -1624,47 +1625,47 @@ window.CATALOG = {
     },
     "https://turkiyeburslari.gov.tr/fulltimeprograms": {
       "hash": "777bb16a4ae8b890f491ad4861102c36b0af97564c34ddd20c61e20f8124ba17",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "phase": "按年度招募"
     },
     "https://turkiyeburslari.gov.tr/scholarshipsprograms": {
       "hash": "b3bed0b9db3d0fd690abc924de69473cc7cdfbcf6d335b4a089b4e61d2d963ba",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027": {
       "hash": "eff9ba7aade2164939ebfdfe07362bfcb30a30af8c6be6bfec6d79c41bef4632",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "deadline": "2027-01-21T23:59:00+01:00",
       "notice": "Before 21/01/2027 at 23:59 (Geneva Time)"
     },
     "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters": {
       "hash": "ad8d989c02f256cb731fbfd382e23a3958a34615562cbc470b203ba88e26adc7",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://summer.epfl.ch/": {
       "hash": "b20c67cc68e242cbb4420270fd66d9685e85723a0bc321820c649fb5b9894c42",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": "",
       "deadline": "2027-11-28T23:59:00-12:00",
       "notice": "Deadline: Sunday closest to 1st December (Anywhere on Earth) Next Deadline: 28th November 2027"
     },
     "https://www.worldnomads.com/create/scholarships": {
       "hash": "90abc36122668ce7e822bc1f4ef74bc398771e73935faccafa3e3d92f108fa36",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.worldnomads.com/create/scholarships/photofilm/2024/faq": {
       "hash": "d82b3d2e65703d14a8930af19f4734ad781e5ae47d6f6008a9be6503e02836ff",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     },
     "https://www.worldnomads.com/create/scholarships/photofilm/2024/terms": {
       "hash": "4469a24c8c9d7686beef1253e0b6d3adce776d605be45882c364a6bc42e55bff",
-      "checked": "2026-12-27T18:02+08:00",
+      "checked": "2026-12-27T18:03+08:00",
       "changed": ""
     }
   }
