@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>申请截止日历 · 远行计划</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="calendar.css">
+<script defer src="data.js"></script>
+<script defer src="calendar.js"></script>
+</head>
+<body class="calPage">
+<header><div class="wrap bar"><a class="brand" href="index.html"><img src="favicon.svg" width="38" alt="">远行计划</a><a href="index.html">← 返回项目库</a></div></header>
+<main class="wrap">
+<section class="calHero">
+<p id="today"></p><h1>申请截止日历</h1>
+<p>按报名截止日安排申请，点击项目查看活动日期。</p>
+</section>
+<div class="calFilters">
+<input id="query" type="search" placeholder="搜索项目或目的地" aria-label="搜索项目或目的地">
+<select id="study" aria-label="我的学段"><option value="">全部学段</option><option>本科生</option><option>硕士生</option><option>博士生</option></select>
+<select id="type" aria-label="项目类型"><option value="">全部类型</option></select>
+<label><input id="own" type="checkbox">只看收藏</label>
+<label><input id="direct" type="checkbox">个人申请 · 不限院校专业</label>
+<button id="reset">重置</button>
+</div>
+<div class="calGrid">
+<section class="calBoard" aria-label="月历">
+<div class="calTop">
+<button id="prev" aria-label="上个月">‹</button>
+<select id="year" aria-label="年份"></select><select id="month" aria-label="月份"></select>
+<button id="next" aria-label="下个月">›</button>
+<button id="thisMonth">本月</button>
+</div>
+<div class="calDays calWeek" aria-hidden="true"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+<div class="calDays" id="days"></div>
+<div class="calLegend"><span>● 待截止</span><span>● 7 天内</span><span>● 已截止</span><button id="nearest">最近截止 →</button></div>
+<p class="calNote">近 7 天和近 30 天均含今天。准确时刻按北京时间显示。仅公布日期的项目保留公告原日，建议提前提交。未公布截止日的项目不排入日历。</p>
+</section>
+<section class="calPanel" aria-label="截止清单">
+<div class="calTabs"><button id="monthly">所选月</button><button id="soon">近 7 天</button><button id="later">近 30 天</button></div>
+<div class="calListHead"><h2 id="summary" aria-live="polite"></h2><button id="export">导出日历 ↓</button></div>
+<div id="agenda"></div>
+<p class="calNote">导出当前清单中未截止的项目为 .ics 文件，可导入手机或电脑日历。导入后不会自动同步更改。</p>
+</section>
+</div>
+<p id="info" role="status"></p>
+</main>
+<dialog id="popup" aria-labelledby="projectName"><button id="close" aria-label="关闭详情">×</button><div id="detail"></div></dialog>
+<footer class="wrap">远行计划　·　申请时间、资格和资助以主办方最新公告为准。</footer>
+</body></html>

@@ -1,0 +1,59 @@
+nav .calLink{white-space:nowrap;color:inherit;text-decoration:none;display:flex;align-items:center;height:100%;font-weight:600}
+nav .calLink:hover,.calPage button:hover{color:#00795f}
+@media(min-width:741px) and (max-width:950px){.bar nav{font-size:14px;gap:10px}.bar .brand{font-size:20px;white-space:nowrap}.bar #help{white-space:nowrap}}
+.calPage .bar,.calTop,.calFilters,.calLegend,.calTabs,.calListHead,.calActions{display:flex;align-items:center;gap:12px}
+.calPage .bar{height:70px;justify-content:space-between}
+.calPage .bar>a{text-decoration:none}
+.calHero{background:#e3f4ed url(landscape.svg) no-repeat right bottom;background-size:auto 100%;padding:28px 4%;margin:24px 0;border-radius:22px}
+.calHero h1{font-size:clamp(28px,4vw,42px);margin:4px 0 9px}
+.calHero p{color:#275d52;font-size:15px}
+#today{font-weight:700;letter-spacing:1px}
+.calFilters{margin:22px 0;flex-wrap:wrap;font-size:15px;gap:12px 18px}
+.calFilters label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.calFilters input[type=checkbox]{accent-color:#00765d;width:17px;height:17px;margin:0}
+.calFilters select,.calFilters input[type=search],.calTop select,.calTop button{background:white;border:1px solid #cfdfd9;border-radius:10px;min-height:41px;padding:5px 12px}
+.calFilters input[type=search]{flex:1;min-width:180px}
+.calFilters button,.calLegend button,#export{color:#006b55;font-weight:600;margin-left:auto}
+.calGrid{display:grid;grid-template-columns:1.45fr 1fr;gap:20px;align-items:start}
+.calBoard,.calPanel{background:white;border:1px solid #dce9e4;border-radius:21px;padding:22px;min-width:0;box-shadow:0 6px 20px #082f221f}
+.calTop{gap:7px}.calTop select{font-weight:bold;border:0;font-size:19px;padding:0 2px}
+.calTop button{font-size:25px;line-height:1;width:42px}
+#thisMonth{margin-left:auto;font-size:15px;width:auto}
+.calDays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.calWeek{text-align:center;color:#648077;margin:20px 0 10px;font-size:14px}
+.calDays button{border-radius:11px;min-height:75px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;background:#f7f9f8;font-weight:600;font-variant-numeric:tabular-nums}
+.calDays small{font-weight:500;font-size:13px}
+.calDays .has,.calLegend span:first-child{color:#00775e}
+.calDays .has{background:#e2f5ec}
+.calDays .urgent,.calLegend span:nth-child(2){color:#a14112}
+.calDays .urgent{background:#ffebdb}
+.calDays .pastDay,.calLegend span:nth-child(3){color:#67746e}
+.calDays button[aria-current=date]{box-shadow:inset 0 0 0 2px #009c7a}
+.calDays button:hover{outline:2px solid #72b6a4}
+.calDays button[aria-pressed=true],.calDays button[aria-pressed=true]:hover{background:#006c58;color:white}
+.calLegend{font-size:14px;flex-wrap:wrap;margin:16px 0}
+.calNote{font-size:13px;line-height:1.65;color:#536d66}
+.calTabs{border-radius:12px;background:#f0f5f3;padding:4px;gap:3px}
+.calTabs button{flex:1;padding:7px 0;border-radius:9px;font-size:15px}
+.calTabs button[aria-pressed=true]{background:white;box-shadow:0 2px 6px #13473518;color:#006750;font-weight:bold}
+.calListHead{margin:17px 0}.calListHead h2{font-size:19px}#export{font-size:14px}
+.calPage button:disabled{opacity:.42;cursor:default}
+#agenda{max-height:485px;overflow:auto;overscroll-behavior:contain;margin-bottom:15px}
+.calItem{border-top:1px solid #e3ece8;display:flex;padding:15px 3px;gap:10px;align-items:start}
+.calItem>button:first-child{flex:1;text-align:left;min-width:0}
+.calItem b,.calItem small{display:block}.calItem b{margin:4px 0;line-height:1.45}
+.calItem small{color:#567268}.calItem time{font-weight:600;color:#00775e;font-size:14px}
+.calItem .hot{color:#aa4514}.calItem .done{color:#687873}
+.calStar{font-size:24px;line-height:1.2;width:36px;padding:4px;color:#45695f}
+.calStar[aria-pressed=true]{color:#b36a08}
+.calEmpty{text-align:center;padding:46px 12px;color:#526e65}
+.calActions{flex-wrap:wrap;margin-top:16px}.calPage #detail h3{margin-top:18px}
+.calPage #detail h2{padding-right:25px}.calPage #info{margin-top:16px;color:#005e4a}
+@media(max-width:940px){.calGrid{grid-template-columns:1fr}.calHero{background-size:45% auto}.calHero p{max-width:58%}#agenda{max-height:none}}
+@media(max-width:600px){.calHero{background-image:none;padding:18px;margin:14px 0}.calHero p{max-width:none;font-size:13px}.calBoard,.calPanel{padding:13px;border-radius:16px}.calTop{gap:4px}.calTop select{font-size:16px}.calTop button{width:34px;padding:3px}.calDays{gap:3px}.calDays button{min-height:53px;border-radius:8px;font-size:15px}.calDays small{font-size:11px}.calLegend{font-size:12px;gap:6px}.calFilters{font-size:14px;gap:10px}.calFilters input[type=search]{flex-basis:100%}.calFilters select{min-width:0;flex:1}.calFilters button{font-size:13px}.calPage .brand{font-size:20px}.calListHead h2{font-size:17px}.calPage .bar{height:58px}.calListHead{gap:4px}}
+@media(max-width:600px){
+ .calFilters select{flex:1 1 42%;padding:6px}
+ .calFilters label{font-size:13px}
+ .calFilters{gap:10px 7px}
+ .calHero p{font-size:13px}
+}
