@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-27T23:56+08:00",
+  "run": "2026-12-28T00:19+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -35,7 +35,7 @@ window.DISCOVERY = {
     },
     {
       "source": "www.opportunitiescircle.com/feed/",
-      "count": 0
+      "count": 1
     },
     {
       "source": "ayfnhq.org/feed/",
@@ -127,6 +127,7 @@ window.DISCOVERY = {
       "kind": "高校交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [
         "硕士生"
       ],
@@ -140,7 +141,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": true,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -151,6 +152,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": true,
       "periods": [
@@ -167,7 +169,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": true,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -178,6 +180,7 @@ window.DISCOVERY = {
       "kind": "短期游学",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [
         "本科生",
         "硕士生"
@@ -192,7 +195,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": true,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -203,6 +206,7 @@ window.DISCOVERY = {
       "kind": "高校交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [
         "博士生"
       ],
@@ -216,7 +220,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -227,6 +231,7 @@ window.DISCOVERY = {
       "kind": "高校交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [
         "本科生"
       ],
@@ -240,7 +245,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -251,6 +256,7 @@ window.DISCOVERY = {
       "kind": "短期游学",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [
         "硕士生"
       ],
@@ -264,7 +270,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -275,6 +281,7 @@ window.DISCOVERY = {
       "kind": "高校交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [
         "本科生",
         "硕士生"
@@ -289,7 +296,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -300,6 +307,7 @@ window.DISCOVERY = {
       "kind": "短期游学",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [
         "本科生"
       ],
@@ -313,7 +321,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -324,6 +332,7 @@ window.DISCOVERY = {
       "kind": "短期游学",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [
         "本科生",
         "硕士生"
@@ -338,7 +347,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -349,6 +358,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": false,
       "periods": [
@@ -365,7 +375,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": true,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -401,6 +411,7 @@ window.DISCOVERY = {
       "kind": "高校交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [
         "本科生",
         "硕士生",
@@ -421,7 +432,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -432,6 +443,7 @@ window.DISCOVERY = {
       "kind": "高校交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [
         "本科生",
         "硕士生",
@@ -447,7 +459,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -458,6 +470,7 @@ window.DISCOVERY = {
       "kind": "文化交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [
         "博士生"
       ],
@@ -471,7 +484,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -482,6 +495,7 @@ window.DISCOVERY = {
       "kind": "文化交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": false,
       "periods": [
@@ -498,7 +512,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -536,6 +550,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": false,
       "periods": [],
@@ -547,7 +562,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": true,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -558,6 +573,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [
@@ -574,7 +590,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": true,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -585,6 +601,7 @@ window.DISCOVERY = {
       "kind": "短期游学",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": true,
       "periods": [
@@ -601,7 +618,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -612,6 +629,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": false,
       "periods": [],
@@ -623,7 +641,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -634,6 +652,7 @@ window.DISCOVERY = {
       "kind": "短期游学",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [
         "本科生"
       ],
@@ -647,7 +666,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -658,6 +677,7 @@ window.DISCOVERY = {
       "kind": "国际志愿者",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [],
@@ -669,7 +689,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -680,6 +700,7 @@ window.DISCOVERY = {
       "kind": "高校交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [
         "本科生"
       ],
@@ -698,8 +719,31 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
+    },
+    {
+      "title": "FM Kirby Foundation Summer Internship Program 2027",
+      "url": "https://www.opportunitiescircle.com/fm-kirby-foundation-summer-internship-program/",
+      "source": "opportunitiescircle.com",
+      "published": "2026-12-28",
+      "kind": "高校交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "found": "2026-12-28"
     },
     {
       "title": "AYFN Japan Spring Culture Camp 2027 (Fully Funded)",
@@ -709,6 +753,7 @@ window.DISCOVERY = {
       "kind": "文化交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": false,
       "periods": [
@@ -725,7 +770,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -736,6 +781,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": true,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": true,
       "periods": [
@@ -752,7 +798,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": true,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -763,6 +809,7 @@ window.DISCOVERY = {
       "kind": "短期游学",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": false,
       "periods": [
@@ -779,7 +826,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -790,6 +837,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": false,
       "periods": [
@@ -806,7 +854,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -817,6 +865,7 @@ window.DISCOVERY = {
       "kind": "文化交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": false,
       "periods": [],
@@ -828,7 +877,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -839,6 +888,7 @@ window.DISCOVERY = {
       "kind": "国际志愿者",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [],
@@ -850,7 +900,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -861,6 +911,7 @@ window.DISCOVERY = {
       "kind": "短期游学",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [
@@ -877,7 +928,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -888,6 +939,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [],
@@ -899,7 +951,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -910,6 +962,7 @@ window.DISCOVERY = {
       "kind": "国际志愿者",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [],
@@ -921,7 +974,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -932,6 +985,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": true,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": true,
       "periods": [
@@ -948,7 +1002,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -959,6 +1013,7 @@ window.DISCOVERY = {
       "kind": "短期游学",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [
@@ -975,7 +1030,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -986,6 +1041,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": true,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": false,
       "periods": [
@@ -1002,7 +1058,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": true,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -1013,6 +1069,7 @@ window.DISCOVERY = {
       "kind": "国际志愿者",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [],
@@ -1024,7 +1081,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -1035,6 +1092,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": true,
       "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": false,
       "periods": [
@@ -1051,7 +1109,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": true,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -1089,6 +1147,7 @@ window.DISCOVERY = {
       "kind": "文化交流",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [],
@@ -1100,7 +1159,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -1111,6 +1170,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [],
@@ -1122,7 +1182,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
@@ -1133,6 +1193,7 @@ window.DISCOVERY = {
       "kind": "青年论坛",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [],
@@ -1144,7 +1205,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "found": "2026-12-27"
     }
   ],
