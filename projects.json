@@ -853,7 +853,25 @@
     "allIn": false,
     "flex": true,
     "campus": false,
-    "priority": 2
+    "priority": 2,
+    "reviews": [
+      {
+        "author": "liv-well-999",
+        "tone": "差评",
+        "when": "美国某农场 · 年份未注明",
+        "source": "Reddit · WWOOF 参与者自述",
+        "url": "https://www.reddit.com/r/WWOOF/comments/1lxzt4c/",
+        "summary": "作者在美国一处农场待了两个月，觉得工时安排严格、学习机会少，与此前看到的好评差距很大。这条评价针对该次接待。"
+      },
+      {
+        "author": "Impressive-Bug-9133",
+        "tone": "褒贬并存",
+        "when": "多个农场 · 年份未注明",
+        "source": "Reddit · WWOOF 参与者跟帖",
+        "url": "https://www.reddit.com/r/WWOOF/comments/1lxzt4c/comment/n2qnmwc/",
+        "summary": "作者曾因住宿条件差提前离开，也遇到过一起做饭、交流融洽、学到很多东西的农场。不同接待点的食宿和学习体验差异很大。"
+      }
+    ]
   },
   {
     "id": "games",

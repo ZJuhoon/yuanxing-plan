@@ -2,16 +2,6 @@
   "items": {
     "aha": [
       {
-        "author": "Marc Tan",
-        "summary": "Marc Tan以工作人员身份参与多个项目，称项目带来的强烈社区归属感促使其持续投入，身边总遇到温暖友善的人。",
-        "tone": "好评",
-        "url": "https://www.goabroad.com/providers/all-hands-hearts-1?directory_id=2&volunteer_type_id=18&duration_id=1",
-        "source": "goabroad.com · 机构采访",
-        "when": "原文日期未确认",
-        "checked": "2026-12-27",
-        "proof": "e19d8ced567d59d44b26084d673929d217d6d208245876ca105de03d9f47c1ad"
-      },
-      {
         "author": "Liz Jacobs",
         "summary": "Liz Jacobs在飓风艾达路易斯安那救灾中担任志愿者，感受到团队互助，随后加入加州山火项目并转为全职员工，从一线工作走向内容创作岗位。",
         "tone": "好评",
@@ -28,7 +18,7 @@
         "summary": "英国参与者Jake Acton表示，参加GMP后与团队合作更有信心，公开演讲能力显著提升，并结识了一群国际人脉。",
         "tone": "好评",
         "url": "https://www.linkedin.com/posts/uniqlo_each-year-fast-retailings-global-management-activity-7425448194584522752-nB-C",
-        "source": "linkedin.com · 机构采访",
+        "source": "linkedin.com · 主办方选登",
         "when": "来源日期 2026-02-06",
         "checked": "2026-12-27",
         "proof": "2b108fe30dffe5aa6d16d5c3701f3032c41008213d05601280ee61dd62d7c677"
@@ -56,7 +46,7 @@
     "searched": 8,
     "attempts": 8,
     "read": 16,
-    "added": 4,
+    "added": 3,
     "errors": 0
   },
   "checked": {
@@ -64,5 +54,8 @@
     "faroe": "2026-12-27",
     "gmp": "2026-12-27",
     "hli": "2026-12-27"
-  }
+  },
+  "excluded": [
+    "e19d8ced567d59d44b26084d673929d217d6d208245876ca105de03d9f47c1ad"
+  ]
 }

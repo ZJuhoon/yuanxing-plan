@@ -10,7 +10,7 @@ window.CATALOG = {
     "searched": 8,
     "attempts": 8,
     "read": 16,
-    "added": 4,
+    "added": 3,
     "errors": 0
   },
   "run": "2026-12-27T18:41+08:00",
@@ -235,16 +235,6 @@ window.CATALOG = {
       "campus": false,
       "priority": 3,
       "reviews": [
-        {
-          "author": "Marc Tan",
-          "summary": "Marc Tan以工作人员身份参与多个项目，称项目带来的强烈社区归属感促使其持续投入，身边总遇到温暖友善的人。",
-          "tone": "好评",
-          "url": "https://www.goabroad.com/providers/all-hands-hearts-1?directory_id=2&volunteer_type_id=18&duration_id=1",
-          "source": "goabroad.com · 机构采访",
-          "when": "原文日期未确认",
-          "checked": "2026-12-27",
-          "proof": "e19d8ced567d59d44b26084d673929d217d6d208245876ca105de03d9f47c1ad"
-        },
         {
           "author": "Liz Jacobs",
           "summary": "Liz Jacobs在飓风艾达路易斯安那救灾中担任志愿者，感受到团队互助，随后加入加州山火项目并转为全职员工，从一线工作走向内容创作岗位。",
@@ -643,7 +633,7 @@ window.CATALOG = {
           "summary": "英国参与者Jake Acton表示，参加GMP后与团队合作更有信心，公开演讲能力显著提升，并结识了一群国际人脉。",
           "tone": "好评",
           "url": "https://www.linkedin.com/posts/uniqlo_each-year-fast-retailings-global-management-activity-7425448194584522752-nB-C",
-          "source": "linkedin.com · 机构采访",
+          "source": "linkedin.com · 主办方选登",
           "when": "来源日期 2026-02-06",
           "checked": "2026-12-27",
           "proof": "2b108fe30dffe5aa6d16d5c3701f3032c41008213d05601280ee61dd62d7c677"
@@ -909,7 +899,25 @@ window.CATALOG = {
       "allIn": false,
       "flex": true,
       "campus": false,
-      "priority": 2
+      "priority": 2,
+      "reviews": [
+        {
+          "author": "liv-well-999",
+          "tone": "差评",
+          "when": "美国某农场 · 年份未注明",
+          "source": "Reddit · WWOOF 参与者自述",
+          "url": "https://www.reddit.com/r/WWOOF/comments/1lxzt4c/",
+          "summary": "作者在美国一处农场待了两个月，觉得工时安排严格、学习机会少，与此前看到的好评差距很大。这条评价针对该次接待。"
+        },
+        {
+          "author": "Impressive-Bug-9133",
+          "tone": "褒贬并存",
+          "when": "多个农场 · 年份未注明",
+          "source": "Reddit · WWOOF 参与者跟帖",
+          "url": "https://www.reddit.com/r/WWOOF/comments/1lxzt4c/comment/n2qnmwc/",
+          "summary": "作者曾因住宿条件差提前离开，也遇到过一起做饭、交流融洽、学到很多东西的农场。不同接待点的食宿和学习体验差异很大。"
+        }
+      ]
     },
     {
       "id": "games",
