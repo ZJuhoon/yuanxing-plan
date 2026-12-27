@@ -19,3 +19,8 @@ for(let r of [...CATALOG.projects,...DISCOVERY.items]){
 }
 console.log('Checked event windows and month selection')
 
+const independent=CATALOG.projects.filter(p=>p.independent)
+for(const p of independent)assert(!p.chinaPending&&p.short&&p.public&&!p.campus,p.id)
+const inJuly=id=>matchingSessions(independent.find(p=>p.id===id),new Set(['2027-07']),'2026-12-28')
+assert.deepEqual(inJuly('trailthree'),[['2027-07-04','2027-07-24']])
+assert.deepEqual(inJuly('trailfour'),[])
