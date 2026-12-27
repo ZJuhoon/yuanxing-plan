@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-28T00:19+08:00",
+  "run": "2026-12-28T00:28+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -540,29 +540,6 @@ window.DISCOVERY = {
       "meals": true,
       "round": true,
       "checked": "2026-12-27",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "Youth Diplomacy Convention 2027 in Belgium | YDC Belgium",
-      "url": "https://scholarshipscorner.website/youth-diplomacy-convention-202-belgium/",
-      "source": "scholarshipscorner.website",
-      "published": "2026-11-25",
-      "kind": "青年论坛",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": true,
-      "levels": [],
-      "studentHint": false,
-      "periods": [],
-      "age": "年龄待核实",
-      "deadline": "",
-      "globalHint": true,
-      "fee": true,
-      "flight": true,
-      "bed": true,
-      "meals": true,
-      "round": true,
-      "checked": "2026-12-28",
       "found": "2026-12-27"
     },
     {
