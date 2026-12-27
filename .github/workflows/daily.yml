@@ -27,7 +27,7 @@ jobs:
         continue-on-error: true
         timeout-minutes: 5
         env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.PLAN }}
         run: python enrich.py
       - run: python update.py
       - run: node --check site/app.js && node --check site/data.js && node --check site/discoveries.js
