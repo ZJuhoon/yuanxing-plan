@@ -74,6 +74,15 @@ def main():
     data=json.loads(OUT.read_text('utf8')[len(PREFIX):])
     sources=json.loads((BASE/'.notices.json').read_text('utf8'))
     day=datetime.now(timezone(timedelta(hours=8))).date().isoformat()
+    import global_search
+    try:
+        global_search.refresh(data,token,datetime.fromisoformat(day).date())
+    except Exception as err:
+        print('::warning::Global search stopped:',type(err).__name__)
+    # Save search results before optional legacy summaries.
+    checkpoint=OUT.with_suffix('.tmp')
+    checkpoint.write_text(PREFIX+json.dumps(data,ensure_ascii=False,indent=2).replace('<',r'\u003c')+'\n',encoding='utf8')
+    checkpoint.replace(OUT)
     process(data,sources,token,day)
     tmp=OUT.with_suffix('.tmp')
     tmp.write_text(PREFIX+json.dumps(data,ensure_ascii=False,indent=2).replace('<',r'\u003c')+'\n',encoding='utf8')

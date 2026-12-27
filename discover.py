@@ -254,6 +254,7 @@ def main():
     data={'run':CLOCK.isoformat(timespec='minutes'),'feeds':[dict(source=f,count=None if rows is None else len(rows)) for f,rows in zip(FEEDS+listings,feeds)],'items':list(unique.values())[:400]}
     excerpt={r['url']:r.pop('_excerpt','') for r in data['items']}
     (ROOT/'.notices.json').write_text(json.dumps(excerpt,ensure_ascii=False),encoding='utf8')
+    if 'web' in old:data['web']=old['web']
     if 'aiUsage' in old:data['aiUsage']=old['aiUsage']
     OUT.write_text(PREFIX+json.dumps(data,ensure_ascii=False,indent=2).replace('<',r'\u003c')+'\n',encoding='utf8')
     print('Discovery:',sum(x is not None for x in feeds),'feeds,',len(data['items']),'candidates')
