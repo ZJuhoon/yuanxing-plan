@@ -245,7 +245,7 @@ document.addEventListener('click',e=>{
  if(d.open)details(projects.find(p=>p.id===d.open))
  if(d.save){saved.has(d.save)?saved.delete(d.save):saved.add(d.save);try{localStorage.setItem('horizon-saved',JSON.stringify([...saved]))}catch{}render();document.querySelector('[data-save="'+d.save+'"]')?.focus({preventScroll:true})}
  if(b.id==='close')dlg.close()
- if(b.id==='help')show('<h2>如何判断能否免费出行？</h2><h3>先看资格，再看费用</h3><p>面向中国在读本科生、硕士生和博士生，收录有申请路径或曾有参与机会的境外项目。免学费、旅费报销和按需资助含义不同。请逐项核对机票、住宿、签证、保险和垫付款。未成年人请与监护人共同确认。</p><h3>更新方式</h3><p>“每日发现”自动收集近期发布的外部线索，未核实的内容与中文项目库分开展示。“在读限定”要求具备学籍。“不限在读”面向更广泛人群，学生也可关注。学段只做初筛，另需核对年级、语言、专业、毕业时间和国籍。“旅费与食宿均有支持”包含差额补助及竞争席位，不代表全部免费。筛选已知报名开销不能保证零费用。仓库启用自动任务后每天巡检官网，部分格式明确的截止时间会自动更新。没有统一年龄的项目以学段和经历为准。往届条款不代表新一轮。收藏只存在当前浏览器。</p>')
+ if(b.id==='help')show('<h2>如何判断能否免费出行？</h2><h3>先看资格，再看费用</h3><p>面向中国在读本科生、硕士生和博士生，收录有申请路径或曾有参与机会的境外项目。免学费、旅费报销和按需资助含义不同。请逐项核对机票、住宿、签证、保险和垫付款。未成年人请与监护人共同确认。</p><h3>更新方式</h3><p>“每日发现”自动收集近期发布的外部线索，未核实的内容与中文项目库分开展示。“在读限定”要求具备学籍。“不限在读”面向更广泛人群，学生也可关注。学段只做初筛，另需核对年级、语言、专业、毕业时间和国籍。“旅费与食宿均有支持”包含差额补助及竞争席位，不代表全部免费。筛选已知报名开销不能保证零费用。每天巡检官网和普通订阅源，部分格式明确的截止时间会自动更新。DeepSeek 项目搜索与往届评价核对计划于每周日北京时间 06:23 运行。没有统一年龄的项目以学段和经历为准。往届条款不代表新一轮。收藏只存在当前浏览器。</p>')
 })
 $('announced').onchange=render;$('searchResults').onchange=render;$('feed').onchange=render;$('filters').oninput=render;$('q').oninput=render
 $('search').onsubmit=e=>{e.preventDefault();render();$('filters').scrollIntoView()}

@@ -1,7 +1,9 @@
 name: Daily updates and Pages
 on:
   schedule:
-    - cron: '23 22 * * *'
+    # UTC Saturday 22:23 is Sunday 06:23 in Beijing.
+    - cron: '23 22 * * 6'
+    - cron: '23 22 * * 0-5'
   workflow_dispatch:
   push:
     branches: [main, master]
@@ -24,12 +26,14 @@ jobs:
       - run: python -m unittest -q
       - run: python discover.py
       - name: Optional DeepSeek summaries
+        if: github.event_name == 'schedule' && github.event.schedule == '23 22 * * 6' && github.run_attempt == '1'
         continue-on-error: true
         timeout-minutes: 5
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.PLAN }}
         run: python enrich.py
       - name: Search and cross-check participant reviews
+        if: github.event_name == 'schedule' && github.event.schedule == '23 22 * * 6' && github.run_attempt == '1'
         continue-on-error: true
         timeout-minutes: 9
         env:
