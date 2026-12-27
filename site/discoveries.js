@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-27T17:48+08:00",
+  "run": "2026-12-27T17:55+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -446,6 +446,30 @@ window.DISCOVERY = {
       "flight": true,
       "bed": true,
       "meals": true,
+      "round": false,
+      "checked": "2026-12-27",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "Besample Dissertation Grant 2026–27: Apply for Cross-Cultural PhD Research Support in 20 Countries",
+      "url": "https://opportunitiesforyouth.org/2026/10/26/besample-dissertation-grant-2026-27-apply-for-cross-cultural-phd-research-support-in-20-countries/",
+      "source": "opportunitiesforyouth.org",
+      "published": "2026-10-26",
+      "kind": "文化交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "levels": [
+        "博士生"
+      ],
+      "studentHint": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": true,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
       "round": false,
       "checked": "2026-12-27",
       "found": "2026-12-27"
@@ -1100,5 +1124,9 @@ window.DISCOVERY = {
   "aiUsage": {
     "date": "2026-12-27",
     "calls": 0
+  },
+  "web": {
+    "rows": [],
+    "status": "no_key"
   }
 }
