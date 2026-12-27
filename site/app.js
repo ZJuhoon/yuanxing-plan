@@ -73,6 +73,7 @@ function period(p){
  const sessions=mode==='history'?(p.periods||[]):matchingSessions(p,months,today()).filter(pair=>!months.size||!p.deadlines||p.deadlines[p.periods.indexOf(pair)]>=today())
  if(!sessions.length&&p.kind==='高校交换')return '具体起止日以接收院系校历为准'
  if(!sessions.length)return p.flex?'日期可协商或按批次核实':'活动日期待核实'
+ if(p.id==='taizeweek'&&sessions.length>5)return '2027 年 1 月底至 12 月，按周参加 · 所选范围内 '+sessions.length+' 个完整周次'
  return sessions.map(([a,b])=>a+' 至 '+(a.slice(0,4)===b.slice(0,4)?b.slice(5):b)+(p.deadlines?'（'+p.deadlines[p.periods.findIndex(pair=>pair[0]===a)]+(p.deadlines[p.periods.findIndex(pair=>pair[0]===a)]<today()?' 已过期）':' 截止）'):'')).join(' / ')
 }
 function clearTime(){months.clear();$('flex').checked=false}
@@ -138,7 +139,7 @@ const fit=window.MajorFit
 let major=''
 const picker=$('majorPicker'),query=$('majorQuery')
 const usesMajor=()=>mode==='all'||mode==='saved'
-const recommendation=p=>major&&usesMajor()?fit.match(major,p.id):null
+const recommendation=p=>major&&usesMajor()?(fit.match(major,p.id)||(route==='direct'&&p.independent?{label:'不限专业',task:p.tip}:null)):null
 function majorButton(name){
  return '<button data-major="'+escapeText(name)+'" aria-pressed="'+(major===name)+'">'+escapeText(name)+'</button>'
 }
@@ -193,6 +194,7 @@ function fitDetails(p){
  return '<h3>专业匹配</h3>'+fitText(p)+'<p>'+(fit.open[p.id]||'可关注的专业：'+names.join('、'))+'</p><p class="muted">这些是实践方向建议，不能代替主办方的专业、学历和经历要求。</p>'
 }
 const routes={
+ direct:{note:'个人申请，无指定院校或专业。仍需核对年龄、语言和经历。申请费不保证获奖，机票补助可能有上限，会议餐不等于一日三餐。'},
  exchange:{kinds:['高校交换'],note:'先查本校协议和提名截止时间。免外方学费不等于免机票食宿。无协议可了解赫尔辛基大学独立访学。'},
  polar:{kinds:['南极科研资助'],note:'以下为中国学生有资格路径的研究资助、研修及参会项目，没有已核实的个人免费登船名额。'},
  funded:{kinds:['交换资助','国际实习','科研实习','短期交流'],note:'核对津贴与报销范围，部分项目须先取得学校推荐、交换资格或实习邀请。'}
@@ -208,8 +210,8 @@ function setRoute(value){
  history.replaceState(null,'',url)
 }
 function matches(p){
- if(route&&!routes[route].kinds.includes(p.kind))return false
- if(major){
+ if(route==='direct' ? !p.independent||p.late||p.future : route&&!routes[route].kinds.includes(p.kind))return false
+ if(major&&route!=='direct'){
   const m=recommendation(p)
   if(!m||(m.rank===2&&!$('includeOpen').checked))return false
  }
