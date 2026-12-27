@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-27T19:23+08:00",
+  "run": "2026-12-27T23:56+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -11,7 +11,7 @@ window.DISCOVERY = {
     },
     {
       "source": "opportunitiescorners.com/category/exchange-programs/feed/",
-      "count": 2
+      "count": 3
     },
     {
       "source": "opportunitiescorners.com/category/conferences/feed/",
@@ -697,6 +697,33 @@ window.DISCOVERY = {
       "flight": false,
       "bed": true,
       "meals": false,
+      "round": false,
+      "checked": "2026-12-27",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "AYFN Japan Spring Culture Camp 2027 (Fully Funded)",
+      "url": "https://opportunitiescorners.com/ayfn-japan-spring-culture-camp-2027/",
+      "source": "opportunitiescorners.com",
+      "published": "2026-12-27",
+      "kind": "文化交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [
+        [
+          "2027-04-12",
+          "2027-04-16"
+        ]
+      ],
+      "age": "年龄待核实",
+      "deadline": "2027-01-15",
+      "globalHint": true,
+      "fee": true,
+      "flight": true,
+      "bed": true,
+      "meals": true,
       "round": false,
       "checked": "2026-12-27",
       "found": "2026-12-27"
