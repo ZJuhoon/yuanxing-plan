@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-27T18:03+08:00",
+  "run": "2026-12-27T18:05+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -47,7 +47,7 @@ window.DISCOVERY = {
     },
     {
       "source": "www.scholarshipregion.com/feed/",
-      "count": null
+      "count": 0
     },
     {
       "source": "opportunitiesforyouth.org/category/volunteering/feed/",
