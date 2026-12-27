@@ -1124,159 +1124,14 @@ window.DISCOVERY = {
   "web": {
     "rows": [
       {
-        "name": "Deep Field Fellowship",
-        "kind": "青年论坛",
-        "place": "美国旧金山",
-        "age": "未说明",
-        "eligibility": "所有国籍可申请，包括学生和专业人士；无需技术背景；须全职在旧金山参加八周",
-        "cost": "全额资助，含往返机票、住宿、餐食和1万美元津贴；项目免费，未提申请费；需自付旅行及医疗保险",
-        "advice": "关注首轮截止日期，按要求不使用AI完成申请；确认8周全职参与及赞助规则",
-        "url": "https://fellowshipsguide.com/2027-deep-field-fellowship/",
-        "original": "Deep Field Fellowship in San Francisco, USA 2027 - Fellowships Guide",
-        "digest": "6fad8dbbe3b25b0a2425d22a8dcfafb0400bd4a54c3dde88d02e3437b7805aa6",
-        "published": "2026-12-26",
-        "levels": [
-          "本科生",
-          "硕士生",
-          "博士生"
-        ],
-        "periods": [],
-        "deadline": "2027-01-24",
-        "duration": 56,
-        "china": "world",
-        "air": "return",
-        "fee": "no",
-        "proof": {
-          "air": "Return flights to San Francisco",
-          "bed": "Free housing and food for eight weeks",
-          "food": "Free housing and food for eight weeks",
-          "china": "People of all nationalities can apply, including students and professionals."
-        },
-        "strong": true,
-        "found": "2026-12-27",
-        "checked": "2026-12-27"
-      },
-      {
-        "name": "2027年全球青年大会（GYC）",
-        "kind": "青年论坛",
-        "place": "德国柏林",
-        "age": "18–45",
-        "eligibility": "面向所有国籍的青年、学生、专业人士；申请者需符合公开征集条件",
-        "cost": "最高可申请全额资助档，含全额往返国际机票、共享住宿、会议餐、签证费及支持；未提申请费；其他个人费用未说明",
-        "advice": "竞争名额70个全额资助；确认行程和会务安排后尽早申请",
-        "url": "https://www.linkedin.com/posts/headway-isa_gyc2027-hisa-fullyfundedscholarships-activity-7542235260416126977-47I4",
-        "original": "#gyc2027 #hisa #fullyfundedscholarships #germanyscholarships #youthleadership | HISA - Public Policy Research Institute",
-        "digest": "7d207d3d473f9d5a787a7b223e14f0552aa38548b72673b7f1f25f0ab880713c",
-        "published": "2026-12-25",
-        "levels": [
-          "本科生",
-          "硕士生",
-          "博士生"
-        ],
-        "periods": [
-          [
-            "2027-06-01",
-            "2027-06-04"
-          ]
-        ],
-        "deadline": "2027-03-10",
-        "duration": 4,
-        "china": "world",
-        "air": "return",
-        "fee": "unknown",
-        "proof": {
-          "air": "International round-trip airfare",
-          "bed": "4-star shared accommodation",
-          "food": "Meals during the Convention",
-          "china": "Open to all nationalities"
-        },
-        "strong": true,
-        "found": "2026-12-27",
-        "checked": "2026-12-27"
-      },
-      {
-        "name": "BlueDot Deep Field Fellowship 2027",
-        "kind": "青年论坛",
-        "place": "美国旧金山",
-        "age": "未说明",
-        "eligibility": "任何国家、从本科到职业后期人士均可申请；无需技术背景；需全程全职线下参加八周",
-        "cost": "免费；承担往返旧金山机票、八周住宿与餐食、项目本地交通、签证或ESTA费、1万美元津贴；需自行购买旅行及医疗保险；未另提申请费",
-        "advice": "分三轮申请，每轮20-30人；需全程线下；注意部分国家无法收款",
-        "url": "https://opportunitylab.net/bluedot-deep-field-fellowship-2027/",
-        "original": "BlueDot Deep Field Fellowship 2027 in San Francisco: Flights, Housing, Food and a US$10,000 Stipend to Study AI Safety (Open Worldwide, Apply by 24 January)",
-        "digest": "b1cfccf7fab58a7f5fe081635ac6ab54af25020a42f95a7f4cfcd7955d2545d3",
-        "published": "2026-12-25",
-        "levels": [
-          "本科生",
-          "硕士生",
-          "博士生"
-        ],
-        "periods": [
-          [
-            "2027-03-08",
-            "2027-04-30"
-          ]
-        ],
-        "deadline": "2027-01-24",
-        "duration": 54,
-        "china": "world",
-        "air": "return",
-        "fee": "unknown",
-        "proof": {
-          "air": "Return flights to San Francisco",
-          "bed": "Housing and food for the eight weeks",
-          "food": "Housing and food for the eight weeks",
-          "china": "Applicants from any country"
-        },
-        "strong": true,
-        "found": "2026-12-27",
-        "checked": "2026-12-27"
-      },
-      {
-        "name": "Yenching Global Symposium 2027",
-        "kind": "青年论坛",
-        "place": "中国海南",
-        "age": "1996年5月以后出生",
-        "eligibility": "所有国籍可申请；须为本科最后一年或已获学士学位；须全程参加四天",
-        "cost": "境外代表获往返机票、住宿和餐食；在华代表活动费用全包；签证费自付；无申请费提及",
-        "advice": "竞争激烈，6000余份申请约100席；需全程参加，提前规划签证",
-        "url": "https://youthworkshub.org/38529",
-        "original": "🇨🇳 Yenching Global Symposium 🌏 Delegate Call in Hainan, China 🎤 (Flights, Housing and Meals Covered)",
-        "digest": "1b7b42f0c83c94ac95a5a421918df1fdb693d0a3e027ebe1b540ec95a1c313d6",
-        "published": "2026-12-12",
-        "levels": [
-          "本科生"
-        ],
-        "periods": [
-          [
-            "2027-04-15",
-            "2027-04-18"
-          ]
-        ],
-        "deadline": "2027-01-11",
-        "duration": 4,
-        "china": "world",
-        "air": "return",
-        "fee": "unknown",
-        "proof": {
-          "air": "Delegates from outside China get round-trip airfare, housing and food",
-          "bed": "Delegates from outside China get round-trip airfare, housing and food",
-          "food": "Delegates from outside China get round-trip airfare, housing and food",
-          "china": "Applications are open to all nationalities."
-        },
-        "strong": true,
-        "found": "2026-12-27",
-        "checked": "2026-12-27"
-      },
-      {
-        "name": "Global Youth Convention 2027",
+        "name": "柏林全球青年大会 2027",
         "kind": "青年论坛",
         "place": "德国柏林",
         "age": "18至45岁",
         "eligibility": "任何国家申请人均可申请；欢迎学生、研究者、志愿者等",
-        "cost": "全额资助档含往返国际机票、四星酒店住宿和餐食；须缴20美元申请费；签证支持不保证获批",
-        "advice": "只分析最高全额档，仅70个名额竞争激烈；需自付20美元申请费",
-        "url": "https://myunipal.app/blog/global-youth-convention-2027-in-berlin-opens-300-scholarship-seats-stb3",
+        "cost": "申请费 20 美元。300 个奖学金席位中仅 70 个全额名额含国际往返机票、合住、早餐和会议餐。",
+        "advice": "用实际社区活动说明你的贡献和参会动机。确认奖项等级及机票安排后再订票。",
+        "url": "https://headwayinstitute.org/global-youth-convention-2027-berlin/",
         "original": "Global Youth Convention 2027 in Berlin opens 300 scholarship seats",
         "digest": "fdc3ec81c976c3449bf88e2cadc64e0f55701be73760ef42e0b792628e3e0749",
         "published": "2026-12-06",
@@ -1297,14 +1152,67 @@ window.DISCOVERY = {
         "air": "return",
         "fee": "yes",
         "proof": {
-          "air": "Fully funded delegates receive round‑trip international airfare",
-          "bed": "shared four‑star hotel accommodation and meals",
-          "food": "shared four‑star hotel accommodation and meals",
-          "china": "Applicants aged 18 to 45 from any country may apply."
+          "air": "International Roundtrip Airfare",
+          "bed": "4 star Shared Accommodation",
+          "food": "Summit Meals & Daily Breakfast",
+          "china": "All nationalities are welcome"
         },
         "strong": true,
         "found": "2026-12-27",
-        "checked": "2026-12-27"
+        "checked": "2026-12-27",
+        "manual": true
+      },
+      {
+        "name": "BlueDot 旧金山 AI 安全研修项目",
+        "kind": "短期游学",
+        "place": "美国旧金山",
+        "age": "未说明",
+        "eligibility": "全球可申请，面向本科及以上等背景。需连续八周线下全职参加，先确认学业安排。",
+        "cost": "主办方承担往返航班、食宿及指定交通，旅行与医疗保险自理。官网明确无法向中国汇款，不能把现金津贴计入预算。",
+        "advice": "请先书面确认中国出发的机票是否由主办方直接预订，尤其注意付款地区限制。各轮截止日期不同。",
+        "url": "https://bluedot.org/programs/deep-field",
+        "original": "BlueDot Deep Field Fellowship 2027 in San Francisco: Flights, Housing, Food and a US$10,000 Stipend to Study AI Safety (Open Worldwide, Apply by 24 January)",
+        "digest": "b1cfccf7fab58a7f5fe081635ac6ab54af25020a42f95a7f4cfcd7955d2545d3",
+        "published": "2026-12-25",
+        "levels": [
+          "本科生",
+          "硕士生",
+          "博士生"
+        ],
+        "periods": [
+          [
+            "2027-03-08",
+            "2027-04-30"
+          ],
+          [
+            "2027-04-12",
+            "2027-06-04"
+          ],
+          [
+            "2027-05-17",
+            "2027-07-09"
+          ]
+        ],
+        "deadline": "2027-04-04",
+        "duration": 54,
+        "china": "world",
+        "air": "return",
+        "fee": "unknown",
+        "proof": {
+          "air": "Flights to San Francisco and back",
+          "bed": "Housing in San Francisco",
+          "food": "housing and food",
+          "china": "apply from anywhere in the world"
+        },
+        "strong": false,
+        "found": "2026-12-27",
+        "checked": "2026-12-27",
+        "manual": true,
+        "deadlines": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-04-04"
+        ]
       }
     ],
     "status": "ok",
@@ -1313,7 +1221,7 @@ window.DISCOVERY = {
     "ok": 12,
     "hits": 220,
     "screened": 20,
-    "added": 5,
+    "added": 2,
     "domains": 65,
     "errors": [],
     "eligible": 84,

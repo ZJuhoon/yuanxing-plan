@@ -129,9 +129,33 @@ def safe_field(value,limit=180):
         r'(?i)https?:|www\.|[<>@]|sk-|微信|转账|扫码|加群|联系我|保证录取',value):raise ValueError()
     return normalized(value)
 
+def domestic(place):
+    return bool(re.search(r'中国|境内|线上|北京|上海|天津|重庆|香港|澳门|海南|台湾|广东|浙江|江苏|深圳|广州|杭州|南京|武汉|成都|西安|厦门|青岛|长沙|福建|广西|云南|四川|贵州|甘肃|青海|西藏|新疆|宁夏|内蒙古|山东|江西|山西|陕西|河北|河南|安徽|湖北|湖南|辽宁|吉林|黑龙江|\b(?:china|prc|beijing|shanghai|hainan|guangzhou|shenzhen|hong kong|online)\b',place,re.I))
+
+def same_event(a,b):
+    if a['url']==b['url']:return True
+    if a['deadline'] and b['deadline'] and a['deadline']!=b['deadline']:return False
+    if a['periods'] and b['periods'] and not any(x in b['periods'] for x in a['periods']):return False
+    if signature(a['original'])==signature(b['original']):return True
+    if fold(a['place'])!=fold(b['place']):return False
+    names=[re.sub(r'20\d\d年?', '',fold(r['name'])) for r in [a,b]]
+    if min(map(len,names))>=6 and (names[0] in names[1] or names[1] in names[0]):return True
+    return bool(a['deadline'] and a['deadline']==b['deadline'] and a['periods'] and
+                a['periods']==b['periods'] and a['kind']==b['kind'] and
+                re.findall(r'\d+',a['age'])==re.findall(r'\d+',b['age']) and re.search(r'\d',a['age']))
+
+def distinct(rows):
+    unique=[]
+    def quality(r):
+        return (r.get('manual',False),bool(r['periods']),r['fee']=='yes',r['strong'],r['checked'])
+    for r in sorted(rows,key=quality,reverse=True):
+        if domestic(r['place']) or any(same_event(r,v) for v in unique):continue
+        unique.append(r)
+    return unique[:150]
+
 def convert(obj,source,day):
     fields={k:safe_field(obj[k]) for k in ('name','kind','place','age','eligibility','cost','advice')}
-    if fields['kind'] not in KINDS or re.search(r'中国大陆|境内|线上|中国[ ·，]|^中国$|北京|深圳|上海|广州',fields['place']):return
+    if fields['kind'] not in KINDS or domestic(fields['place']):return
     levels=[k for k in LEVELS if k in obj['levels']]
     if not levels or obj['china'] not in ('explicit','world','unclear') or obj['air'] not in ('return','partial'):return
     if obj['bed'] is not True or obj['food'] is not True or obj['fee'] not in ('yes','no','unknown'):return
@@ -143,6 +167,7 @@ def convert(obj,source,day):
         proof[k]=quote
     dates={k:date.fromisoformat(obj[k]) if obj[k] else None for k in ['start','end','deadline']}
     start,end,deadline=dates.values()
+    if end and end<day:return
     if not (start or deadline) or (deadline and deadline<day) or (start and start<day):return
     if deadline and start and deadline>start:return
     if start and end:
@@ -153,8 +178,10 @@ def convert(obj,source,day):
         periods=[]
     if type(duration)!=int or not 1<=duration<=60:return
     if not source['published'] and not deadline:return
+    if re.search(r'不(?:能|可)向中国|无法向中国|不向中国|中国.{0,6}无法收款|中国.{0,6}付款限制',fields['cost']+fields['advice']+fields['eligibility']):strong_review=True
+    else:strong_review=False
     if re.search(r'(?:机票|住宿|餐食)(?:全部|须|需)?自理|不接受中国|中国学生不可',fields['cost']+fields['eligibility']):return
-    strong=obj['china']!='unclear' and obj['air']=='return' and bool(re.search(
+    strong=not strong_review and obj['china']!='unclear' and obj['air']=='return' and bool(re.search(
         r'round.trip|return|both ways|往返|往復|왕복|aller.retour|ida y vuelta|туда и обратно',proof['air'],re.I))
     return dict(**fields,url=source['url'],original=source['title'],digest=source['digest'],
         published=source['published'],levels=levels,periods=periods,deadline=deadline.isoformat() if deadline else '',
@@ -169,7 +196,7 @@ def refresh(data,token,day):
     def alive(r):
         return (not r['deadline'] or r['deadline']>=today) and (not r['periods'] or r['periods'][0][0]>=today) and (day-date.fromisoformat(r['checked'])).days<=45
     rows={r['url']:r for r in old.get('rows',[]) if alive(r)}
-    data['web']=web=dict(old,rows=list(rows.values()))
+    data['web']=web=dict(old,rows=distinct(rows.values()))
     if not token:
         web['status']='no_key'
         return
@@ -203,7 +230,7 @@ def refresh(data,token,day):
     def accept(hit):
         c=candidate(hit,day)
         if not c or c['url'] in known_links or any(re.search(p,c['title'],re.I) for p in patterns):return
-        if c['digest'] in seen:return
+        if c['digest'] in seen or any(r.get('manual') and signature(c['title'])==signature(r['original']) for r in rows.values()):return
         candidates[c['url']]=c
     with ThreadPoolExecutor(3) as workers:
         for i in range(0,len(tasks),3):
@@ -263,14 +290,9 @@ def refresh(data,token,day):
                 if u in rows:record['found']=rows[u]['found']
                 rows[u]=record
             except (ValueError,TypeError,KeyError,AttributeError):continue
-    unique={}
-    for r in sorted(rows.values(),key=lambda r:(r['strong'],r['checked'],r['fee']=='no'),reverse=True):
-        k=signature(r['original'])
-        if k not in unique:unique[k]=r
-    web['rows']=list(unique.values())[:150]
+    web['rows']=distinct(rows.values())
     web['added']=sum(r['found']==today for r in web['rows'])
     web['seen']=seen
     web['status']='failed' if not web['ok'] else ('partial' if web['errors'] else 'ok')
     if selected and not web['screened']:web['status']='partial'
     print('Global search:',web['ok'],'queries,',web['hits'],'hits,',web['screened'],'reviewed,',web['added'],'added')
-

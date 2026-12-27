@@ -51,4 +51,11 @@ class TestSearch(unittest.TestCase):
         g.refresh(data,'fake',DAY)
         self.assertEqual(data['web']['status'],'failed')
         self.assertEqual(data['web']['errors'],['401'])
-
+    def test_domestic_destination(self):
+        for place in ['中国海南','海南省','Hainan, China','中国台湾']:
+            self.assertIsNone(g.convert(dict(sample,place=place),self.src,DAY))
+    def test_duplicate_event(self):
+        row=g.convert(sample,self.src,DAY)
+        other=dict(row,original='Other source',url='https://example.org/b',fee='yes')
+        self.assertEqual(g.distinct([row,other]),[other])
+        self.assertEqual(len(g.distinct([row,dict(other,deadline='2027-05-01')])),2)

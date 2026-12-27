@@ -23,9 +23,9 @@ function drawTime(){
  $('flex').parentElement.hidden=['fresh','web'].includes(mode)
 }
 function period(p){
- const sessions=matchingSessions(p,months,today())
+ const sessions=matchingSessions(p,months,today()).filter(pair=>!p.deadlines||p.deadlines[p.periods.indexOf(pair)]>=today())
  if(!sessions.length)return p.flex?'日期可协商或按批次核实':'活动日期待核实'
- return sessions.map(([a,b])=>a+' 至 '+(a.slice(0,4)===b.slice(0,4)?b.slice(5):b)).join(' / ')
+ return sessions.map(([a,b])=>a+' 至 '+(a.slice(0,4)===b.slice(0,4)?b.slice(5):b)+(p.deadlines?'（'+p.deadlines[p.periods.findIndex(pair=>pair[0]===a)]+' 截止）':'')).join(' / ')
 }
 function clearTime(){months.clear();$('flex').checked=false}
 $('year').onchange=drawTime
@@ -164,12 +164,12 @@ $('search').onsubmit=e=>{e.preventDefault();render();$('filters').scrollIntoView
 let scope='strong'
 function globalCard(r){
  const e=escapeText
- const funding=r.strong?'往返机票与食宿 · 待复核':'部分信息待核'
+ const funding=r.manual?(r.strong?'已查官网 · 竞争全奖':'已查官网 · 付款限制待核'):r.strong?'往返机票与食宿 · 待复核':'部分信息待核'
  const labels={air:'机票',bed:'住宿',food:'用餐',china:'申请范围'}
  const meta=[r.place,r.duration+' 天',r.levels.join('、')].map(e).join(' · ')
  const fee={yes:'有申请费',unknown:'申请费未明',no:'原文称免申请费'}[r.fee]
  const evidence=Object.entries(r.proof).map(([k,s])=>'<p><b>'+e(labels[k])+'</b> '+e(s)+'</p>').join('')
- return '<article class="lead"><div class="muted">'+meta+'</div><h3>'+e(r.name)+'</h3><div class="tags"><span>'+funding+'</span><span>'+e(fee)+'</span></div><p class="period">'+e(period(r))+'</p><p>'+e(r.age)+' · '+e(r.eligibility)+'</p><p><b>费用</b> '+e(r.cost)+'</p><p><b>建议</b> '+e(r.advice)+'</p><details class="analysis"><summary>查看原文依据</summary>'+evidence+'</details><p class="muted">'+(r.deadline?'预计截止 '+e(r.deadline):'截止日期待核')+' · '+e(r.found)+' 收录</p><a target="_blank" rel="noopener noreferrer" href="'+e(r.url)+'">查看来源 · '+e(new URL(r.url).hostname)+' ↗</a></article>'
+ return '<article class="lead"><div class="muted">'+meta+'</div><h3>'+e(r.name)+'</h3><div class="tags"><span>'+funding+'</span><span>'+e(fee)+'</span></div><p class="period">'+e(period(r))+'</p><p>'+e(r.age)+' · '+e(r.eligibility)+'</p><p><b>费用</b> '+e(r.cost)+'</p><p><b>建议</b> '+e(r.advice)+'</p><details class="analysis"><summary>查看原文依据</summary>'+evidence+'</details><p class="muted">'+(r.deadlines?'分轮报名':r.deadline?'预计截止 '+e(r.deadline):'截止日期待核')+' · '+e(r.found)+' 收录</p><a target="_blank" rel="noopener noreferrer" href="'+e(r.url)+'">查看来源 · '+e(new URL(r.url).hostname)+' ↗</a></article>'
 }
 function webRows(){
  const w=D.web||{}, strict=scope==='strong', days=$('within').checked?30:60
@@ -177,7 +177,7 @@ function webRows(){
  $('scope').textContent='面向中国在读本硕博，活动最长 60 天。AI 根据网页原文初筛，部分资助仅限竞争席位，报销上限、校内提名与申请费请查看详情。'
  $('metrics').textContent=(status[w.status]||'等待首次联网搜索。')+(w.day?' '+w.day+' · 成功搜索 '+w.ok+' / '+w.sent+' 次 · 返回 '+w.hits+' 条 · 候选来源 '+w.domains+' 个 · AI 初筛 '+w.screened+' 篇 · 新增 '+w.added+' 项':'')
  document.querySelectorAll('[data-scope]').forEach(b=>b.setAttribute('aria-pressed',String(scope===b.dataset.scope)))
- const filtered=(w.rows||[]).filter(x=>x.strong===strict&&(!level||x.levels.includes(level))&&x.duration<=days&&(!$('freeOnly').checked||x.fee==='no')&&(!x.deadline||x.deadline>=today())&&(!x.periods.length||x.periods[0][0]>=today())&&(!months.size||matchingSessions(x,months,today()).length))
+ const filtered=(w.rows||[]).filter(x=>x.strong===strict&&(!level||x.levels.includes(level))&&x.duration<=days&&(!$('freeOnly').checked||x.fee==='no')&&(!x.deadline||x.deadline>=today())&&(!x.periods.length||x.periods.some(pair=>pair[0]>=today()))&&(!months.size||matchingSessions(x,months,today()).some(pair=>!x.deadlines||x.deadlines[x.periods.indexOf(pair)]>=today())))
  const known=strict?projects.filter(p=>p.returnBoard&&p.short&&!p.late&&!p.future&&p.group.includes(level)&&(!$('freeOnly').checked||p.explicitFree)&&matchingSessions(p,months,today()).some(([a,b])=>a>=today()&&Date.parse(b)-Date.parse(a)<days*86400000)):[]
  $('heading').textContent=(strict?'往返机票与食宿支持':'待核实项目')+' · '+(filtered.length+known.length)
  $('hint').textContent='联网新发现 '+filtered.length+' 项'+(strict?' · 已整理项目 '+known.length+' 项':'')+'。'+(months.size?'仅显示日期完整匹配的场次。':'')
