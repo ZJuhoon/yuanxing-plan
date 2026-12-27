@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-27T18:28+08:00",
+  "run": "2026-12-27T18:36+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
