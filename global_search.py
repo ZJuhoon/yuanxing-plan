@@ -3,6 +3,7 @@ Only DeepSeek is contacted by this module. Never execute or follow model URLs.
 """
 from datetime import date, timedelta
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+import editions
 import json, hashlib, re, http.client, time
 from pathlib import Path
 
@@ -194,7 +195,7 @@ def refresh(data,token,day):
     today=day.isoformat()
     old=data.get('web',{})
     def alive(r):
-        return (not r['deadline'] or r['deadline']>=today) and (not r['periods'] or r['periods'][0][0]>=today) and (day-date.fromisoformat(r['checked'])).days<=45
+        return not editions.closed(r,today) and (r.get('deadline') or r.get('periods') or (day-date.fromisoformat(r['checked'])).days<=45)
     rows={r['url']:r for r in old.get('rows',[]) if alive(r)}
     data['web']=web=dict(old,rows=distinct(rows.values()))
     if not token:
@@ -227,6 +228,9 @@ def refresh(data,token,day):
         try:return post(token,'/v1/tools/search',dict(query=q,count=PER_QUERY,need_content=True))['results']
         except Exception as ex:return ex
     tasks=queries(day,extra)
+    watch={editions.query(t):t for t in editions.targets(data,known,day)}
+    if watch:tasks=tasks[:-len(watch)]+list(watch)
+    web['followups']=len(watch)
     def accept(hit):
         c=candidate(hit,day)
         if not c or c['url'] in known_links or any(re.search(p,c['title'],re.I) for p in patterns):return
@@ -236,7 +240,7 @@ def refresh(data,token,day):
         for i in range(0,len(tasks),3):
             batch=tasks[i:i+3]
             web['sent']+=len(batch)
-            for results in workers.map(search,batch):
+            for q,results in zip(batch,workers.map(search,batch)):
                 if isinstance(results,Exception):
                     fail(results)
                     continue
@@ -244,7 +248,9 @@ def refresh(data,token,day):
                 web['ok']+=1
                 web['hits']+=len(results)
                 for h in results:
-                    try:accept(h)
+                    try:
+                        if q in watch:editions.consider(data,watch[q],h,canonical(h['url']),day)
+                        accept(h)
                     except (TypeError,ValueError,KeyError,AttributeError):continue
             if set(web['errors'])&{'401','402','403','429'}:break
             if i+3<len(tasks):time.sleep(1)

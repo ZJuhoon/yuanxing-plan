@@ -1,4 +1,5 @@
 """Refresh the public catalogue without private keys or a backend."""
+import editions
 import re, hashlib, json, html, sys
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
@@ -70,8 +71,18 @@ def scan(p,old,texts):
         if url==p['urls'][0]:
             try:d=deadline(p['id'],t)
             except ValueError:d=''
+            if p['id']=='epfl' and d:
+                record['nextDeadline']=d
+                d=''
+            if p['id']=='epfl' and not d and 'nextDeadline' not in record:
+                record['nextDeadline']=prev.get('nextDeadline') or prev.get('deadline','')
+            if p.get('status')=='关注下届' or (p.get('localDate') or p.get('deadline') or '9999')[:10]<now[:10]:
+                after=max([p.get('localDate') or p.get('deadline','')[:10]]+[b for a,b in p.get('periods',[])])
+                dates=editions.extract(t,after,now[:10])
+                if dates:record['upcoming']=dict(dates,url=url,checked=now[:10],official=True)
+                elif prev.get('upcoming'):record['upcoming']=prev['upcoming']
             if d:record['deadline']=d
-            elif prev.get('deadline'):record['deadline']=prev['deadline']
+            elif p['id']!='epfl' and prev.get('deadline'):record['deadline']=prev['deadline']
             if p['id']=='uk':
                 if re.search(r'applications for [^.!]{0,75}chevening scholarships are now closed',t,re.I):record['phase']='关注下届'
                 elif re.search(r'applications for [^.!]{0,75}chevening scholarships are now open',t,re.I):record['phase']='新一轮已开放 · 条款待复核'

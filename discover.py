@@ -1,4 +1,5 @@
 """Read dated public announcements. All discoveries stay in the unverified lane."""
+import editions
 import json, re, html, unicodedata
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
@@ -222,7 +223,9 @@ def main():
     patterns=[p['match'] for p in known if p.get('match')]
     def eligible(r):
         return (not r.get('periods') or r['periods'][-1][1]>=DAY) and kind(r['title']) and r['published']>=(TODAY-timedelta(days=WINDOW)).isoformat() and (not r['deadline'] or r['deadline']>=DAY) and not any(re.search(x,r['title'],re.I) for x in patterns)
-    pool={r['url']:r for r in old.get('items',[]) if eligible(r)}
+    history=editions.archive(old,DAY)
+    pool={r['url']:r for r in old.get('items',[]) if eligible(r) or
+          (not editions.closed(r,DAY) and (r.get('deadline') or r.get('periods')))}
     with ThreadPoolExecutor(7) as workers:
         feeds=list(workers.map(read,FEEDS))
         batch={r['url']:r for rows in feeds if rows for r in rows if eligible(dict(r,deadline=''))}
@@ -254,7 +257,11 @@ def main():
     data={'run':CLOCK.isoformat(timespec='minutes'),'feeds':[dict(source=f,count=None if rows is None else len(rows)) for f,rows in zip(FEEDS+listings,feeds)],'items':list(unique.values())[:400]}
     excerpt={r['url']:r.pop('_excerpt','') for r in data['items']}
     (ROOT/'.notices.json').write_text(json.dumps(excerpt,ensure_ascii=False),encoding='utf8')
-    if 'web' in old:data['web']=old['web']
+    data['history']=history
+    data['upcoming']=old.get('upcoming',{})
+    if 'web' in old:
+        data['web']=old['web']
+        data['web']['rows']=[r for r in old['web'].get('rows',[]) if not editions.closed(r,DAY)]
     if 'aiUsage' in old:data['aiUsage']=old['aiUsage']
     OUT.write_text(PREFIX+json.dumps(data,ensure_ascii=False,indent=2).replace('<',r'\u003c')+'\n',encoding='utf8')
     print('Discovery:',sum(x is not None for x in feeds),'feeds,',len(data['items']),'candidates')

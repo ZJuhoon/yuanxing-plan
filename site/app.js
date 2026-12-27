@@ -22,10 +22,51 @@ function drawTime(){
  $('flex').disabled=!months.size||['fresh','web'].includes(mode)
  $('flex').parentElement.hidden=['fresh','web'].includes(mode)
 }
+function expiry(r,day=today(),now=Date.now()){
+ const periods=r.periods||[]
+ if(periods.length&&periods.every(pair=>pair[1]<day))return '活动已结束'
+ const end=r.localDate||r.end||r.deadline
+ if(end&&(end.length===10?end<day:Date.parse(end)<now))return '报名已截止'
+ if(r.status==='关注下届')return '往届招募结束'
+ return ''
+}
+function nextInfo(r){
+ const log=r.urls?sources(r)[0]:{}
+ const planned=D.upcoming?.[r.id||r.key]
+ const next=log.nextDeadline||((r.id==='epfl'&&r.status==='关注下届')?log.deadline:null)
+ if(next&&Date.parse(next)>=Date.now())return {deadline:next.slice(0,10),url:r.urls[0],official:true,zone:'（全球最晚时区，约北京时间 '+stamp(next)+'）'}
+ return [log.upcoming,planned].find(n=>n&&(n.deadline||n.start||n.opens)>=today())
+}
+function nextHTML(r,link=false){
+ const n=nextInfo(r)
+ if(!n)return '<div class="renew unknown">下一届时间待公布</div>'
+ const parts=[n.opens&&'开放申请 '+n.opens,n.deadline&&'报名截止 '+n.deadline+(n.zone||''),n.start&&'活动 '+n.start+(n.end?' 至 '+n.end:'')].filter(Boolean)
+ return '<div class="renew"><b>下一届'+(n.official?' · 官网信息':' · 线索待核实')+'</b><br>'+escapeText(parts.join('　'))+(link?'<br><a href="'+escapeText(n.url)+'" target="_blank" rel="noopener noreferrer">查看日期来源 ↗</a>':'')+'</div>'
+}
+function historyRows(){
+ const archive=new Map((D.history||[]).map(r=>[r.key,r]))
+ for(const r of [...D.items,...(D.web?.rows||[])]){
+   if(!expiry(r))continue
+   const key=r.url+'|'+(r.deadline||r.periods.at(-1)[1])
+   archive.set(key,{...r,key,title:r.name||r.ai?.title||r.title,lane:r.name?'全球搜寻':'每日发现'})
+ }
+ const all=[...projects.filter(p=>p.late),...archive.values()].filter(x=>!level||(x.group?x.group.includes(level):!x.levels?.length||x.levels.includes(level)))
+ const rows=all.filter(r=>!$('announced').checked||nextInfo(r)).sort((a,b)=>Number(!!nextInfo(b))-Number(!!nextInfo(a)))
+ $('heading').textContent='已过期与下一届 · '+rows.length
+ $('hint').textContent='按学段查看往届。已找到下一届时间的项目排在前面，未查到新公告时不按往年日期推算。'
+ $('results').innerHTML=rows.map(r=>{
+   const end=r.localDate||r.end||r.deadline
+   const when=end?'报名截止 '+(end.length===10?end:stamp(end)+' 北京时间'):'往届截止日期未注明'
+   const event=(r.periods||[]).map(pair=>pair.join(' 至 ')).join(' / ')
+   return '<article class="lead"><div class="muted">'+escapeText(r.place||r.lane)+'</div><h3>'+escapeText(r.title)+'</h3><span class="past">已过期 · '+expiry(r)+'</span><p>'+escapeText(when)+'</p>'+(event?'<p>本届活动 '+escapeText(event)+'</p>':'')+nextHTML(r,true)+(r.urls?'<button class="prior" data-open="'+r.id+'">查看往届条件 →</button>':'<a target="_blank" rel="noopener noreferrer" href="'+escapeText(r.url)+'">查看往届公告 ↗</a>')+'</article>'
+ }).join('')||'<p class="empty">暂无符合条件的往届记录。</p>'
+}
+
+
 function period(p){
- const sessions=matchingSessions(p,months,today()).filter(pair=>!p.deadlines||p.deadlines[p.periods.indexOf(pair)]>=today())
+ const sessions=mode==='history'?(p.periods||[]):matchingSessions(p,months,today()).filter(pair=>!months.size||!p.deadlines||p.deadlines[p.periods.indexOf(pair)]>=today())
  if(!sessions.length)return p.flex?'日期可协商或按批次核实':'活动日期待核实'
- return sessions.map(([a,b])=>a+' 至 '+(a.slice(0,4)===b.slice(0,4)?b.slice(5):b)+(p.deadlines?'（'+p.deadlines[p.periods.findIndex(pair=>pair[0]===a)]+' 截止）':'')).join(' / ')
+ return sessions.map(([a,b])=>a+' 至 '+(a.slice(0,4)===b.slice(0,4)?b.slice(5):b)+(p.deadlines?'（'+p.deadlines[p.periods.findIndex(pair=>pair[0]===a)]+(p.deadlines[p.periods.findIndex(pair=>pair[0]===a)]<today()?' 已过期）':' 截止）'):'')).join(' / ')
 }
 function clearTime(){months.clear();$('flex').checked=false}
 $('year').onchange=drawTime
@@ -51,9 +92,9 @@ function feedCard(r){
  return '<article class="lead"><div class="muted">'+esc(r.kind)+' · '+esc(r.published)+' 发布</div><h3>'+esc(r.ai?.title||title)+'</h3>'+(r.ai?'<small>'+esc(title)+'</small>':'')+summaryPanel(r.ai)+'<p class="period">'+(r.periods?.length?'待复核 · ':'')+esc(period(r))+'</p><div class="tags"><span>'+ (r.globalHint?'提及全球申请':'地区待核实')+'</span><span>'+esc(r.age)+'</span>'+'<span>'+esc(r.levels?.length?'提及'+r.levels.join('、'):r.studentHint?'提及高校学生':'学段待核实')+'</span>'+(r.fee?'<span class="warn">疑有申请费</span>':'')+'</div><p>'+esc(bits.join(' / ')||'机票与食宿信息待核实')+'</p><p class="muted">'+(r.deadline?'可能截止于 '+esc(r.deadline):'截止日期待核实')+' · '+esc(r.found)+' 收录</p><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">查看线索 · '+esc(r.source)+' ↗</a></article>'
 }
 function freshRows(){
- const rows=D.items.filter(x=>(!level||!x.levels?.length||x.levels.includes(level))&&(!months.size||matchingSessions(x,months,today()).length>0)&&(!x.deadline||Date.now()<=Date.parse(x.deadline+'T23:59:59-12:00'))&&(!$('feedKind').value||x.kind===$('feedKind').value)&&(!$('world').checked||x.globalHint)&&(!$('three').checked||(x.flight&&x.bed&&x.meals&&!x.selfFlight))&&(!$('ordinary').checked||x.studentHint)&&(!$('rt').checked||(x.round&&x.bed&&x.meals&&!x.selfFlight))&&(!$('recent').checked||Date.now()-Date.parse(x.published+'T00:00:00+08:00')<7*86400000))
+ const rows=D.items.filter(x=>(!level||!x.levels?.length||x.levels.includes(level))&&(!months.size||matchingSessions(x,months,today()).length>0)&&!expiry(x)&&(!$('feedKind').value||x.kind===$('feedKind').value)&&(!$('world').checked||x.globalHint)&&(!$('three').checked||(x.flight&&x.bed&&x.meals&&!x.selfFlight))&&(!$('ordinary').checked||x.studentHint)&&(!$('rt').checked||(x.round&&x.bed&&x.meals&&!x.selfFlight))&&(!$('recent').checked||Date.now()-Date.parse(x.published+'T00:00:00+08:00')<7*86400000))
  if($('order').selectedIndex)rows.sort((a,b)=>b.published.localeCompare(a.published))
- $('report').textContent=stamp(D.run)+' 北京时间 · '+D.feeds.filter(f=>f.count!==null).length+' / '+D.feeds.length+' 个采集入口读取成功 · 近 90 天收录 '+D.items.length+' 条 · AI 解读 '+D.items.filter(x=>x.ai).length+' 条'
+ $('report').textContent=stamp(D.run)+' 北京时间 · '+D.feeds.filter(f=>f.count!==null).length+' / '+D.feeds.length+' 个采集入口读取成功 · 当前收录 '+D.items.length+' 条 · AI 解读 '+D.items.filter(x=>x.ai).length+' 条'
  $('feeds').innerHTML=D.feeds.map(f=>'<p>'+escapeText(f.source)+' · '+(f.count===null?'读取失败':f.count+' 条候选记录')+'</p>').join('')
  $('heading').innerHTML='待核实线索 <span>'+rows.length+'</span>'
  $('hint').textContent=''
@@ -64,13 +105,14 @@ try{saved=new Set(JSON.parse(localStorage.getItem('horizon-saved')||'[]'))}catch
 const sources=p=>p.urls.map(u=>logs[u]||{})
 function refresh(p){
  const row=sources(p)[0]
- p.end=row.deadline||p.deadline
+ p.end=(p.id==='epfl'?'':row.deadline)||p.deadline
  p.changed=sources(p).some(x=>x.changed&&x.changed.slice(0,10)>=p.reviewed)
  p.failed=sources(p).some(x=>x.failed)
- p.late=p.localDate?Date.now()>Date.parse(p.localDate+'T23:59:59-12:00'):!!p.end&&Date.parse(p.end)<Date.now()
- p.phase=p.late?'本轮已截止':row.phase||p.status
- if(p.opens&&!p.late&&Date.parse(p.opens)<=Date.now())p.phase='计划申请期 · 请核实'
- p.future=p.phase==='关注下届'
+ const reason=expiry(p)
+ p.late=!!reason
+ p.phase=reason?'已过期 · '+reason:row.phase||p.status
+ if(p.opens&&!p.late)p.phase=Date.parse(p.opens)<=Date.now()?'计划申请期 · 请核实':stamp(p.opens).slice(0,10)+' 开放（北京时间）'
+ p.future=p.status==='关注下届'
  p.ticket=p.ticket||['kaust','oist','uk','turkey','epfl'].includes(p.id)
 }
 for(const field of ['place','kind','aid']){
@@ -95,11 +137,11 @@ function audience(p){
 }
 function card(p){
  const on=saved.has(p.id),deadline=(p.localDate||p.end)?(p.id==='epfl'?'下轮 ':'')+fmt(p).slice(0,10)+' 截止':'查看申请条件'
- return '<article class="card"><img class="pic" alt="" src="images/'+p.photo+'.jpg"><span class="badge">'+p.kind+'</span><button class="save" data-save="'+p.id+'" aria-label="'+(on?'取消收藏':'收藏')+p.title+'" aria-pressed="'+on+'"><svg width="20" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="'+(on?'currentColor':'none')+'"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><div class="copy"><div class="muted">'+p.place+(p.duration?' · '+p.duration:'')+'</div><h3><button data-open="'+p.id+'">'+p.title+'</button></h3><p class="period">'+period(p)+'</p><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><p class="muted">'+(p.flight?'机票 · '+p.flight+'　住宿 · '+p.bed+'　用餐 · '+p.food:'资助 · '+p.aid)+'</p><div class="tags"><span>'+p.aid+'</span>'+(p.fee?'<span class="warn">'+p.fee+'</span>':'')+(p.id==='oist'?'<span class="warn">有申请费</span>':'')+(warn(p)?'<span class="warn">'+warn(p)+'</span>':'')+'</div></div><div class="bottom"><strong>'+p.phase+'</strong><span>'+deadline+'</span></div></article>'
+ return '<article class="card"><img class="pic" alt="" src="images/'+p.photo+'.jpg"><span class="badge">'+p.kind+'</span><button class="save" data-save="'+p.id+'" aria-label="'+(on?'取消收藏':'收藏')+p.title+'" aria-pressed="'+on+'"><svg width="20" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="'+(on?'currentColor':'none')+'"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><div class="copy"><div class="muted">'+p.place+(p.duration?' · '+p.duration:'')+'</div><h3><button data-open="'+p.id+'">'+p.title+'</button></h3><p class="period">'+period(p)+'</p><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><p class="muted">'+(p.flight?'机票 · '+p.flight+'　住宿 · '+p.bed+'　用餐 · '+p.food:'资助 · '+p.aid)+'</p><div class="tags"><span>'+p.aid+'</span>'+(p.fee?'<span class="warn">'+p.fee+'</span>':'')+(p.id==='oist'?'<span class="warn">有申请费</span>':'')+(warn(p)?'<span class="warn">'+warn(p)+'</span>':'')+'</div>'+(p.late?nextHTML(p):'')+'</div><div class="bottom"><strong class="'+(p.late?'expired':'')+'">'+p.phase+'</strong><span>'+deadline+'</span></div></article>'
 }
 function news(p){
  const r=sources(p)[0],last=sources(p).map(x=>x.changed||'').sort().pop()
- return '<article class="news"><h3><button data-open="'+p.id+'">'+p.title+' · '+p.phase+'</button></h3><p>'+sources(p).filter(x=>x.checked&&!x.failed).length+'/'+p.urls.length+' 个来源读取成功　'+(p.failed?'读取失败的来源保留原资料。':'')+(last?'最近变化 '+stamp(last):'')+'</p><p>'+((p.localDate||p.end)?'截止 '+fmt(p)+(p.localDate?'（原公告日期）':'（北京时间）')+(r.deadline?' · 官网提取':' · 人工整理'):'无已确认的统一截止时间')+'</p>'+(r.notice?'<p class="muted">官网时间提示（节选）　'+escapeText(r.notice)+'</p>':'')+'</article>'
+ return '<article class="news"><h3><button data-open="'+p.id+'">'+p.title+' · '+p.phase+'</button></h3><p>'+sources(p).filter(x=>x.checked&&!x.failed).length+'/'+p.urls.length+' 个来源读取成功　'+(p.failed?'读取失败的来源保留原资料。':'')+(last?'最近变化 '+stamp(last):'')+'</p><p>'+((p.localDate||p.end)?'截止 '+fmt(p)+(p.localDate?'（原公告日期）':'（北京时间）')+(r.deadline?' · 官网提取':' · 人工整理'):'无已确认的统一截止时间')+'</p>'+(p.late?nextHTML(p,true):'')+(r.notice?'<p class="muted">官网时间提示（节选）　'+escapeText(r.notice)+'</p>':'')+'</article>'
 }
 function render(){
  document.querySelectorAll('[data-level]').forEach(b=>b.setAttribute('aria-pressed',String(level===b.dataset.level)))
@@ -111,11 +153,17 @@ function render(){
  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)))
  const isNews=mode==='news'
  $('filters').hidden=$('intro').hidden=isNews||['fresh','web'].includes(mode)
- $('freshLink').textContent='每日发现 · '+D.items.length+' 条线索'
+ $('freshLink').textContent='每日发现 · '+D.items.filter(i=>!expiry(i)).length+' 条线索'
  document.querySelectorAll('[data-quick]').forEach(b=>b.setAttribute('aria-pressed',String(quick.has(b.dataset.quick))))
  $('feed').hidden=mode!=='fresh'
  $('run').hidden=['fresh','web'].includes(mode)
  $('searchResults').hidden=mode!=='web'
+ $('historyFilters').hidden=mode!=='history'
+ $('datePicker').hidden=mode==='history'
+ if(mode==='history'){
+   $('filters').hidden=$('intro').hidden=$('run').hidden=true
+   return historyRows()
+ }
  if(mode==='web'){
    $('summary').textContent=months.size?'仅显示完整落在所选月份的已知场次。':''
    return webRows()
@@ -136,11 +184,11 @@ function render(){
 function show(content){$('detail').innerHTML=content;dlg.showModal();dlg.scrollTop=0}
 function details(p){
  const r=sources(p)[0]
- show('<div class="muted">'+p.place+' · '+p.phase+'</div><h2>'+p.title+'</h2>'+(warn(p)?'<p class="warn">'+warn(p)+'，请优先查看主办方原文。</p>':'')+'<h3>活动日期 · 当地时间</h3><p>'+period(p)+'</p><h3>适合学段</h3><p>'+audience(p)+'。'+(p.campus?'提前核对注册日期，准备英文在读证明和成绩单。':p.public?'可用校园社团、志愿服务或课程作品说明你能做出的贡献。':'确认年级、专业与预计毕业日期是否符合本届要求。')+'</p><h3>招收年龄</h3><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><h3>中国申请人需要满足什么条件？</h3><p>'+p.eligibility+'</p><h3>资助覆盖</h3><p>'+p.cover+'</p><h3>可能需要自付</h3><p>'+p.extra+'</p><h3>申请时间与准备</h3><p>'+(p.localDate?p.localDate+' 截止（原公告日期，具体时区和时刻请向主办方核实）':p.end?fmt(p)+' 截止（北京时间） · '+(r.deadline?'官网自动提取':'人工核对'):p.phase+'，请查看当届公告')+'</p><p>'+p.tip+'</p><h3>官方来源</h3>'+p.urls.map((url,i)=>'<a class="'+(!i?'primary':'')+'" target="_blank" rel="noopener noreferrer" href="'+escapeText(url)+'">'+(i?(p.id==='ice'&&i===2?'第三方线索':'补充条款 '+i):'查看项目官网 ↗')+'</a>').join('')+'<p class="muted">资料整理于 '+p.reviewed+'。'+(r.checked?'主页面上次读取成功于 '+stamp(r.checked)+'。':'')+'申请和资助均需主办方审核。</p>')
+ show('<div class="muted">'+p.place+' · '+p.phase+'</div><h2>'+p.title+'</h2>'+(warn(p)?'<p class="warn">'+warn(p)+'，请优先查看主办方原文。</p>':'')+(p.late?nextHTML(p,true):'')+'<h3>活动日期 · 当地时间</h3><p>'+period(p)+'</p><h3>适合学段</h3><p>'+audience(p)+'。'+(p.campus?'提前核对注册日期，准备英文在读证明和成绩单。':p.public?'可用校园社团、志愿服务或课程作品说明你能做出的贡献。':'确认年级、专业与预计毕业日期是否符合本届要求。')+'</p><h3>招收年龄</h3><p class="audience">'+audience(p)+'</p><p>'+p.age+'</p><h3>中国申请人需要满足什么条件？</h3><p>'+p.eligibility+'</p><h3>资助覆盖</h3><p>'+p.cover+'</p><h3>可能需要自付</h3><p>'+p.extra+'</p><h3>申请时间与准备</h3><p>'+(p.localDate?p.localDate+' 截止（原公告日期，具体时区和时刻请向主办方核实）':p.end?fmt(p)+' 截止（北京时间） · '+(r.deadline?'官网自动提取':'人工核对'):p.phase+'，请查看当届公告')+'</p><p>'+p.tip+'</p><h3>官方来源</h3>'+p.urls.map((url,i)=>'<a class="'+(!i?'primary':'')+'" target="_blank" rel="noopener noreferrer" href="'+escapeText(url)+'">'+(i?(p.id==='ice'&&i===2?'第三方线索':'补充条款 '+i):'查看项目官网 ↗')+'</a>').join('')+'<p class="muted">资料整理于 '+p.reviewed+'。'+(r.checked?'主页面上次读取成功于 '+stamp(r.checked)+'。':'')+'申请和资助均需主办方审核。</p>')
 }
 function reset(){
  quick.clear()
- for(const id of ['freeOnly','within','world','three','recent','rt','ordinary'])$(id).checked=false
+ for(const id of ['announced','freeOnly','within','world','three','recent','rt','ordinary'])$(id).checked=false
  $('order').selectedIndex=$('feedKind').selectedIndex=0
  for(const id of ['age','q','kind','aid','place'])$(id).value=''
  $('travel').checked=$('active').checked=false
@@ -159,7 +207,7 @@ document.addEventListener('click',e=>{
  if(b.id==='close')dlg.close()
  if(b.id==='help')show('<h2>如何判断能否免费出行？</h2><h3>先看资格，再看费用</h3><p>面向中国在读本科生、硕士生和博士生，收录有申请路径或曾有参与机会的境外项目。免学费、旅费报销和按需资助含义不同。请逐项核对机票、住宿、签证、保险和垫付款。未成年人请与监护人共同确认。</p><h3>更新方式</h3><p>“每日发现”自动收集近期发布的外部线索，未核实的内容与中文项目库分开展示。“在读限定”要求具备学籍。“不限在读”面向更广泛人群，学生也可关注。学段只做初筛，另需核对年级、语言、专业、毕业时间和国籍。“旅费与食宿均有支持”包含差额补助及竞争席位，不代表全部免费。筛选已知报名开销不能保证零费用。仓库启用自动任务后每天巡检官网，部分格式明确的截止时间会自动更新。没有统一年龄的项目以学段和经历为准。往届条款不代表新一轮。收藏只存在当前浏览器。</p>')
 })
-$('searchResults').onchange=render;$('feed').onchange=render;$('filters').oninput=render;$('q').oninput=render
+$('announced').onchange=render;$('searchResults').onchange=render;$('feed').onchange=render;$('filters').oninput=render;$('q').oninput=render
 $('search').onsubmit=e=>{e.preventDefault();render();$('filters').scrollIntoView()}
 let scope='strong'
 function globalCard(r){
@@ -175,9 +223,9 @@ function webRows(){
  const w=D.web||{}, strict=scope==='strong', days=$('within').checked?30:60
  const status={no_key:'本次未配置搜索密钥，保留已有项目。',partial:'部分搜索或筛选未完成，请查看运行日志。',failed:'搜索未成功，已保留历史结果。',ok:'联网搜索完成。'}
  $('scope').textContent='面向中国在读本硕博，活动最长 60 天。AI 根据网页原文初筛，部分资助仅限竞争席位，报销上限、校内提名与申请费请查看详情。'
- $('metrics').textContent=(status[w.status]||'等待首次联网搜索。')+(w.day?' '+w.day+' · 成功搜索 '+w.ok+' / '+w.sent+' 次 · 返回 '+w.hits+' 条 · 候选来源 '+w.domains+' 个 · AI 初筛 '+w.screened+' 篇 · 新增 '+w.added+' 项':'')
+ $('metrics').textContent=(status[w.status]||'等待首次联网搜索。')+(w.day?' '+w.day+' · 成功搜索 '+w.ok+' / '+w.sent+' 次'+(w.followups?'（含 '+w.followups+' 次往届追踪）':'')+' · 返回 '+w.hits+' 条 · 候选来源 '+w.domains+' 个 · AI 初筛 '+w.screened+' 篇 · 新增 '+w.added+' 项':'')
  document.querySelectorAll('[data-scope]').forEach(b=>b.setAttribute('aria-pressed',String(scope===b.dataset.scope)))
- const filtered=(w.rows||[]).filter(x=>x.strong===strict&&(!level||x.levels.includes(level))&&x.duration<=days&&(!$('freeOnly').checked||x.fee==='no')&&(!x.deadline||x.deadline>=today())&&(!x.periods.length||x.periods.some(pair=>pair[0]>=today()))&&(!months.size||matchingSessions(x,months,today()).some(pair=>!x.deadlines||x.deadlines[x.periods.indexOf(pair)]>=today())))
+ const filtered=(w.rows||[]).filter(x=>x.strong===strict&&(!level||x.levels.includes(level))&&x.duration<=days&&(!$('freeOnly').checked||x.fee==='no')&&!expiry(x)&&(!x.periods.length||x.periods.some(pair=>pair[0]>=today()))&&(!months.size||matchingSessions(x,months,today()).some(pair=>!x.deadlines||x.deadlines[x.periods.indexOf(pair)]>=today())))
  const known=strict?projects.filter(p=>p.returnBoard&&p.short&&!p.late&&!p.future&&p.group.includes(level)&&(!$('freeOnly').checked||p.explicitFree)&&matchingSessions(p,months,today()).some(([a,b])=>a>=today()&&Date.parse(b)-Date.parse(a)<days*86400000)):[]
  $('heading').textContent=(strict?'往返机票与食宿支持':'待核实项目')+' · '+(filtered.length+known.length)
  $('hint').textContent='联网新发现 '+filtered.length+' 项'+(strict?' · 已整理项目 '+known.length+' 项':'')+'。'+(months.size?'仅显示日期完整匹配的场次。':'')

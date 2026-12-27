@@ -1146,7 +1146,9 @@ window.CATALOG = {
       "short": false,
       "allIn": false,
       "campus": false,
-      "priority": 2
+      "priority": 2,
+      "series": "Peace Boat volunteer interpreters",
+      "localDate": "2026-10-04"
     },
     {
       "id": "tyen",
@@ -1186,7 +1188,9 @@ window.CATALOG = {
         ]
       ],
       "campus": true,
-      "priority": 0
+      "priority": 0,
+      "series": "Young Ambassador Program",
+      "localDate": "2026-12-01"
     },
     {
       "id": "kaust",
@@ -1335,7 +1339,8 @@ window.CATALOG = {
       ],
       "reviewed": "2026-12-27",
       "campus": true,
-      "priority": 0
+      "priority": 0,
+      "series": "Summer at EPFL"
     },
     {
       "id": "nomads",
@@ -1361,7 +1366,8 @@ window.CATALOG = {
       ],
       "reviewed": "2026-12-27",
       "campus": false,
-      "priority": 2
+      "priority": 2,
+      "series": "Travel Photography Scholarship"
     }
   ],
   "logs": {
