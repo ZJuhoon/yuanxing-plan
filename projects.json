@@ -39,7 +39,16 @@
     "aid": "食宿＋另申旅费",
     "reviewed": "2026-12-27",
     "campus": false,
-    "priority": 1
+    "priority": 1,
+    "reviews": [
+      {
+        "author": "Olivia Xu",
+        "when": "2024 年 · 第 11 届",
+        "source": "Medium · 个人分享",
+        "url": "https://medium.com/@oliviachenxu/the-11th-heidelberg-laureate-forum-f74f83e634c7",
+        "summary": "她喜欢连续几天和同一批人相处的安排，交流逐渐从简单寒暄转向深入讨论。印象最深的一次谈话发生在去晚餐的巴士上。"
+      }
+    ]
   },
   {
     "id": "merck",
@@ -207,7 +216,23 @@
     "reviewed": "2026-12-27",
     "fee": "住宿背景审查可能收费",
     "campus": false,
-    "priority": 3
+    "priority": 3,
+    "reviews": [
+      {
+        "author": "Trish Fontanilla",
+        "when": "2020 年 · 巴哈马",
+        "source": "Medium · 个人分享",
+        "url": "https://medium.com/@trishofthetrade/disaster-relief-volunteering-in-the-bahamas-926d301a993c",
+        "summary": "她住在有蚊帐和上下铺的帐篷式营房，使用移动厕所，晚上九点熄灯。晚饭后大家一起聊天、玩游戏。这些条件仅对应当时的马什港营地。"
+      },
+      {
+        "author": "Brian Paes-Braga",
+        "when": "墨西哥瓦哈卡 · 2019 年发文",
+        "source": "Medium · 个人分享",
+        "url": "https://medium.com/@brianpaesbraga/earthquake-relief-working-with-all-hands-and-hearts-to-help-rebuild-oaxaca-mexico-371fe322a2d2",
+        "summary": "他参与当地学校重建，觉得现场劳动很辛苦。工程完成后亲自见到孩子们回到新教室的喜悦，让他觉得付出值得。"
+      }
+    ]
   },
   {
     "id": "madrid",
@@ -572,7 +597,16 @@
       ]
     ],
     "campus": true,
-    "priority": 0
+    "priority": 0,
+    "reviews": [
+      {
+        "author": "Sherry Cheng",
+        "when": "2020 年 · 特殊线上届",
+        "source": "Medium · 个人分享",
+        "url": "https://sherrychn.medium.com/uniqlo-2020-gmp-program-7adbaf2ee54",
+        "summary": "这一届取消了东京行程，改成连续半年每月线上交流。她认为与不同国家的同学碰撞想法、了解管理者如何决策很有价值。这篇不涉及东京现场食宿。"
+      }
+    ]
   },
   {
     "id": "haslen",
@@ -896,7 +930,16 @@
       ]
     ],
     "campus": false,
-    "priority": 2
+    "priority": 2,
+    "reviews": [
+      {
+        "author": "Caleb Olumuyiwa Ogundele",
+        "when": "2017 年发文",
+        "source": "Medium · 个人分享",
+        "url": "https://medium.com/@muyiwacaleb/my-first-icann-fellowship-experience-e01fd540ef33",
+        "summary": "会前导师组织线上讨论并提供预习资料。初到几十人的会场时他仍然紧张，工作人员热情接待让他很快放松下来。"
+      }
+    ]
   },
   {
     "id": "next",
@@ -936,7 +979,16 @@
       ]
     ],
     "campus": true,
-    "priority": 0
+    "priority": 0,
+    "reviews": [
+      {
+        "author": "Anujagyawali",
+        "when": "2026 年 · ICANN87 巴厘岛",
+        "source": "Medium · 个人分享",
+        "url": "https://medium.com/@anujagyawali000/my-nextgen-icann87-experience-in-bali-indonesia-c49fbfeffec8",
+        "summary": "初听专家讨论时信息量很大，有些内容跟不上。她发现新人可以先记下陌生概念，会后自学，再带着具体问题请教讲者。"
+      }
+    ]
   },
   {
     "id": "ias",
@@ -1289,7 +1341,16 @@
     "reviewed": "2026-12-27",
     "campus": true,
     "priority": 0,
-    "match": "cern openlab"
+    "match": "cern openlab",
+    "reviews": [
+      {
+        "author": "Juan",
+        "when": "2019 年 · openlab",
+        "source": "Medium · 个人分享",
+        "url": "https://okjuan.medium.com/insider-the-cern-openlab-summer-program-5e8d5a4abc12",
+        "summary": "他把这段暑期经历列为个人难忘的体验。给后来者的建议是先看历年项目短讲，再用具体的技术案例说明自己能完成哪些任务。"
+      }
+    ]
   },
   {
     "id": "erasmus",
@@ -1422,7 +1483,16 @@
     "fee": "",
     "explicitFree": true,
     "priority": 2,
-    "duration": "7 天任选一期"
+    "duration": "7 天任选一期",
+    "reviews": [
+      {
+        "author": "Paolina Zanatta",
+        "when": "特林冬季场 · 未注明年份",
+        "source": "Bergwaldprojekt · 主办方访谈",
+        "url": "https://www.bergwaldprojekt.ch/en/paolina-zanatta",
+        "summary": "她当时还在读书，几乎没有园艺或林业经验。第一次用手工工具伐树让她印象很深，和不同年龄的队友互相学习也是一大收获。"
+      }
+    ]
   },
   {
     "id": "calanca",
@@ -1906,7 +1976,23 @@
     "campus": true,
     "fee": "",
     "explicitFree": false,
-    "priority": 1
+    "priority": 1,
+    "reviews": [
+      {
+        "author": "Nguyen Thu Trang",
+        "when": "2017 年 · 京都大学",
+        "source": "Amgen Scholars · 主办方访谈",
+        "url": "https://amgenscholars.com/alumni-profile-nguyen-thu-trang/",
+        "summary": "她觉得八周内和不同文化、学科背景的同伴交流收获很大，同时全日制实验室工作的强度也超出了她过去的经验。"
+      },
+      {
+        "author": "Hiroki Fukuda",
+        "when": "2017 年 · 京都大学本校生",
+        "source": "Amgen Scholars · 主办方访谈",
+        "url": "https://amgenscholars.com/alumni-profile-hiroki-fukuda/",
+        "summary": "研究遇到难题时，实验室成员会和他一起讨论解决办法。国际同学的加入也让他看到了校外合作的可能。"
+      }
+    ]
   },
   {
     "id": "nusam",
@@ -2074,7 +2160,16 @@
     "fee": "",
     "explicitFree": false,
     "priority": 2,
-    "duration": "约 12 周"
+    "duration": "约 12 周",
+    "reviews": [
+      {
+        "author": "Chinonyelum Rosemary Igwe",
+        "when": "2026 年发布 · 阿尔托大学",
+        "source": "阿尔托大学 · 校方访谈",
+        "url": "https://www.aalto.fi/en/news/chinonyelum-igwes-contribution-to-the-frontier-of-medical-ai",
+        "summary": "她刚结束密集考试就抵达芬兰，提前收到入职文件和清晰的流程说明，让她能从容适应新的实验室节奏。"
+      }
+    ]
   },
   {
     "id": "kaix",
@@ -2114,5 +2209,542 @@
     "explicitFree": false,
     "priority": 2,
     "duration": "约 7 周"
+  },
+  {
+    "id": "gallenat",
+    "title": "蒙塔丰村落防护林志愿周",
+    "place": "奥地利 · 圣加伦基希",
+    "photo": "alps",
+    "kind": "国际志愿者",
+    "min": null,
+    "max": null,
+    "age": "成人项目，未列具体年龄上下限",
+    "group": "本科生 硕士生 博士生",
+    "periods": [
+      [
+        "2027-04-18",
+        "2027-04-24"
+      ],
+      [
+        "2027-04-25",
+        "2027-05-01"
+      ]
+    ],
+    "localDate": "",
+    "deadline": "",
+    "status": "分期报名 · 余位见官网",
+    "urls": [
+      "https://www.bergwaldprojekt.ch/en/montafon-sankt-gallenkirch",
+      "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+    ],
+    "match": "bergwaldprojekt.*Sankt Gallenkirch",
+    "eligibility": "帮助更新防护林，保护山间聚落。面向成人，不限专业，无需林业经验，需有山地行走及户外劳动能力。主办方原则上向所有人开放，未单列中国护照要求。",
+    "cover": "Bergwaldprojekt 成人周原则上免费，提供食宿，未另列申请费。工作日约早上 6:30 早餐，劳动至下午 5 点左右，另需分担家务。",
+    "extra": "往返机票、到集合点的交通、个人保险、证件和装备自理。",
+    "tip": "可带旅行袋。第二期横跨四五月，安排返程时注意跨月。 选择可报名周次，先书面确认境外报名、工作语言及入境所需材料。",
+    "flight": "自理",
+    "bed": "提供",
+    "food": "提供",
+    "public": true,
+    "short": true,
+    "ticket": false,
+    "allIn": false,
+    "returnBoard": false,
+    "flex": false,
+    "aid": "提供食宿",
+    "reviewed": "2026-12-27",
+    "campus": false,
+    "fee": "",
+    "explicitFree": true,
+    "priority": 2,
+    "duration": "每期 7 天",
+    "series": "Bergwaldprojekt Sankt Gallenkirch"
+  },
+  {
+    "id": "rellstal",
+    "title": "雷尔斯谷高山牧场保育周",
+    "place": "奥地利 · 雷尔斯谷",
+    "photo": "lake",
+    "kind": "国际志愿者",
+    "min": null,
+    "max": null,
+    "age": "成人项目，未列具体年龄上下限",
+    "group": "本科生 硕士生 博士生",
+    "periods": [
+      [
+        "2027-05-02",
+        "2027-05-08"
+      ]
+    ],
+    "localDate": "",
+    "deadline": "",
+    "status": "分期报名 · 余位见官网",
+    "urls": [
+      "https://www.bergwaldprojekt.ch/en/montafon-rellstal",
+      "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+    ],
+    "match": "bergwaldprojekt.*Rellstal",
+    "eligibility": "保护多样化的生物栖息地，维护传统高山牧场。面向成人，不限专业，无需林业经验，需有山地行走及户外劳动能力。主办方原则上向所有人开放，未单列中国护照要求。",
+    "cover": "Bergwaldprojekt 成人周原则上免费，提供食宿，未另列申请费。工作日约早上 6:30 早餐，劳动至下午 5 点左右，另需分担家务。",
+    "extra": "往返机票、到集合点的交通、个人保险、证件和装备自理。",
+    "tip": "可带行李箱，先确认当地集合点和最后一段交通。 选择可报名周次，先书面确认境外报名、工作语言及入境所需材料。",
+    "flight": "自理",
+    "bed": "提供",
+    "food": "提供",
+    "public": true,
+    "short": true,
+    "ticket": false,
+    "allIn": false,
+    "returnBoard": false,
+    "flex": false,
+    "aid": "提供食宿",
+    "reviewed": "2026-12-27",
+    "campus": false,
+    "fee": "",
+    "explicitFree": true,
+    "priority": 2,
+    "duration": "每期 7 天",
+    "series": "Bergwaldprojekt Rellstal"
+  },
+  {
+    "id": "matona",
+    "title": "沙恩山地步道修护周",
+    "place": "列支敦士登 · 马托纳",
+    "photo": "forest",
+    "kind": "国际志愿者",
+    "min": null,
+    "max": null,
+    "age": "成人项目，未列具体年龄上下限",
+    "group": "本科生 硕士生 博士生",
+    "periods": [
+      [
+        "2027-06-20",
+        "2027-06-26"
+      ],
+      [
+        "2027-06-27",
+        "2027-07-03"
+      ]
+    ],
+    "localDate": "",
+    "deadline": "",
+    "status": "分期报名 · 余位见官网",
+    "urls": [
+      "https://www.bergwaldprojekt.ch/en/schaan-matona-fl",
+      "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+    ],
+    "match": "bergwaldprojekt.*Matona",
+    "eligibility": "在陡坡维护防护林，参与修筑步道及围栏。面向成人，不限专业，无需林业经验，需有山地行走及户外劳动能力。主办方原则上向所有人开放，未单列中国护照要求。",
+    "cover": "Bergwaldprojekt 成人周原则上免费，提供食宿，未另列申请费。工作日约早上 6:30 早餐，劳动至下午 5 点左右，另需分担家务。",
+    "extra": "往返机票、到集合点的交通、个人保险、证件和装备自理。",
+    "tip": "从集合点到山屋需背行李徒步约一小时。 选择可报名周次，先书面确认境外报名、工作语言及入境所需材料。",
+    "flight": "自理",
+    "bed": "提供",
+    "food": "提供",
+    "public": true,
+    "short": true,
+    "ticket": false,
+    "allIn": false,
+    "returnBoard": false,
+    "flex": false,
+    "aid": "提供食宿",
+    "reviewed": "2026-12-27",
+    "campus": false,
+    "fee": "",
+    "explicitFree": true,
+    "priority": 2,
+    "duration": "每期 7 天",
+    "series": "Bergwaldprojekt Matona"
+  },
+  {
+    "id": "alpila",
+    "title": "沙恩高山林地维护周",
+    "place": "列支敦士登 · 阿尔皮拉",
+    "photo": "alps",
+    "kind": "国际志愿者",
+    "min": null,
+    "max": null,
+    "age": "成人项目，未列具体年龄上下限",
+    "group": "本科生 硕士生 博士生",
+    "periods": [
+      [
+        "2027-07-04",
+        "2027-07-10"
+      ],
+      [
+        "2027-07-11",
+        "2027-07-17"
+      ]
+    ],
+    "localDate": "",
+    "deadline": "",
+    "status": "分期报名 · 余位见官网",
+    "urls": [
+      "https://www.bergwaldprojekt.ch/en/schaan-alpila-fl",
+      "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+    ],
+    "match": "bergwaldprojekt.*Alpila",
+    "eligibility": "参与陡坡林地、步道和围栏维护。面向成人，不限专业，无需林业经验，需有山地行走及户外劳动能力。主办方原则上向所有人开放，未单列中国护照要求。",
+    "cover": "Bergwaldprojekt 成人周原则上免费，提供食宿，未另列申请费。工作日约早上 6:30 早餐，劳动至下午 5 点左右，另需分担家务。",
+    "extra": "往返机票、到集合点的交通、个人保险、证件和装备自理。",
+    "tip": "到山屋需背全部行李步行约两小时，先评估负重能力。 选择可报名周次，先书面确认境外报名、工作语言及入境所需材料。",
+    "flight": "自理",
+    "bed": "提供",
+    "food": "提供",
+    "public": true,
+    "short": true,
+    "ticket": false,
+    "allIn": false,
+    "returnBoard": false,
+    "flex": false,
+    "aid": "提供食宿",
+    "reviewed": "2026-12-27",
+    "campus": false,
+    "fee": "",
+    "explicitFree": true,
+    "priority": 2,
+    "duration": "每期 7 天",
+    "series": "Bergwaldprojekt Alpila"
+  },
+  {
+    "id": "grindel",
+    "title": "格林德瓦山林与草甸保育周",
+    "place": "瑞士 · 格林德瓦",
+    "photo": "lake",
+    "kind": "国际志愿者",
+    "min": null,
+    "max": null,
+    "age": "成人项目，未列具体年龄上下限",
+    "group": "本科生 硕士生 博士生",
+    "periods": [
+      [
+        "2027-05-16",
+        "2027-05-22"
+      ],
+      [
+        "2027-05-23",
+        "2027-05-29"
+      ],
+      [
+        "2027-10-03",
+        "2027-10-09"
+      ]
+    ],
+    "localDate": "",
+    "deadline": "",
+    "status": "分期报名 · 余位见官网",
+    "urls": [
+      "https://www.bergwaldprojekt.ch/en/grindelwald-be",
+      "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+    ],
+    "match": "bergwaldprojekt.*Grindelwald",
+    "eligibility": "维护伯尔尼高地的多物种森林与高山草甸。面向成人，不限专业，无需林业经验，需有山地行走及户外劳动能力。主办方原则上向所有人开放，未单列中国护照要求。",
+    "cover": "Bergwaldprojekt 成人周原则上免费，提供食宿，未另列申请费。工作日约早上 6:30 早餐，劳动至下午 5 点左右，另需分担家务。",
+    "extra": "往返机票、到集合点的交通、个人保险、证件和装备自理。",
+    "tip": "5 月 16 日一期开查时仅余少量名额，另有五月下旬和十月档。 选择可报名周次，先书面确认境外报名、工作语言及入境所需材料。",
+    "flight": "自理",
+    "bed": "提供",
+    "food": "提供",
+    "public": true,
+    "short": true,
+    "ticket": false,
+    "allIn": false,
+    "returnBoard": false,
+    "flex": false,
+    "aid": "提供食宿",
+    "reviewed": "2026-12-27",
+    "campus": false,
+    "fee": "",
+    "explicitFree": true,
+    "priority": 2,
+    "duration": "每期 7 天",
+    "series": "Bergwaldprojekt Grindelwald"
+  },
+  {
+    "id": "mustair",
+    "title": "米施泰尔谷干草场保育周",
+    "place": "瑞士 · 米施泰尔谷",
+    "photo": "forest",
+    "kind": "国际志愿者",
+    "min": null,
+    "max": null,
+    "age": "成人项目，未列具体年龄上下限",
+    "group": "本科生 硕士生 博士生",
+    "periods": [
+      [
+        "2027-05-23",
+        "2027-05-29"
+      ],
+      [
+        "2027-05-30",
+        "2027-06-05"
+      ],
+      [
+        "2027-06-06",
+        "2027-06-12"
+      ]
+    ],
+    "localDate": "",
+    "deadline": "",
+    "status": "分期报名 · 余位见官网",
+    "urls": [
+      "https://www.bergwaldprojekt.ch/en/val-mustair-gr",
+      "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+    ],
+    "match": "bergwaldprojekt.*Val Müstair",
+    "eligibility": "参与干旱牧场、放牧区和保护林的生境维护。面向成人，不限专业，无需林业经验，需有山地行走及户外劳动能力。主办方原则上向所有人开放，未单列中国护照要求。",
+    "cover": "Bergwaldprojekt 成人周原则上免费，提供食宿，未另列申请费。工作日约早上 6:30 早餐，劳动至下午 5 点左右，另需分担家务。",
+    "extra": "往返机票、到集合点的交通、个人保险、证件和装备自理。",
+    "tip": "第二期跨 5 月和 6 月，安排课程时预留完整一周。 选择可报名周次，先书面确认境外报名、工作语言及入境所需材料。",
+    "flight": "自理",
+    "bed": "提供",
+    "food": "提供",
+    "public": true,
+    "short": true,
+    "ticket": false,
+    "allIn": false,
+    "returnBoard": false,
+    "flex": false,
+    "aid": "提供食宿",
+    "reviewed": "2026-12-27",
+    "campus": false,
+    "fee": "",
+    "explicitFree": true,
+    "priority": 2,
+    "duration": "每期 7 天",
+    "series": "Bergwaldprojekt Val Müstair"
+  },
+  {
+    "id": "pfyn",
+    "title": "菲恩芬格斯自然公园志愿周",
+    "place": "瑞士 · 瓦莱州",
+    "photo": "alps",
+    "kind": "国际志愿者",
+    "min": null,
+    "max": null,
+    "age": "成人项目，未列具体年龄上下限",
+    "group": "本科生 硕士生 博士生",
+    "periods": [
+      [
+        "2027-10-17",
+        "2027-10-23"
+      ],
+      [
+        "2027-10-24",
+        "2027-10-30"
+      ]
+    ],
+    "localDate": "",
+    "deadline": "",
+    "status": "分期报名 · 余位见官网",
+    "urls": [
+      "https://www.bergwaldprojekt.ch/en/nature-park-pfyn-finges-vs",
+      "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+    ],
+    "match": "bergwaldprojekt.*Pfyn-Finges",
+    "eligibility": "在自然公园清理灌木，保护不同物种的栖息地。面向成人，不限专业，无需林业经验，需有山地行走及户外劳动能力。主办方原则上向所有人开放，未单列中国护照要求。",
+    "cover": "Bergwaldprojekt 成人周原则上免费，提供食宿，未另列申请费。工作日约早上 6:30 早餐，劳动至下午 5 点左右，另需分担家务。",
+    "extra": "往返机票、到集合点的交通、个人保险、证件和装备自理。",
+    "tip": "地处法德语交界地区，提前询问带队人员能否用英语讲解。 选择可报名周次，先书面确认境外报名、工作语言及入境所需材料。",
+    "flight": "自理",
+    "bed": "提供",
+    "food": "提供",
+    "public": true,
+    "short": true,
+    "ticket": false,
+    "allIn": false,
+    "returnBoard": false,
+    "flex": false,
+    "aid": "提供食宿",
+    "reviewed": "2026-12-27",
+    "campus": false,
+    "fee": "",
+    "explicitFree": true,
+    "priority": 2,
+    "duration": "每期 7 天",
+    "series": "Bergwaldprojekt Pfyn-Finges"
+  },
+  {
+    "id": "montreux",
+    "title": "蒙特勒水仙草甸志愿周",
+    "place": "瑞士 · 蒙特勒",
+    "photo": "lake",
+    "kind": "国际志愿者",
+    "min": null,
+    "max": null,
+    "age": "成人项目，未列具体年龄上下限",
+    "group": "本科生 硕士生 博士生",
+    "periods": [
+      [
+        "2027-10-17",
+        "2027-10-23"
+      ]
+    ],
+    "localDate": "",
+    "deadline": "",
+    "status": "分期报名 · 余位见官网",
+    "urls": [
+      "https://www.bergwaldprojekt.ch/en/montreux-vd",
+      "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+    ],
+    "match": "bergwaldprojekt.*Montreux",
+    "eligibility": "维护防护林及开放草甸，保护野生水仙生境。面向成人，不限专业，无需林业经验，需有山地行走及户外劳动能力。主办方原则上向所有人开放，未单列中国护照要求。",
+    "cover": "Bergwaldprojekt 成人周原则上免费，提供食宿，未另列申请费。工作日约早上 6:30 早餐，劳动至下午 5 点左右，另需分担家务。",
+    "extra": "往返机票、到集合点的交通、个人保险、证件和装备自理。",
+    "tip": "建议用背包装行李。十月主要做草甸维护，不保证能看到花期。 选择可报名周次，先书面确认境外报名、工作语言及入境所需材料。",
+    "flight": "自理",
+    "bed": "提供",
+    "food": "提供",
+    "public": true,
+    "short": true,
+    "ticket": false,
+    "allIn": false,
+    "returnBoard": false,
+    "flex": false,
+    "aid": "提供食宿",
+    "reviewed": "2026-12-27",
+    "campus": false,
+    "fee": "",
+    "explicitFree": true,
+    "priority": 2,
+    "duration": "每期 7 天",
+    "series": "Bergwaldprojekt Montreux"
+  },
+  {
+    "id": "naters",
+    "title": "纳特斯高山遗产地保育周",
+    "place": "瑞士 · 纳特斯",
+    "photo": "forest",
+    "kind": "国际志愿者",
+    "min": null,
+    "max": null,
+    "age": "成人项目，未列具体年龄上下限",
+    "group": "本科生 硕士生 博士生",
+    "periods": [
+      [
+        "2027-10-24",
+        "2027-10-30"
+      ],
+      [
+        "2027-10-31",
+        "2027-11-06"
+      ]
+    ],
+    "localDate": "",
+    "deadline": "",
+    "status": "分期报名 · 余位见官网",
+    "urls": [
+      "https://www.bergwaldprojekt.ch/en/naters-valais",
+      "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+    ],
+    "match": "bergwaldprojekt.*Naters",
+    "eligibility": "在少女峰－阿莱奇世界遗产区域清理灌木、维护牧场。面向成人，不限专业，无需林业经验，需有山地行走及户外劳动能力。主办方原则上向所有人开放，未单列中国护照要求。",
+    "cover": "Bergwaldprojekt 成人周原则上免费，提供食宿，未另列申请费。工作日约早上 6:30 早餐，劳动至下午 5 点左右，另需分担家务。",
+    "extra": "往返机票、到集合点的交通、个人保险、证件和装备自理。",
+    "tip": "第二期跨十月和十一月，按山区深秋天气备衣。 选择可报名周次，先书面确认境外报名、工作语言及入境所需材料。",
+    "flight": "自理",
+    "bed": "提供",
+    "food": "提供",
+    "public": true,
+    "short": true,
+    "ticket": false,
+    "allIn": false,
+    "returnBoard": false,
+    "flex": false,
+    "aid": "提供食宿",
+    "reviewed": "2026-12-27",
+    "campus": false,
+    "fee": "",
+    "explicitFree": true,
+    "priority": 2,
+    "duration": "每期 7 天",
+    "series": "Bergwaldprojekt Naters"
+  },
+  {
+    "id": "seoul27",
+    "title": "首尔春季韩国文化体验营",
+    "place": "韩国 · 首尔",
+    "photo": "students",
+    "kind": "文化交流",
+    "min": 17,
+    "max": 40,
+    "age": "17–40 岁",
+    "group": "本科生 硕士生 博士生",
+    "periods": [
+      [
+        "2027-04-18",
+        "2027-04-23"
+      ]
+    ],
+    "localDate": "2027-02-10",
+    "deadline": "",
+    "status": "竞争资助席位",
+    "urls": [
+      "https://ayfnhq.org/funded-track-spring-korean-culture-camp-2027/",
+      "https://ayfnhq.org/event/scholarship-opportunity-spring-korean-culture-camp-2027/"
+    ],
+    "match": "spring korea[n]? culture camp",
+    "eligibility": "AYFN 面向所有国籍和专业。能用英语交流，无需韩语，需适应步行参访，展示领导潜力并愿意记录活动。",
+    "cover": "金奖免项目费，机票补助最高 750 美元、签证费最高 50 美元，含 5 晚合住、4 顿早餐和 4 顿午餐，以及行程内文化活动和当地公交。银奖机票补助上限 250 美元。",
+    "extra": "申请资助前须购电子书，页面列 12 美元起。超额交通费、其余餐食等自付，购书不保证获奖。",
+    "tip": "准备英文 Europass 简历、250 词动机信和 250 词文化体验短文。先核实支付方式、补助发放时间和退费规则。",
+    "flight": "最高 $750",
+    "bed": "合住",
+    "food": "部分早午餐",
+    "public": true,
+    "short": true,
+    "ticket": true,
+    "allIn": true,
+    "returnBoard": false,
+    "flex": false,
+    "aid": "旅费限额补助",
+    "reviewed": "2026-12-27",
+    "campus": false,
+    "fee": "须购书 $12 起",
+    "explicitFree": false,
+    "priority": 3
+  },
+  {
+    "id": "gyis",
+    "title": "巴黎全球青年影响力峰会",
+    "place": "法国 · 巴黎",
+    "photo": "meeting",
+    "kind": "青年论坛",
+    "min": 15,
+    "max": 45,
+    "age": "15–45 岁",
+    "group": "本科生 硕士生 博士生",
+    "periods": [
+      [
+        "2027-03-25",
+        "2027-03-28"
+      ]
+    ],
+    "localDate": "2027-01-27",
+    "deadline": "",
+    "status": "竞争资助席位",
+    "urls": [
+      "https://thecgad.org/gyis/"
+    ],
+    "match": "global youth impact summit.*paris",
+    "eligibility": "CGAD 接受所有国籍和教育背景，无强制语言证书。看重动机、领导潜力和对可持续发展等议题的投入。",
+    "cover": "全奖列明峰会期间食宿及机票支持，未明确全额往返。部分资助不含机票。",
+    "extra": "申请费 16.99 美元，不退款。签证、机票差额与行程外开销须另核。",
+    "tip": "用一项社团或社区行动说明自己承担的工作。提交前向主办方核实票款上限、支付时间与资助类别。",
+    "flight": "全奖支持",
+    "bed": "全奖提供",
+    "food": "会期供餐",
+    "public": true,
+    "short": true,
+    "ticket": true,
+    "allIn": true,
+    "returnBoard": false,
+    "flex": false,
+    "aid": "竞争性全奖",
+    "reviewed": "2026-12-27",
+    "campus": false,
+    "fee": "申请费 $16.99 不退",
+    "explicitFree": false,
+    "priority": 3
   }
 ]

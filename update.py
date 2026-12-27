@@ -101,6 +101,9 @@ def main():
         assert all(p.get(k) for k in 'title place age eligibility cover extra tip urls'.split())
         assert (site/'images'/(p['photo']+'.jpg')).is_file()
         assert all(u.startswith('https://') for u in p['urls'])
+        for review in p.get('reviews',[]):
+            assert all(review[k].strip() for k in ('author','source','when','summary'))
+            assert review['url'].startswith('https://') and urlsplit(review['url']).hostname
         if p['deadline']:assert datetime.fromisoformat(p['deadline']).tzinfo
     old=json.loads(dst.read_text(encoding='utf8')[len(prefix):]) if dst.exists() else {}
     urls=list(dict.fromkeys(u for p in projects for u in p['urls']))
