@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-27T17:55+08:00",
+  "run": "2026-12-27T18:01+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -1121,12 +1121,12 @@ window.DISCOVERY = {
       "found": "2026-12-27"
     }
   ],
-  "aiUsage": {
-    "date": "2026-12-27",
-    "calls": 0
-  },
   "web": {
     "rows": [],
     "status": "no_key"
+  },
+  "aiUsage": {
+    "date": "2026-12-27",
+    "calls": 0
   }
 }
