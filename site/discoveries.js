@@ -1,121 +1,421 @@
 window.DISCOVERY = {
-  "run": "2026-12-28T17:33+08:00",
+  "run": "2026-12-28T19:56+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
-      "count": 8
+      "count": 8,
+      "latest": "2026-12-26",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "opportunitiescorners.com/feed/",
-      "count": 2
+      "count": 2,
+      "latest": "2026-12-28",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "opportunitiescorners.com/category/exchange-programs/feed/",
-      "count": 3
+      "count": 3,
+      "latest": "2026-12-28",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "opportunitiescorners.com/category/conferences/feed/",
-      "count": 3
+      "count": 3,
+      "latest": "2026-12-24",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/feed/",
-      "count": 1
+      "count": 1,
+      "latest": "2026-12-28",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/category/conferences/feed/",
-      "count": 3
+      "count": 3,
+      "latest": "2026-12-23",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/category/training/feed/",
-      "count": 2
+      "count": 2,
+      "latest": "2026-12-24",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "oyaop.com/feed/",
-      "count": 1
+      "count": 1,
+      "latest": "2026-12-28",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "www.opportunitiescircle.com/feed/",
-      "count": 1
+      "count": 1,
+      "latest": "2026-12-28",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "ayfnhq.org/feed/",
-      "count": 2
+      "count": 2,
+      "latest": "2026-12-28",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "www.youthbreaktheboundaries.com/feed/",
-      "count": 0
+      "count": 0,
+      "latest": "2026-12-27",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "www.scholarshipregion.com/feed/",
-      "count": 0
+      "count": null,
+      "latest": null,
+      "stale": false,
+      "lastOK": null,
+      "failedDays": 1
     },
     {
       "source": "opportunitiesforyouth.org/category/volunteering/feed/",
-      "count": 0
+      "count": 0,
+      "latest": "2026-12-21",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "opportunitydesk.org/feed/",
-      "count": 0
+      "count": 0,
+      "latest": "2026-12-25",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "scholarshipscorner.website/category/conferences/feed/",
-      "count": 0
+      "count": 0,
+      "latest": "2026-12-11",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "scholarshipscorner.website/category/training-programs/feed/",
-      "count": 2
+      "count": 2,
+      "latest": "2026-12-27",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "scholarshipscorner.website/category/exchange-programs/feed/",
-      "count": 1
+      "count": 1,
+      "latest": "2026-12-09",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "www.youthassembly.org/feed/",
-      "count": 1
+      "count": 1,
+      "latest": "2026-12-18",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "www.profellow.com/feed/",
-      "count": 0
+      "count": 0,
+      "latest": "2026-12-22",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "scholarshipunion.com/feed/",
-      "count": 0
+      "count": 0,
+      "latest": "2026-12-28",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "www.opportunityhub.co.uk/feed/",
-      "count": 1
+      "count": 1,
+      "latest": "2026-12-18",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "www.opportunityforafrica.org/feed/",
-      "count": 1
+      "count": 1,
+      "latest": "2026-12-22",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "www.youthopportunitieshub.com/feed/",
-      "count": 0
+      "count": 0,
+      "latest": "2026-12-28",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "www.allhandsandhearts.org/feed/",
+      "count": 1,
+      "latest": "2026-12-25",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "www.peaceboat-us.org/feed/",
+      "count": 2,
+      "latest": "2026-12-18",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "www.eurodesk.eu/feed/",
+      "count": 4,
+      "latest": "2026-12-10",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "www.scambieuropei.info/feed/",
+      "count": 2,
+      "latest": "2026-12-28",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "www.estudarfora.org.br/feed/",
+      "count": 0,
+      "latest": "2026-12-21",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "partiuintercambio.org/feed/",
+      "count": 1,
+      "latest": "2026-12-07",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "www.scholars4dev.com/feed/",
+      "count": 0,
+      "latest": "2026-12-28",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "scholarshipscorner.website/feed/",
+      "count": 1,
+      "latest": "2026-12-28",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "www.fundacioncarolina.es/feed/",
+      "count": 0,
+      "latest": "2026-12-16",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "trailteam.is/feed/",
+      "count": 1,
+      "latest": "2026-12-15",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "headwayinstitute.org/feed/",
+      "count": 5,
+      "latest": "2026-11-15",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "www.iswi.org/feed/",
+      "count": 0,
+      "latest": "2026-10-27",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "www.touteleurope.eu/feed/",
+      "count": 0,
+      "latest": "2026-12-25",
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "ie.usst.edu.cn/8800/list.htm",
+      "count": 5,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "ie.usst.edu.cn/8802/list.htm",
+      "count": 0,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "ie.usst.edu.cn/8754/list.htm",
+      "count": 0,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "www.law.tsinghua.edu.cn/gjjl/jldt.htm",
+      "count": 2,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "ghc.sicau.edu.cn/gjjl2/xjjlxm.htm",
+      "count": 0,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "oice.neepu.edu.cn/jlhz/xsjl.htm",
+      "count": 0,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "ugrs.zju.edu.cn/dwjlfwpt/main.htm",
+      "count": 0,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "abroad.bit.edu.cn/xwtz/index.htm",
+      "count": null,
+      "latest": null,
+      "stale": false,
+      "lastOK": null,
+      "failedDays": 0
+    },
+    {
+      "source": "fao.sdust.edu.cn/",
+      "count": 2,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
+    },
+    {
+      "source": "www.law.sdu.edu.cn/xysh/tzgg.htm",
+      "count": 0,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "opportunitiescorners.com/sitemap_index.xml",
-      "count": 45
+      "count": 45,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/sitemap_index.xml",
-      "count": 34
+      "count": 34,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "opportunitydesk.org/sitemap_index.xml",
-      "count": 19
+      "count": 19,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "www.opportunitiescircle.com/sitemap_index.xml",
-      "count": 19
+      "count": 19,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "scholarshipscorner.website/sitemap_index.xml",
-      "count": 37
+      "count": 36,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "voluntouring.org",
-      "count": 32
+      "count": 32,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     }
   ],
   "items": [
@@ -142,60 +442,7 @@ window.DISCOVERY = {
       "meals": false,
       "round": true,
       "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "Global Youth Convention 2027 in Germany (300 Scholarships)",
-      "url": "https://opportunitiescorners.com/global-youth-convention-2027-in-germany/",
-      "source": "opportunitiescorners.com",
-      "published": "2026-12-09",
-      "kind": "青年论坛",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": true,
-      "levels": [],
-      "studentHint": true,
-      "periods": [
-        [
-          "2027-06-01",
-          "2027-06-04"
-        ]
-      ],
-      "age": "年龄待核实",
-      "deadline": "2027-03-10",
-      "globalHint": true,
-      "fee": false,
-      "flight": true,
-      "bed": true,
-      "meals": true,
-      "round": true,
-      "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "VBC Summer School 2027 in Austria (Fully Funded)",
-      "url": "https://opportunitiescorners.com/vbc-summer-school-2027-in-austria/",
-      "source": "opportunitiescorners.com",
-      "published": "2026-11-24",
-      "kind": "短期游学",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": true,
-      "levels": [
-        "本科生",
-        "硕士生"
-      ],
-      "studentHint": true,
-      "periods": [],
-      "age": "年龄待核实",
-      "deadline": "2027-01-11",
-      "globalHint": true,
-      "fee": false,
-      "flight": true,
-      "bed": true,
-      "meals": false,
-      "round": true,
-      "checked": "2026-12-28",
+      "contentId": "bbbccf938568a10a53fbf006cf8e0ea658180318c9c3e493c5ba3deb3f2def92",
       "found": "2026-12-27"
     },
     {
@@ -221,107 +468,7 @@ window.DISCOVERY = {
       "meals": true,
       "round": false,
       "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "RIPS Summer Internship 2027 in USA | Fully Funded",
-      "url": "https://www.opportunitiescircle.com/rips-summer-internship-in-usa/",
-      "source": "opportunitiescircle.com",
-      "published": "2026-11-22",
-      "kind": "高校交流",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": false,
-      "levels": [
-        "本科生"
-      ],
-      "studentHint": true,
-      "periods": [],
-      "age": "年龄待核实",
-      "deadline": "2027-02-05",
-      "globalHint": true,
-      "fee": false,
-      "flight": true,
-      "bed": true,
-      "meals": true,
-      "round": false,
-      "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "Norway International Summer School 2027 (Fully Funded)",
-      "url": "https://opportunitiescorners.com/norway-international-summer-school-2027/",
-      "source": "opportunitiescorners.com",
-      "published": "2026-12-09",
-      "kind": "短期游学",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": false,
-      "levels": [
-        "硕士生"
-      ],
-      "studentHint": true,
-      "periods": [],
-      "age": "年龄待核实",
-      "deadline": "2027-01-25",
-      "globalHint": true,
-      "fee": false,
-      "flight": true,
-      "bed": true,
-      "meals": false,
-      "round": false,
-      "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "Stanford University Summer Fellowship in USA 2027 | Fully Funded",
-      "url": "https://scholarshipscorner.website/stanford-university-summer-fellowship/",
-      "source": "scholarshipscorner.website",
-      "published": "2026-11-08",
-      "kind": "高校交流",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": false,
-      "levels": [
-        "本科生",
-        "硕士生"
-      ],
-      "studentHint": true,
-      "periods": [],
-      "age": "18 岁起？",
-      "deadline": "2027-02-01",
-      "globalHint": true,
-      "fee": false,
-      "flight": false,
-      "bed": true,
-      "meals": true,
-      "round": false,
-      "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "Santa Fe Institute Summer Program 2027 in USA (Fully Funded)",
-      "url": "https://opportunitiescorners.com/santa-fe-institute-summer-program-2027/",
-      "source": "opportunitiescorners.com",
-      "published": "2026-11-05",
-      "kind": "短期游学",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": false,
-      "levels": [
-        "本科生"
-      ],
-      "studentHint": true,
-      "periods": [],
-      "age": "年龄待核实",
-      "deadline": "2027-01-13",
-      "globalHint": true,
-      "fee": false,
-      "flight": false,
-      "bed": true,
-      "meals": true,
-      "round": false,
-      "checked": "2026-12-28",
+      "contentId": "10d8e431059d10027ad4f3ff4ffc0e64f62084269fbb4ccb936b7e8197534001",
       "found": "2026-12-27"
     },
     {
@@ -348,59 +495,7 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "One Future Conference Switzerland 2027 (Fully Funded)",
-      "url": "https://opportunitiescorners.com/one-future-conference-switzerland-2027/",
-      "source": "opportunitiescorners.com",
-      "published": "2026-11-29",
-      "kind": "青年论坛",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": true,
-      "levels": [],
-      "studentHint": false,
-      "periods": [
-        [
-          "2027-04-14",
-          "2027-04-17"
-        ]
-      ],
-      "age": "年龄待核实",
-      "deadline": "2027-02-20",
-      "globalHint": true,
-      "fee": false,
-      "flight": true,
-      "bed": true,
-      "meals": true,
-      "round": true,
-      "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "Vienna BioCenter Summer School 2027 in Austria | Fully Funded",
-      "url": "https://www.opportunitiescircle.com/vienna-biocenter-summer-school/",
-      "source": "opportunitiescircle.com",
-      "published": "2026-11-23",
-      "kind": "短期游学",
-      "selfFlight": false,
-      "studentOnly": true,
-      "levels": [
-        "本科生",
-        "硕士生"
-      ],
-      "studentHint": true,
-      "periods": [],
-      "age": "年龄待核实",
-      "deadline": "2027-01-11",
-      "globalHint": true,
-      "fee": false,
-      "flight": false,
-      "bed": true,
-      "meals": false,
-      "round": false,
-      "checked": "2026-12-27",
+      "contentId": "be980d9a7b5a87c51e99b032d25150d0da26935c677a4a64931525294956279e",
       "found": "2026-12-27"
     },
     {
@@ -433,58 +528,7 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "Rockefeller University USA Summer Fellowship 2027 (Fully Funded)",
-      "url": "https://opportunitiescorners.com/rockefeller-university-usa-summer-fellowship-2027/",
-      "source": "opportunitiescorners.com",
-      "published": "2026-11-10",
-      "kind": "高校交流",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": false,
-      "levels": [
-        "本科生",
-        "硕士生",
-        "博士生"
-      ],
-      "studentHint": true,
-      "periods": [],
-      "age": "年龄待核实",
-      "deadline": "2027-02-01",
-      "globalHint": false,
-      "fee": false,
-      "flight": true,
-      "bed": true,
-      "meals": true,
-      "round": false,
-      "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "Besample Dissertation Grant 2026–27: Apply for Cross-Cultural PhD Research Support in 20 Countries",
-      "url": "https://opportunitiesforyouth.org/2026/10/26/besample-dissertation-grant-2026-27-apply-for-cross-cultural-phd-research-support-in-20-countries/",
-      "source": "opportunitiesforyouth.org",
-      "published": "2026-10-26",
-      "kind": "文化交流",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": false,
-      "levels": [
-        "博士生"
-      ],
-      "studentHint": true,
-      "periods": [],
-      "age": "年龄待核实",
-      "deadline": "",
-      "globalHint": true,
-      "fee": false,
-      "flight": false,
-      "bed": false,
-      "meals": false,
-      "round": false,
-      "checked": "2026-12-28",
+      "contentId": "20e88482901965f32ceb4bb83ac530757f1cfad3bd73857ce58f54b0eb96c1e5",
       "found": "2026-12-27"
     },
     {
@@ -513,16 +557,153 @@ window.DISCOVERY = {
       "meals": true,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "c507cd04f08fa872049f14416100f3ab9e2d1a012e2f6e4cec4373e58c0e02a9",
       "found": "2026-12-27"
     },
     {
-      "title": "Future Action Summit 2027 in Paris, France (FAS France 2027)",
-      "url": "https://scholarshipscorner.website/future-action-summit-2027-in-paris-france/",
-      "source": "scholarshipscorner.website",
-      "published": "2026-12-03",
+      "title": "World Youth Leadership Conference (WYLC) 2027 in Bangkok, Thailand",
+      "url": "https://oyaop.com/opportunity/conferences/world-youth-leadership-conference-wylc-2027-in-bangkok-thailand/",
+      "source": "oyaop.com",
+      "published": "2026-12-25",
       "kind": "青年论坛",
       "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": true,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": true,
+      "fee": false,
+      "flight": true,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "bd55bfc54c5f6dadbf61800c0406a7af643289bb8aaf1afa874e8cf8991af520",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "Young Economic Forum 2027 in Dubai, UAE | YEF Dubai",
+      "url": "https://scholarshipscorner.website/young-economic-forum/",
+      "source": "scholarshipscorner.website",
+      "published": "2026-12-26",
+      "kind": "青年论坛",
+      "selfFlight": true,
+      "studentOnly": false,
+      "chinaSignal": true,
+      "levels": [],
+      "studentHint": true,
+      "periods": [
+        [
+          "2027-02-01",
+          "2027-02-04"
+        ]
+      ],
+      "age": "年龄待核实",
+      "deadline": "2026-12-30",
+      "globalHint": true,
+      "fee": true,
+      "flight": true,
+      "bed": true,
+      "meals": true,
+      "round": true,
+      "checked": "2026-12-28",
+      "contentId": "c3284c3c31f77d03da5db561ad2554d47bc0178c9b2884fe4e026b125e4d19fc",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "UNIDIR Women in AI Bootcamp 2027 in Nairobi, Kenya: Apply for a Free International Training Programme on Artificial Intelligence, Military Applications and Global Security",
+      "url": "https://opportunitiesforyouth.org/2026/12/18/unidir-women-in-ai-bootcamp-2027-in-nairobi-kenya-apply-for-a-free-international-training-programme-on-artificial-intelligence-military-applications-and-global-security/",
+      "source": "opportunitiesforyouth.org",
+      "published": "2026-12-18",
+      "kind": "短期游学",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": true,
+      "levels": [],
+      "studentHint": false,
+      "periods": [
+        [
+          "2027-04-11",
+          "2027-04-13"
+        ]
+      ],
+      "age": "年龄待核实",
+      "deadline": "2027-01-20",
+      "globalHint": true,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "0d46fe295992c617937c6817f84d82795e9ba15514ca249a426ca6e46c2c3eb0",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "World Impact Forum 2027 in Portugal | GIIC WIF 2027",
+      "url": "https://scholarshipscorner.website/world-impact-forum-2027-portugal/",
+      "source": "scholarshipscorner.website",
+      "published": "2026-11-30",
+      "kind": "青年论坛",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": true,
+      "levels": [],
+      "studentHint": false,
+      "periods": [
+        [
+          "2027-04-01",
+          "2027-04-04"
+        ]
+      ],
+      "age": "年龄待核实",
+      "deadline": "2027-01-18",
+      "globalHint": true,
+      "fee": true,
+      "flight": true,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "8c00bd06de5901a448f08bb5f7c0ee4953a1541e1e71a2e758d925e62365b7a4",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "ANH Academy Science-Policy Fellowships 2027–2028: Fully Funded 12-Month Fellowship Offering £52,600 for Agriculture, Nutrition and Health Researchers",
+      "url": "https://opportunitiesforyouth.org/2026/11/10/anh-academy-science-policy-fellowships-2027-2028-fully-funded-12-month-fellowship-offering-52600-for-agriculture-nutrition-and-health-researchers/",
+      "source": "opportunitiesforyouth.org",
+      "published": "2026-11-10",
+      "kind": "文化交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": true,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "2027-02-28",
+      "globalHint": true,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "14e4bcdff67a5e76480ea460c23eb93617b31d92c754e42c042c87d77cbccfa4",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "Youth Leaders Summit 2027 in Paris, France (YLS Paris)",
+      "url": "https://scholarshipscorner.website/youth-leaders-summit-2027-france/",
+      "source": "scholarshipscorner.website",
+      "published": "2026-12-11",
+      "kind": "青年论坛",
+      "selfFlight": true,
+      "studentOnly": false,
+      "chinaSignal": true,
       "levels": [],
       "studentHint": false,
       "periods": [
@@ -532,15 +713,286 @@ window.DISCOVERY = {
         ]
       ],
       "age": "年龄待核实",
-      "deadline": "",
+      "deadline": "2027-02-10",
       "globalHint": true,
       "fee": true,
       "flight": true,
       "bed": true,
       "meals": true,
       "round": true,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
+      "contentId": "3699ee9b2a4ddb746f59306007b6ff82b5ff0d3c3e74835c68a00e84c5abb3ca",
       "found": "2026-12-27"
+    },
+    {
+      "title": "NIG Summer Internship 2027 in Japan | NIG-INTERN2027",
+      "url": "https://www.opportunitiescircle.com/nig-summer-internship-program-in-japan/",
+      "source": "opportunitiescircle.com",
+      "published": "2026-12-18",
+      "kind": "高校交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "本科生",
+        "硕士生",
+        "博士生"
+      ],
+      "studentHint": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "2027-01-04",
+      "globalHint": true,
+      "fee": false,
+      "flight": true,
+      "bed": true,
+      "meals": false,
+      "round": true,
+      "checked": "2026-12-28",
+      "contentId": "46659122fb6d131fd70f1f3f796a475cc12761e522acc64d494f2be47ab9f4e2",
+      "found": "2026-12-28"
+    },
+    {
+      "title": "RIPS Summer Internship 2027 in USA | Fully Funded",
+      "url": "https://www.opportunitiescircle.com/rips-summer-internship-in-usa/",
+      "source": "opportunitiescircle.com",
+      "published": "2026-11-22",
+      "kind": "高校交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "本科生"
+      ],
+      "studentHint": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "2027-02-05",
+      "globalHint": true,
+      "fee": false,
+      "flight": true,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "61906a109f82443781c3ab71aa6d4a38e712f1fc29d8beec27e96663cb326c0d",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "Norway International Summer School 2027 (Fully Funded)",
+      "url": "https://opportunitiescorners.com/norway-international-summer-school-2027/",
+      "source": "opportunitiescorners.com",
+      "published": "2026-12-09",
+      "kind": "短期游学",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "硕士生"
+      ],
+      "studentHint": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "2027-01-25",
+      "globalHint": true,
+      "fee": false,
+      "flight": true,
+      "bed": true,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "8491845bf8ee3f785c3d0251276e03871def09a628a879c20ebeda248ec19c82",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "RIPS Summer Internship 2027 in the United States | Fully Funded",
+      "url": "https://scholarshipscorner.website/rips-summer-internship-usa/",
+      "source": "scholarshipscorner.website",
+      "published": "2026-11-19",
+      "kind": "高校交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "本科生"
+      ],
+      "studentHint": true,
+      "periods": [
+        [
+          "2027-06-21",
+          "2027-08-20"
+        ]
+      ],
+      "age": "18 岁起？",
+      "deadline": "",
+      "globalHint": true,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "33c4983d3e1854fd877549b4adbf9675604129d90d7e6f14c127e9ccb07c5e0b",
+      "found": "2026-12-28"
+    },
+    {
+      "title": "Stanford University Summer Fellowship in USA 2027 | Fully Funded",
+      "url": "https://scholarshipscorner.website/stanford-university-summer-fellowship/",
+      "source": "scholarshipscorner.website",
+      "published": "2026-11-08",
+      "kind": "高校交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "本科生",
+        "硕士生"
+      ],
+      "studentHint": true,
+      "periods": [],
+      "age": "18 岁起？",
+      "deadline": "2027-02-01",
+      "globalHint": true,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "28e18c2d38d9780e630bb5ca7ed47f78c9825d04188cef136593c76a87cabe8f",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "Santa Fe Institute Summer Program 2027 in USA (Fully Funded)",
+      "url": "https://opportunitiescorners.com/santa-fe-institute-summer-program-2027/",
+      "source": "opportunitiescorners.com",
+      "published": "2026-11-05",
+      "kind": "短期游学",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "本科生"
+      ],
+      "studentHint": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "2027-01-13",
+      "globalHint": true,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "4b9782a54ef664148eef501dbf65f012801d770337b59c1d86224503d0fdf4c9",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "Bolsas de estudo para fazer intercâmbio gratuito e estudar fora para brasileiros em 2027",
+      "url": "https://partiuintercambio.org/bolsas-de-estudo-2026-intercambio-gratuito/",
+      "source": "partiuintercambio.org",
+      "published": "2026-12-07",
+      "kind": "文化交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "博士生"
+      ],
+      "studentHint": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": true,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "e5895f35d3d9944b3f6f5b652765013f739dec3f8aaefcfd60675410260df903",
+      "found": "2026-12-28"
+    },
+    {
+      "title": "Rockefeller University USA Summer Fellowship 2027 (Fully Funded)",
+      "url": "https://opportunitiescorners.com/rockefeller-university-usa-summer-fellowship-2027/",
+      "source": "opportunitiescorners.com",
+      "published": "2026-11-10",
+      "kind": "高校交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "本科生",
+        "硕士生",
+        "博士生"
+      ],
+      "studentHint": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "2027-02-01",
+      "globalHint": false,
+      "fee": false,
+      "flight": true,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "7778f7c6c705a84cca3f533f6132479011367c5d53636275dd591831459df2bd",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "Besample Dissertation Grant 2026–27: Apply for Cross-Cultural PhD Research Support in 20 Countries",
+      "url": "https://opportunitiesforyouth.org/2026/10/26/besample-dissertation-grant-2026-27-apply-for-cross-cultural-phd-research-support-in-20-countries/",
+      "source": "opportunitiesforyouth.org",
+      "published": "2026-10-26",
+      "kind": "文化交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "博士生"
+      ],
+      "studentHint": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": true,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "46366a8eb71ce33abd487205cf06019ea457a8d137c037e9c57745f3274954aa",
+      "found": "2026-12-27"
+    },
+    {
+      "title": "RIPS Summer Internship 2027 in USA (Fully Funded)",
+      "url": "https://opportunitiescorners.com/rips-summer-internship-2027/",
+      "source": "opportunitiescorners.com",
+      "published": "2026-11-28",
+      "kind": "高校交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "本科生"
+      ],
+      "studentHint": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "2027-02-08",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "b392c650dc3868d660c37e288c9efaec586345991d4736df9fb98cdbc143d189",
+      "found": "2026-12-28"
     },
     {
       "title": "London Youth Diplomacy Forum 2027 in UK | 40 Fully Funded Seats",
@@ -568,6 +1020,7 @@ window.DISCOVERY = {
       "meals": true,
       "round": true,
       "checked": "2026-12-28",
+      "contentId": "4028c788336d67cb63d38590153c851c786aae7e2ee531bd7677525154476294",
       "found": "2026-12-27"
     },
     {
@@ -596,30 +1049,35 @@ window.DISCOVERY = {
       "meals": true,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "f466cbcf6225018d067a3d4acec17daddae36262d8cc9edb173200253146600c",
       "found": "2026-12-27"
     },
     {
-      "title": "World Youth Leadership Conference (WYLC) 2027 in Bangkok, Thailand",
-      "url": "https://oyaop.com/opportunity/conferences/world-youth-leadership-conference-wylc-2027-in-bangkok-thailand/",
-      "source": "oyaop.com",
-      "published": "2026-12-25",
-      "kind": "青年论坛",
+      "title": "University of Rochester Summer Program 2027 in USA",
+      "url": "https://www.opportunitiescircle.com/university-of-rochester-summer-program/",
+      "source": "opportunitiescircle.com",
+      "published": "2026-12-21",
+      "kind": "短期游学",
       "selfFlight": false,
       "studentOnly": false,
-      "chinaSignal": true,
-      "levels": [],
-      "studentHint": false,
+      "chinaSignal": false,
+      "levels": [
+        "本科生",
+        "硕士生"
+      ],
+      "studentHint": true,
       "periods": [],
       "age": "年龄待核实",
-      "deadline": "",
-      "globalHint": true,
+      "deadline": "2027-01-08",
+      "globalHint": false,
       "fee": false,
-      "flight": true,
+      "flight": false,
       "bed": true,
-      "meals": true,
+      "meals": false,
       "round": false,
       "checked": "2026-12-28",
-      "found": "2026-12-27"
+      "contentId": "1300c6b2a7ede759cdcd3b2ee83958563ae8b4025289b5f6010c577d49929bef",
+      "found": "2026-12-28"
     },
     {
       "title": "BDSY Summer Program 2027 in USA | Fully Funded",
@@ -644,6 +1102,7 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "fbf24f823f291454b142944ab94ef93f469c69367956a9c5285e956b8fbdc697",
       "found": "2026-12-27"
     },
     {
@@ -667,7 +1126,34 @@ window.DISCOVERY = {
       "meals": true,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "b183f3e55795a659be01f4a29c29fe75342533a102717b361da9b41615b983f3",
       "found": "2026-12-27"
+    },
+    {
+      "title": "Rockefeller University Summer Fellowship 2027 in USA",
+      "url": "https://www.opportunitiescircle.com/rockefeller-university-summer-fellowship/",
+      "source": "opportunitiescircle.com",
+      "published": "2026-12-06",
+      "kind": "高校交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "本科生"
+      ],
+      "studentHint": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "2027-02-01",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "c3b240e733ca512adb63c57059864be0a5379a9dd802da78a230ed89c1ac4492",
+      "found": "2026-12-28"
     },
     {
       "title": "University of Tokyo Summer Internship 2027 in Japan (UTSIP Kashiwa)",
@@ -697,6 +1183,7 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "39e1b0fe48783816939143b66acdefc7c142ef12fc5459198f36a430c7fdc3ec",
       "found": "2026-12-27"
     },
     {
@@ -720,142 +1207,56 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "47dcdc33ea9e7644c3620240c16ba591213e127f8f31b03af03a435814b6f857",
       "found": "2026-12-28"
     },
     {
-      "title": "AYFN Japan Spring Culture Camp 2027 (Fully Funded)",
-      "url": "https://opportunitiescorners.com/ayfn-japan-spring-culture-camp-2027/",
-      "source": "opportunitiescorners.com",
-      "published": "2026-12-27",
+      "title": "ESC in Polonia a tema diritti umani, interculturalità e giovani per 4 mesi",
+      "url": "https://www.scambieuropei.info/esc-polonia-diritti-umani-interculturalita/",
+      "source": "scambieuropei.info",
+      "published": "2026-12-28",
       "kind": "文化交流",
       "selfFlight": false,
       "studentOnly": false,
-      "chinaSignal": true,
-      "levels": [],
-      "studentHint": false,
-      "periods": [
-        [
-          "2027-04-12",
-          "2027-04-16"
-        ]
-      ],
-      "age": "年龄待核实",
-      "deadline": "2027-01-15",
-      "globalHint": true,
-      "fee": true,
-      "flight": true,
-      "bed": true,
-      "meals": true,
-      "round": false,
-      "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "Young Economic Forum 2027 in Dubai, UAE | YEF Dubai",
-      "url": "https://scholarshipscorner.website/young-economic-forum/",
-      "source": "scholarshipscorner.website",
-      "published": "2026-12-26",
-      "kind": "青年论坛",
-      "selfFlight": true,
-      "studentOnly": false,
-      "chinaSignal": true,
-      "levels": [],
-      "studentHint": true,
-      "periods": [
-        [
-          "2027-02-01",
-          "2027-02-04"
-        ]
-      ],
-      "age": "年龄待核实",
-      "deadline": "2026-12-30",
-      "globalHint": true,
-      "fee": true,
-      "flight": true,
-      "bed": true,
-      "meals": true,
-      "round": true,
-      "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "UNIDIR Women in AI Bootcamp 2027 in Nairobi, Kenya: Apply for a Free International Training Programme on Artificial Intelligence, Military Applications and Global Security",
-      "url": "https://opportunitiesforyouth.org/2026/12/18/unidir-women-in-ai-bootcamp-2027-in-nairobi-kenya-apply-for-a-free-international-training-programme-on-artificial-intelligence-military-applications-and-global-security/",
-      "source": "opportunitiesforyouth.org",
-      "published": "2026-12-18",
-      "kind": "短期游学",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": true,
-      "levels": [],
-      "studentHint": false,
-      "periods": [
-        [
-          "2027-04-11",
-          "2027-04-13"
-        ]
-      ],
-      "age": "年龄待核实",
-      "deadline": "2027-01-20",
-      "globalHint": true,
-      "fee": false,
-      "flight": false,
-      "bed": true,
-      "meals": false,
-      "round": false,
-      "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "World Impact Forum 2027 in Portugal | GIIC WIF 2027",
-      "url": "https://scholarshipscorner.website/world-impact-forum-2027-portugal/",
-      "source": "scholarshipscorner.website",
-      "published": "2026-11-30",
-      "kind": "青年论坛",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": true,
-      "levels": [],
-      "studentHint": false,
-      "periods": [
-        [
-          "2027-04-01",
-          "2027-04-04"
-        ]
-      ],
-      "age": "年龄待核实",
-      "deadline": "2027-01-18",
-      "globalHint": true,
-      "fee": true,
-      "flight": true,
-      "bed": true,
-      "meals": true,
-      "round": false,
-      "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "ANH Academy Science-Policy Fellowships 2027–2028: Fully Funded 12-Month Fellowship Offering £52,600 for Agriculture, Nutrition and Health Researchers",
-      "url": "https://opportunitiesforyouth.org/2026/11/10/anh-academy-science-policy-fellowships-2027-2028-fully-funded-12-month-fellowship-offering-52600-for-agriculture-nutrition-and-health-researchers/",
-      "source": "opportunitiesforyouth.org",
-      "published": "2026-11-10",
-      "kind": "文化交流",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": true,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
       "periods": [],
       "age": "年龄待核实",
-      "deadline": "2027-02-28",
-      "globalHint": true,
+      "deadline": "",
+      "globalHint": false,
       "fee": false,
       "flight": false,
-      "bed": false,
-      "meals": false,
+      "bed": true,
+      "meals": true,
       "round": false,
       "checked": "2026-12-28",
-      "found": "2026-12-27"
+      "contentId": "e8510c4a7f0f635fd7ef1310a4945d24c8318644c4e63dc2d89f866a6f26f578",
+      "found": "2026-12-28"
+    },
+    {
+      "title": "Interreg: Volontariato IVY a Firenze su comunicazione e cooperazione europea",
+      "url": "https://www.scambieuropei.info/interreg-volontariato-ivy-a-firenze-su-comunicazione-e-cooperazione-europea/",
+      "source": "scambieuropei.info",
+      "published": "2026-12-28",
+      "kind": "国际志愿者",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "e44ff2a5c0b266619fefd73dc9ef6e6847cc99b0eca9ee35118c3b597c4fc5a6",
+      "found": "2026-12-28"
     },
     {
       "title": "Volunteer in Uganda 🇺🇬: support schools and communities with free food and accommodation",
@@ -878,6 +1279,7 @@ window.DISCOVERY = {
       "meals": true,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "93d566013f6d4b9ec5b4852442964db438732559106992708036b852803fc07c",
       "found": "2026-12-27"
     },
     {
@@ -906,6 +1308,7 @@ window.DISCOVERY = {
       "meals": true,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "81d3011f2326c6b6f71dbc764feabc9a5169e04021f34f7ec3c31823204de938",
       "found": "2026-12-27"
     },
     {
@@ -929,6 +1332,7 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "08df008676f9a8b887a6109f8c54f042966c61ea12972905c0a6e50d93975155",
       "found": "2026-12-27"
     },
     {
@@ -952,7 +1356,61 @@ window.DISCOVERY = {
       "meals": true,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "3a13beff78ce1b381a525f54b86d73ccd51f38141712add65e7e03140689c50c",
       "found": "2026-12-27"
+    },
+    {
+      "title": "The UNIDIR Women in AI Bootcamp 2027: Nairobi edition for women diplomats and government representatives.",
+      "url": "https://opportunityforafrica.org/jobs/the-unidir-women-in-ai-bootcamp-2027-nairobi-edition-for-women-diplomats-and-government-representatives/",
+      "source": "opportunityforafrica.org",
+      "published": "2026-12-22",
+      "kind": "短期游学",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "2027-01-20",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "176b7eb07a083d6b3098f78ebca23605c8f0f12a9f25845bb9dcd8e26e3c673f",
+      "found": "2026-12-28"
+    },
+    {
+      "title": "Summer Peacebuilding Institute (SPI) 2027 in the USA: Join a Global Community and Develop Practical Peacebuilding Skills at Eastern Mennonite University",
+      "url": "https://opportunitiesforyouth.org/2026/11/17/summer-peacebuilding-institute-spi-2027-in-the-usa-join-a-global-community-and-develop-practical-peacebuilding-skills-at-eastern-mennonite-university/",
+      "source": "opportunitiesforyouth.org",
+      "published": "2026-11-17",
+      "kind": "短期游学",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [
+        [
+          "2027-05-24",
+          "2027-06-18"
+        ]
+      ],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "e744c7441864a5a50b5336307f8ce8304cc14996150dfd9169ad5df9cdedd102",
+      "found": "2026-12-28"
     },
     {
       "title": "Future Leaders Assembly 2027 in Australia | FLA 2027 Australia",
@@ -980,6 +1438,7 @@ window.DISCOVERY = {
       "meals": true,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "b3b23082f2e7588ce1ec0f4b9cfaf52bb6d0507b8b1dadb0b9334eead69c7acd",
       "found": "2026-12-27"
     },
     {
@@ -1008,34 +1467,7 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2026-12-28",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "Future Action Conference 2027 in Hungary | FAC Hungary",
-      "url": "https://scholarshipscorner.website/future-action-conference-hungary/",
-      "source": "scholarshipscorner.website",
-      "published": "2026-12-23",
-      "kind": "青年论坛",
-      "selfFlight": true,
-      "studentOnly": false,
-      "chinaSignal": true,
-      "levels": [],
-      "studentHint": false,
-      "periods": [
-        [
-          "2027-04-07",
-          "2027-04-10"
-        ]
-      ],
-      "age": "17–47 岁？",
-      "deadline": "2027-02-15",
-      "globalHint": true,
-      "fee": true,
-      "flight": true,
-      "bed": true,
-      "meals": true,
-      "round": true,
-      "checked": "2026-12-28",
+      "contentId": "683b4e05e2983543c991bf148bb20f68fcff59696f76787baffc9fca8aa8632a",
       "found": "2026-12-27"
     },
     {
@@ -1059,62 +1491,56 @@ window.DISCOVERY = {
       "meals": true,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "048301d3c0f4550334e30ed237987704834cb13de18db80e0e7fe59ba7168bc5",
       "found": "2026-12-27"
     },
     {
-      "title": "Youth Leaders Summit 2027 in Paris, France (YLS Paris)",
-      "url": "https://scholarshipscorner.website/youth-leaders-summit-2027-france/",
-      "source": "scholarshipscorner.website",
-      "published": "2026-12-11",
-      "kind": "青年论坛",
-      "selfFlight": true,
+      "title": "Volunteers wanted! Trailteam applications for 2027 are now open",
+      "url": "https://trailteam.is/2026/12/15/volunteers-wanted-trailteam-applications-for-2027-are-now-open/",
+      "source": "trailteam.is",
+      "published": "2026-12-15",
+      "kind": "国际志愿者",
+      "selfFlight": false,
       "studentOnly": false,
-      "chinaSignal": true,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
-      "periods": [
-        [
-          "2027-04-26",
-          "2027-04-29"
-        ]
-      ],
+      "periods": [],
       "age": "年龄待核实",
-      "deadline": "2027-02-10",
-      "globalHint": true,
-      "fee": true,
-      "flight": true,
-      "bed": true,
-      "meals": true,
-      "round": true,
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
       "checked": "2026-12-28",
-      "found": "2026-12-27"
+      "contentId": "6f33db9b7a81fce0418117aa6c32784ef3d4243d8f5948925db21b468917d797",
+      "found": "2026-12-28"
     },
     {
-      "title": "Youth Development Forum New York 2027 (YDF 2027 USA)",
-      "url": "https://scholarshipscorner.website/youth-development-forum-2027-new-york/",
-      "source": "scholarshipscorner.website",
-      "published": "2026-12-07",
+      "title": "How Youth Leadership Programs Support Global Governance",
+      "url": "https://headwayinstitute.org/blog/youth-leadership-global-governance/",
+      "source": "headwayinstitute.org",
+      "published": "2026-11-16",
       "kind": "青年论坛",
-      "selfFlight": true,
+      "selfFlight": false,
       "studentOnly": false,
+      "chinaSignal": false,
       "levels": [],
       "studentHint": false,
-      "periods": [
-        [
-          "2027-06-23",
-          "2027-06-26"
-        ]
-      ],
-      "age": "16–48 岁？",
-      "deadline": "2027-03-15",
-      "globalHint": true,
-      "fee": true,
-      "flight": true,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
       "bed": true,
-      "meals": true,
-      "round": true,
-      "checked": "2026-12-27",
-      "found": "2026-12-27"
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "0d33b5ba6a45d1b8e95ca955cf05803a4095eb50446b943e8b50d88915855a56",
+      "found": "2026-12-28"
     },
     {
       "title": "APPLY FOR THE 2027 NATURE CULTURE FELLOWSHIP: GLOBAL FELLOWSHIP OFFERING $1,000–$2,000 MICRO-GRANTS AND PROFESSIONAL MENTORSHIP FOR SOCIAL AND ENVIRONMENTAL CHANGE-MAKERS",
@@ -1137,7 +1563,80 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "e2867442f6ef902ef4e1ee9be9f2f59ef6232b34708c2624d59a1563dc675e25",
       "found": "2026-12-27"
+    },
+    {
+      "title": "The new quiz What type of volunteer are you? is launched with the new Euro-classes module on volunteering",
+      "url": "https://eurodesk.eu/announcements/the-new-quiz-what-type-of-volunteer-are-you-is-launched-with-the-new-euro-classes-module-on-volunteering/",
+      "source": "eurodesk.eu",
+      "published": "2026-10-26",
+      "kind": "国际志愿者",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "0687438c6028f883f40707dc0c4d666f47d5a0236424fd38a79b9a098da75732",
+      "found": "2026-12-28"
+    },
+    {
+      "title": "The future of the youth goals discussed at the EU Youth Conference in Ireland",
+      "url": "https://eurodesk.eu/announcements/the-future-of-the-youth-goals-discussed-at-the-eu-youth-conference-in-ireland/",
+      "source": "eurodesk.eu",
+      "published": "2026-10-26",
+      "kind": "青年论坛",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "46b2c2eadf32ec0963c17a3ac5e2070ada6dc2c3c3e1f1075f1cfd92a729b141",
+      "found": "2026-12-28"
+    },
+    {
+      "title": "Time to Move 2026 is live: over 1,500 local events put volunteering and solidarity at the centre of youth mobility",
+      "url": "https://eurodesk.eu/announcements/time-to-move-2026-is-live-over-1500-local-events-put-volunteering-and-solidarity-at-the-centre-of-youth-mobility/",
+      "source": "eurodesk.eu",
+      "published": "2026-10-08",
+      "kind": "国际志愿者",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "0f2ac1b6feef40920e708955f3108e6c1f350cd53bf8ffbca593f32be8a9e508",
+      "found": "2026-12-28"
     },
     {
       "title": "AFS Youth Assembly Global Leadership Program: International Affairs in a Transforming World",
@@ -1160,7 +1659,56 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "5f4306959a24ebcd9f9b3d1dd37176bd76ac2c4fd88b612bc8eb250316d21c37",
       "found": "2026-12-27"
+    },
+    {
+      "title": "Indigenous Youth Biodiversity Workshop 2027 Open for Global Applicants",
+      "url": "https://opportunityhub.co.uk/indigenous-youth-biodiversity-workshop/",
+      "source": "opportunityhub.co.uk",
+      "published": "2026-12-18",
+      "kind": "青年论坛",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "18–35 岁？",
+      "deadline": "2027-01-04",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "cf54e503b9ddf47eddafb53823cc9d032efe5d1a439f375e118d41b053f04cd7",
+      "found": "2026-12-28"
+    },
+    {
+      "title": "What’s YOUTH got to do with it? Eurodesk joins European conference on youth work and EU strategies",
+      "url": "https://eurodesk.eu/announcements/whats-youth-got-to-do-with-it-eurodesk-joins-european-conference-on-youth-work-and-eu-strategies/",
+      "source": "eurodesk.eu",
+      "published": "2026-12-10",
+      "kind": "青年论坛",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "a6cf0de075c2fc749e8ca942f01c89bae6b93201d52020f773e83d57dd5c1780",
+      "found": "2026-12-28"
     },
     {
       "title": "2027 Ocean Decade Conference in Rio de Janeiro, Brazil: Registration, Travel Support, Key Dates and Participation Opportunities",
@@ -1183,10 +1731,113 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2026-12-28",
+      "contentId": "ba02c53de5880ec9e392a48b315e92d3d729bbd0928b15de5e106bdbdbef16c9",
       "found": "2026-12-27"
+    },
+    {
+      "title": "What Actually Happens After You Attend an International Youth Forum?",
+      "url": "https://headwayinstitute.org/blog/youth-forum-experience/",
+      "source": "headwayinstitute.org",
+      "published": "2026-11-16",
+      "kind": "青年论坛",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "9d7b44dc02488f6717a07c25ee72e8f07657218735a881538efca2f604b651c9",
+      "found": "2026-12-28"
+    },
+    {
+      "title": "Scholarships and Travel Grants for Young Professionals to Attend Global Youth Diplomacy Forums in Europe",
+      "url": "https://headwayinstitute.org/blog/youth-diplomacy-scholarships-europe/",
+      "source": "headwayinstitute.org",
+      "published": "2026-11-16",
+      "kind": "青年论坛",
+      "selfFlight": true,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "2027-01-20",
+      "globalHint": false,
+      "fee": false,
+      "flight": true,
+      "bed": true,
+      "meals": true,
+      "round": true,
+      "checked": "2026-12-28",
+      "contentId": "19306b16823b6b27a0fe901cc9c8e1795fc8ef61e8b32e9be53d622192662df3",
+      "found": "2026-12-28"
+    },
+    {
+      "title": "How Youth Diplomacy Forums Help You Build Professional Networks",
+      "url": "https://headwayinstitute.org/blog/networking-youth-diplomacy-forums/",
+      "source": "headwayinstitute.org",
+      "published": "2026-11-12",
+      "kind": "青年论坛",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "333cc125033749569220dab976140d792224601dc2cb1e4b81100934f0613fd0",
+      "found": "2026-12-28"
+    },
+    {
+      "title": "What Are the Real Benefits of Youth Leadership Programs?",
+      "url": "https://headwayinstitute.org/blog/youth-leadership-benefits/",
+      "source": "headwayinstitute.org",
+      "published": "2026-11-12",
+      "kind": "青年论坛",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-28",
+      "contentId": "54ba309e83822ed4d6e824e49582d5fb68668a09dfa302391188a0ef23292d01",
+      "found": "2026-12-28"
     }
   ],
   "history": [],
+  "scan": {
+    "candidates": 54,
+    "merged": 0,
+    "held": 43,
+    "campus": 10
+  },
   "upcoming": {},
   "web": {
     "rows": [
