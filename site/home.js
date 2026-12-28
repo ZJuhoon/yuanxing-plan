@@ -49,5 +49,5 @@
   if(b?.dataset.start)explore(b.dataset.start)
   if(b?.dataset.slice){slice=b.dataset.slice;drawHome()}
  })
- if(!route&&!location.hash){mode='home';render()}
+ if(location.hash==='#fund'){mode='fund';render()}else if(!route&&!location.hash){mode='home';render()}
 })()

@@ -1,0 +1,56 @@
+.bar{gap:2.4%}nav{gap:17px}
+@media(min-width:741px) and (max-width:1100px){.bar nav{font-size:14px;gap:10px}.bar{gap:10px}.bar .brand{font-size:18px}}
+@media(min-width:921px) and (max-width:1000px){.bar nav{font-size:13px;gap:7px}}
+.fundBanner,.fundHead,.fundEnd,.fundTools,.fundBadges,#fundChecks,#fundTabs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.fundBanner{width:100%;padding:17px 24px;background:#e0f3eb;color:#155146;border-radius:16px;margin:-12px 0 29px;text-align:left}
+.fundBanner b{font-size:19px}.fundBanner strong,.fundHead button,.fundTools button{margin-left:auto;color:#007157}
+.fundIntro{padding:29px 4%;background:linear-gradient(90deg,#073e35 32%,#07463be6 49%,transparent 87%),#07463b url(landscape.svg) right center/auto 100% no-repeat;border-radius:22px;color:white;margin:24px auto;position:relative}
+.fundIntro h1{color:white;font-size:39px;margin:5px 0}
+.fundIntro small{letter-spacing:2px;color:#c3e9db}
+.fundIntro details{margin-top:15px;font-size:14px;max-width:670px}
+.fundIntro details[open]{background:#10483f;padding:14px;border-radius:10px}
+.fundIntro summary,.verify summary{cursor:pointer;font-weight:bold}
+.fundIntro summary{color:#ffe1a2}
+.fundBox,#fundList article,.fundEmpty{border:1px solid #d9e9e2;background:white;padding:21px;border-radius:18px}
+#fundTabs{gap:6px;border-bottom:1px solid #deebe5;padding-bottom:17px}
+#fundTabs button{padding:8px 9px;font-size:15px;border-radius:10px}
+#fundTabs b{font-size:13px;margin-left:4px}
+#fundTabs [aria-pressed=true]{background:#006f5b;color:white;font-weight:bold}
+.fundTools{margin:17px auto 14px}
+.fundTools input[type=search],.fundTools select{padding:9px 12px;border-radius:10px;background:white;border:1px solid #cedfd9;min-width:0}
+.fundTools input[type=search]{flex:1}
+.fundBox label{cursor:pointer}.fundBox input[type=checkbox]{width:16px;height:16px;vertical-align:-2px;accent-color:#00755b;margin:0 5px 0 0}
+#fundChecks,.fundTools{font-size:14px;gap:12px 17px}
+.fundHead{margin-top:26px}
+#fundHint{font-size:14px;color:#506960;margin:4px 0 16px}
+#fundList{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-bottom:18px}
+#fundList article{display:flex;flex-direction:column;position:relative;gap:9px;padding:19px}
+.fundBadges{font-size:13px;gap:8px;margin:7px 0}
+.fundBadges b,.fundBadges span{padding:3px 9px;border-radius:7px;background:#e2f6ed;color:#00654d}
+.fundBadges span{background:#edf1f6;color:#3e5470}
+#fundList .fundBadges{margin:0 28px 3px 0}
+.fundStar{position:absolute;top:10px;right:14px;font-size:25px;color:#00765d}
+#fundList h3{font-size:19px;line-height:1.4}#fundList h3 button{text-align:left}
+#fundList small,#fundList p{font-size:14px;color:#506c63}
+.costLine{display:grid;grid-template-columns:repeat(3,1fr);border-radius:12px;background:#f3f8f6;padding:12px 10px;gap:7px;font-size:13px;color:#52695f;margin-top:auto}
+.costLine b{display:block;color:#183d34;font-size:14px;line-height:1.45}
+#fundList .caution,.verify .caution{color:#91451a;background:#fff1e1;border-radius:8px;padding:7px 10px}
+.fundEnd{justify-content:space-between;border-top:1px solid #dfebe5;padding-top:12px;font-size:14px}
+.fundEnd button,.fundEmpty button{font-weight:bold;color:#006956}
+.fundEmpty{grid-column:1/-1;text-align:center}
+.verify{padding:12px 16px;background:#f3f9f6;border-radius:15px;margin:14px 0;font-size:15px}
+.verify summary{color:#006751;margin-top:10px}.verify p{margin:6px 0}
+@media(max-width:970px){#fundList{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:740px){
+ .bar nav{gap:6px;font-size:13px}
+ .fundIntro{margin:14px auto;background-size:100% 100%,65% auto;background-position:center,right bottom;padding:19px;background-image:linear-gradient(90deg,#07463b 39%,#07463ba8 73%,#07463b55),url(landscape.svg)}
+ .fundIntro h1{font-size:28px}.fundIntro p,.fundIntro summary{font-size:13px}
+ .fundBanner{padding:13px;gap:6px}.fundBanner span{order:3;width:100%;font-size:13px}.fundBanner strong{font-size:14px}
+ #fundList{grid-template-columns:1fr}.fundBox{padding:12px}
+ #fundTabs{display:grid;grid-template-columns:1fr 1fr;padding-bottom:12px}
+ #fundTabs button{padding:6px;text-align:left;background:#f3f7f6;font-size:13px}
+ #fundTabs button[aria-pressed=true]{background:#006f5b}
+ .fundTools{display:grid;grid-template-columns:1fr 1fr;gap:7px}.fundTools input[type=search]{grid-column:1/-1}
+ .fundTools select{padding:7px 4px}
+ #fundChecks{gap:8px;font-size:13px}.fundHead h2{font-size:19px}.fundHead button{font-size:14px}
+}

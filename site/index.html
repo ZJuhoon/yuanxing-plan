@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>远行计划 · 本硕博海外机会</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="discoveries.js"></script><script defer src="time.js"></script><script defer src="majors.js"></script><script defer src="profiles.js"></script><script defer src="app.js"></script><link rel="stylesheet" href="calendar.css"><link rel="stylesheet" href="home.css"><script defer src="home.js"></script></head>
-<body><header><div class="wrap bar"><a class="brand" href="./index.html"><img width="38" src="favicon.svg" alt="">远行计划</a><nav><button data-start="home">首页</button><button data-mode="all">探索项目</button><a class="calLink" href="calendar.html">截止日历</a><button data-start="fit">专业匹配</button><button data-mode="web">全球搜寻</button><button data-mode="fresh">每日发现</button><button data-mode="saved">我的收藏</button><button data-mode="news">更新动态</button></nav><button id="help">收录说明</button></div></header>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>远行计划 · 本硕博海外机会</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="discoveries.js"></script><script defer src="time.js"></script><script defer src="majors.js"></script><script defer src="profiles.js"></script><link rel="stylesheet" href="funding.css"><script defer src="funding.js"></script><script defer src="app.js"></script><link rel="stylesheet" href="calendar.css"><link rel="stylesheet" href="home.css"><script defer src="home.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./index.html"><img width="38" src="favicon.svg" alt="">远行计划</a><nav><button data-start="home">首页</button><button data-mode="all">探索项目</button><button data-mode="fund">资助专区</button><a class="calLink" href="calendar.html">截止日历</a><button data-start="fit">专业匹配</button><button data-mode="web">全球搜寻</button><button data-mode="fresh">每日发现</button><button data-mode="saved">我的收藏</button><button data-mode="news">更新动态</button></nav><button id="help">收录说明</button></div></header>
 <main id="landing" class="wrap" hidden>
 <section class="voyage">
 <div class="tagline"><i></i> 中国大学生海外机会指南</div>
@@ -14,10 +14,33 @@
 <button>寻找适合我的项目　→</button>
 </form>
 <div id="doors"></div>
+<button class="fundBanner" data-mode="fund"><b>资助专区</b><span>查申请费、机票垫付和退款条件</span><strong>查看资助等级 →</strong></button>
 <div class="shelf"><h2>精选海外机会</h2><button data-mode="all">全部项目 ↗</button></div>
 <div id="slices"><button data-slice="pick">个人可申</button><button data-slice="soon">即将截止</button><button data-slice="new">近期核对</button><button data-slice="story">往届体验</button></div>
 <div id="showcase"></div>
 <div class="moreHome"><button data-mode="fresh">查看每日发现 →</button><button data-mode="history">往届与下一届 →</button><button data-mode="news">官网更新记录 →</button></div>
+</main>
+<main id="fund" hidden class="wrap">
+<section class="fundIntro">
+<small>远行计划　 /　 出国费用指南</small>
+<h1>资助专区</h1>
+<p>先看能省下哪些费用，再确认要不要垫钱。</p>
+<details><summary>查看分级依据与收录说明</summary>
+<div id="scale"></div><p>等级描述单个项目可争取的资助范围。全奖需单独确认名额和条件。未写明的费用按待核实处理，往届仅作参考。来源和评价不能保证主办方履约。</p></details>
+</section>
+<section class="fundBox">
+<div id="fundTabs"></div>
+<div class="fundTools">
+<input id="fundText" type="search" placeholder="项目、国家或城市" aria-label="搜索资助项目">
+<select id="fundGrade" aria-label="资助等级"><option value="">全部等级</option></select>
+<select id="fundLevel" aria-label="学段"><option value="">全部学段</option><option>本科生</option><option>硕士生</option><option>博士生</option></select>
+<select id="fundWay" aria-label="资助获取方式"><option value="">全部获取方式</option></select>
+<label><input type="checkbox" id="fundPast">含往届</label><button id="clearFund">重置</button></div>
+<div id="fundChecks"></div>
+</section>
+<div class="fundHead"><h2 aria-live="polite" id="fundCount"></h2><button id="fundChanges">查看变更记录</button></div>
+<p id="fundHint"></p>
+<section id="fundList"></section>
 </main>
 <main class="wrap" id="library"><section id="intro"><h1>在读期间，去看世界</h1><p>为中国高校在读学生整理海外游学、文化交流与志愿机会</p><form id="search"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" aria-label="搜索项目" placeholder="搜索国家、项目或关键词" type="search"><button class="primary">搜索</button></form></section>
 <section id="availability">
