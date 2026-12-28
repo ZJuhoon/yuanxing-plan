@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-28T10:15+08:00",
+  "run": "2026-12-28T17:33+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -31,7 +31,7 @@ window.DISCOVERY = {
     },
     {
       "source": "oyaop.com/feed/",
-      "count": null
+      "count": 1
     },
     {
       "source": "www.opportunitiescircle.com/feed/",
@@ -47,7 +47,7 @@ window.DISCOVERY = {
     },
     {
       "source": "www.scholarshipregion.com/feed/",
-      "count": null
+      "count": 0
     },
     {
       "source": "opportunitiesforyouth.org/category/volunteering/feed/",
@@ -107,7 +107,7 @@ window.DISCOVERY = {
     },
     {
       "source": "www.opportunitiescircle.com/sitemap_index.xml",
-      "count": 20
+      "count": 19
     },
     {
       "source": "scholarshipscorner.website/sitemap_index.xml",
