@@ -1,0 +1,55 @@
+.bar{gap:4%}nav{gap:23px}.brand,#help,nav button{white-space:nowrap}
+.dock{display:none}
+.voyage{margin-top:24px;padding:38px 5% 86px;background:linear-gradient(90deg,#e1f3eb 28%,transparent 63%),#e1f3eb url(landscape.svg) right bottom/auto 100% no-repeat;border-radius:25px;overflow:hidden}
+.tagline{display:flex;align-items:center;gap:9px;color:#126853;font-size:14px;letter-spacing:2px;font-weight:bold}
+.tagline i{background:#f3ad34;width:9px;height:9px;border-radius:50%}
+.voyage h1{margin:12px 0 10px;font-size:clamp(36px,4.2vw,58px);letter-spacing:1px;line-height:1.2}
+.voyage h1 span{color:#ed8e26}.voyage p{color:#355e53}
+#finder{margin:-53px auto 0;position:relative;width:92%;max-width:none;padding:20px 22px;gap:0;box-shadow:0 10px 30px #164a3814;border-radius:19px}
+#finder label{display:block;flex:1;min-width:0;font-size:13px;color:#60796e;padding:0 2.4%}
+#finder label+label{border-left:1px solid #deebe4}
+#finder select{display:block;background:white;border:0;width:100%;font-size:17px;min-height:32px;font-weight:700;color:#143d34;padding:0}
+#finder button{background:#007459;color:white;border-radius:12px;padding:16px 26px;font-weight:bold}
+#finder button:hover{background:#045141}
+#doors,#showcase{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+#doors{margin:32px 0 40px}
+#doors button{border:1px solid #dae9e3;display:flex;align-items:center;justify-content:center;gap:10px;padding:17px 0;background:white;border-radius:15px;font-weight:600}
+#doors svg{color:#008566}
+#doors button:nth-child(even) svg{color:#cd7521}
+#doors button:hover{background:#e5f7ee}
+.shelf,.moreHome,#slices{display:flex;align-items:center;justify-content:space-between}
+.shelf h2{font-size:27px}.shelf button,.moreHome button{color:#006c57}
+#slices{justify-content:start;gap:22px;margin:12px 0 20px;color:#57736b}
+#slices button{padding:5px 0;border-bottom:3px solid transparent}
+#slices [aria-pressed=true]{color:#00644f;font-weight:bold;border-color:currentColor}
+#showcase{grid-template-columns:repeat(3,1fr);gap:21px}
+#showcase article{background:white;position:relative;overflow:hidden;border-radius:18px;border:1px solid #dceae4}
+.preview{display:block;width:100%;text-align:left;padding-bottom:18px}
+.preview img{width:100%;height:clamp(130px,14vw,200px);object-fit:cover}
+.preview>*:not(img){display:block;margin:8px 18px 0}
+.preview strong{font-size:19px}.preview small{color:#587469}
+.preview span{color:#007457;font-size:14px}
+.heart{position:absolute;right:13px;top:13px;border-radius:50%;background:white;width:38px;height:38px;color:#006a50;font-size:23px}
+.read{margin:0 18px 16px;color:#00664c}
+.moreHome{margin:30px auto;max-width:640px}
+@media(max-width:1080px){.bar{gap:12px}nav{gap:11px;font-size:14px}.brand{font-size:19px}.voyage{background-size:100% 100%,80% auto}#doors{gap:7px}#doors button{font-size:14px;gap:6px}}
+@media(max-width:920px){.bar{display:grid;grid-template-columns:1fr auto;height:auto;padding-top:10px}nav{grid-row:2;grid-column:1/-1;height:46px;overflow:auto;justify-content:space-between}#finder button{padding:14px}#finder select{font-size:14px}#showcase{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:740px){
+ body{padding-bottom:74px}.bar{gap:3px}.bar nav{gap:16px}
+ .dock{position:fixed;inset:auto 0 0;display:flex;background:white;box-shadow:0 -4px 20px #06332a12;padding:15px 0 calc(15px + env(safe-area-inset-bottom));z-index:20}
+ .dock>*{flex:1;text-align:center;text-decoration:none;color:#38564c;font-size:14px}
+ .dock [aria-pressed=true]{font-weight:bold;color:#007b5d}
+ .voyage{margin-top:13px;padding:20px 18px 128px;background:linear-gradient(#e1f3eb 42%,transparent 73%),#e1f3eb url(landscape.svg) right bottom/100% auto no-repeat}
+ .voyage h1{font-size:32px;margin:8px 0}.tagline,.voyage p{font-size:12px}
+ #finder{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:-27px auto 0;padding:14px;width:95%}
+ #finder label+label{border:0}#finder button{padding:11px 2px;font-size:13px}
+ #doors{grid-template-columns:repeat(3,1fr);margin:18px 0 25px}#doors button{flex-direction:column;font-size:13px;padding:11px 0}
+ .shelf h2{font-size:21px}.shelf button,#slices,.moreHome{font-size:13px}#slices{justify-content:space-between;gap:0}
+ #showcase{gap:10px}.preview strong{font-size:15px}.preview>*:not(img){margin:6px 10px 0}.preview img{height:105px}.preview small,.preview span{font-size:12px}.heart{right:6px;top:6px;width:31px;height:31px;font-size:19px}
+}
+@media(max-width:740px){
+ .bar nav [data-start],.bar nav [data-mode=all],.bar nav [data-mode=saved],.bar nav .calLink{display:none}
+ .bar nav{justify-content:space-around;height:38px}
+ .bar{padding-top:7px}
+ .dock [aria-pressed=true]::before{content:"";display:block;height:3px;background:#008566;width:22px;border-radius:3px;margin:-4px auto 1px}
+}
