@@ -97,7 +97,7 @@ function feedCard(r){
  const esc=escapeText
  const title=r.title.replace(/fully[- ]funded/ig,'资助待核').replace(/[(|]?\s*fully[- ]funded\)?/ig,'').replace(/\s*[:|–-]\s*$/,'')
  const bits=[r.selfFlight?'疑需自付机票':r.round?'提及往返机票':r.flight?'提及航班':'',r.bed?'提及住宿':'',r.meals?'提及餐食':''].filter(Boolean)
- return '<article class="lead"><div class="muted">'+esc(r.kind)+' · '+esc(r.published)+' 发布 · '+(r.ai?'已整理':r.attempt?'待重试':'待周日整理')+'</div><h3>'+esc(r.ai?.title||title)+'</h3>'+(r.ai?'<small>'+esc(title)+'</small>':'')+summaryPanel(r.ai)+'<p class="period">'+(r.periods?.length?'待复核 · ':'')+esc(period(r))+'</p><div class="tags"><span>'+ (r.globalHint?'提及全球申请':'地区待核实')+'</span><span>'+esc(r.age)+'</span>'+'<span>'+esc(r.levels?.length?'提及'+r.levels.join('、'):r.studentHint?'提及高校学生':'学段待核实')+'</span>'+(r.fee?'<span class="warn">疑有申请费</span>':'')+'</div><p>'+esc(bits.join(' / ')||'机票与食宿信息待核实')+'</p><p class="muted">'+(r.deadline?'可能截止于 '+esc(r.deadline):'截止日期待核实')+' · '+esc(r.found)+' 收录</p><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">查看线索 · '+esc(r.source)+' ↗</a></article>'
+ return '<article class="lead"><div class="muted">'+esc(r.kind)+(r.campus?' · '+esc(r.campus)+'校内通知，核对提名要求':'')+' · '+esc(r.published)+' 发布 · '+(r.ai?'已整理':r.attempt?'待重试':'待周日整理')+'</div><h3>'+esc(r.ai?.title||title)+'</h3>'+(r.ai?'<small>'+esc(title)+'</small>':'')+summaryPanel(r.ai)+'<p class="period">'+(r.periods?.length?'待复核 · ':'')+esc(period(r))+'</p><div class="tags"><span>'+ (r.globalHint?'提及全球申请':'地区待核实')+'</span><span>'+esc(r.age)+'</span>'+'<span>'+esc(r.levels?.length?'提及'+r.levels.join('、'):r.studentHint?'提及高校学生':'学段待核实')+'</span>'+(r.fee?'<span class="warn">疑有申请费</span>':'')+'</div><p>'+esc(bits.join(' / ')||'机票与食宿信息待核实')+'</p><p class="muted">'+(r.deadline?'可能截止于 '+esc(r.deadline):'截止日期待核实')+' · '+esc(r.found)+' 收录</p><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">查看线索 · '+esc(r.source)+' ↗</a></article>'
 }
 function freshRows(){
  const state=$('queueState').value
@@ -107,7 +107,9 @@ function freshRows(){
  const batch=D.weekly
  const waiting=D.items.filter(x=>!x.ai&&!expiry(x)).length
  $('queueInfo').textContent='每天免费采集 · '+waiting+' 条待整理。每周日优先处理临近截止、适合学生和有旅费食宿支持的线索，每次最多 10 条，余下顺延。'+(batch?'上次 '+batch.day+' 提交 '+batch.submitted+' 条，附原文依据的解读 '+batch.accepted+' 条。'+(batch.errors?'部分批次失败，将重试。':''):'')
- $('feeds').innerHTML=D.feeds.map(f=>'<p>'+escapeText(f.source)+' · '+(f.count===null?'读取失败':f.count+' 条候选记录')+'</p>').join('')
+ const scan=D.scan
+ if(scan)$('report').textContent+=' · 校内入口 '+scan.campus+' 个 · 合并同名 '+scan.merged+' 条 · 资格待核 '+scan.held+' 条（不展示）'
+ $('feeds').innerHTML=D.feeds.map(f=>'<p>'+escapeText(f.source)+' · '+(f.count===null?'读取失败'+(f.lastOK?'，上次成功 '+escapeText(f.lastOK):''):f.stale?'超过 90 天未更新':f.count+' 条候选记录')+'</p>').join('')
  $('heading').innerHTML='待核实线索 <span>'+rows.length+'</span>'
  $('hint').textContent=''
  $('results').innerHTML=rows.map(feedCard).join('')||'<p class="empty">当前没有符合条件的线索。可清空月份查看尚未确定活动日期的项目。</p>'

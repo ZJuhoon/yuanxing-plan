@@ -3,7 +3,7 @@ Only DeepSeek is contacted by this module. Never execute or follow model URLs.
 """
 from datetime import date, timedelta
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
-import editions
+import editions, channels, discover
 import json, hashlib, re, http.client, time
 from pathlib import Path
 
@@ -73,7 +73,10 @@ def chat(token,prompt,input_data,limit):
 def queries(day,extra):
     start=(day.toordinal()*3)%len(ROTATE)
     options=[q.strip() for q in extra if isinstance(q,str) and 8<len(q)<170 and not re.search('https?://|@|sk-|[\r\n]',q)]
-    options=list(dict.fromkeys(BASE+options[:3]+(ROTATE*2)[start:start+12]))
+    # Three language pairs rotate weekly, leaving space for annual follow-ups.
+    offset=2*((day.toordinal()//7)%4)
+    pair=(channels.QUERIES[2:]*2)[offset:offset+2]
+    options=list(dict.fromkeys(channels.QUERIES[:2]+pair+BASE[2:4]+options[:1]+(ROTATE*2)[start:start+12]+BASE))
     return [q+' after:'+(day-timedelta(days=45)).isoformat() for q in options[:SEARCH_LIMIT]]
 
 def canonical(url):
@@ -106,7 +109,7 @@ def candidate(hit,day):
     text=normalized(text[:45000])
     # Keep later paragraphs on funding, eligibility and dates in long pages.
     sections=[text[:1900]]
-    for rx in [r'airfare|air tickets?|flights?|travel costs|旅费|机票|航空券|항공|billets|pasajes|перелет',
+    for rx in [r'Flugkosten|voli aerei|passagens|airfare|air tickets?|flights?|travel costs|旅费|机票|航空券|항공|billets|pasajes|перелет',
                r'meals|full board|accommodation|食宿|住宿|食費|숙박|repas|alojamiento|проживание',
                r'eligib|nationalit|countries|招募对象|申请条件|报名条件|対象|대상',
                r'deadline|apply by|报名截止|截止时间|活動期間|모집기간']:
@@ -114,10 +117,10 @@ def candidate(hit,day):
         if m:sections.append(text[1400+m.start():2100+m.start()])
     excerpt=normalized(' '.join(dict.fromkeys(sections)))
     marks=[bool(re.search(rx,excerpt,re.I)) for rx in [
-        r'round.trip|return (?:air|flight)|往返|往復|왕복|aller.retour|ida y vuelta',
-        r'airfare|flights?|air tickets?|旅费|机票|航空券|항공|billets|pasajes|перелет',
-        r'lodging|accommodation|hotel|housing|食宿|住宿|宿泊|숙박|hébergement|alojamiento|проживание',
-        r'meals?|food|board|食宿|餐|伙食|食費|식비|repas|alimentación|питание',
+        r'andata e ritorno|ida e volta|Hin- und Rückflug|round.trip|return (?:air|flight)|往返|往復|왕복|aller.retour|ida y vuelta',
+        r'Flugkosten|voli aerei|passagens|airfare|flights?|air tickets?|旅费|机票|航空券|항공|billets|pasajes|перелет',
+        r'alloggio|hospedagem|Unterkunft|lodging|accommodation|hotel|housing|食宿|住宿|宿泊|숙박|hébergement|alojamiento|проживание',
+        r'vitto|alimentação|Verpflegung|comidas|meals?|food|board|食宿|餐|伙食|食費|식비|repas|alimentación|питание',
         r'worldwide|all nationalities|any country|China|中国|我国|我校|중국',
         r'students?|undergraduate|doctoral|大学生|本科|硕士|博士|学生|대학|étudiants|estudiantes|студенты']]
     if not (marks[0] or marks[1]) or not (marks[2] or marks[3]):return
@@ -166,6 +169,8 @@ def convert(obj,source,day):
         if len(quote)<2 or quote.casefold() not in source['body'].casefold():return
         if re.search(r'not (?:be )?(?:covered|provided|included)|own expense|自理|不含|不承担|不包括',quote,re.I):return
         proof[k]=quote
+    if obj['china']!='unclear':
+        if channels.blocked(source['body']) or not discover.china_signal(proof['china']):return
     dates={k:date.fromisoformat(obj[k]) if obj[k] else None for k in ['start','end','deadline']}
     start,end,deadline=dates.values()
     if end and end<day:return
@@ -221,7 +226,6 @@ def refresh(data,token,day):
         except Exception as ex:fail(ex)
     known=json.loads((ROOT/'projects.json').read_text('utf-8-sig'))
     known_links={canonical(u) for p in known for u in p['urls']}
-    patterns=[p['match'] for p in known if p.get('match')]
     old_seen=old.get('seen',{})
     seen={k:v for k,v in old_seen.items() if (day-date.fromisoformat(v)).days<7}
     candidates={}
@@ -234,7 +238,7 @@ def refresh(data,token,day):
     web['followups']=len(watch)
     def accept(hit):
         c=candidate(hit,day)
-        if not c or c['url'] in known_links or any(re.search(p,c['title'],re.I) for p in patterns):return
+        if not c or c['url'] in known_links or channels.duplicate(c['title'],known):return
         if c['digest'] in seen or any(r.get('manual') and signature(c['title'])==signature(r['original']) for r in rows.values()):return
         candidates[c['url']]=c
     with ThreadPoolExecutor(3) as workers:
@@ -292,7 +296,7 @@ def refresh(data,token,day):
                 j=obj['id']
                 if type(j)!=int or not 0<=j<len(batch):continue
                 record=convert(obj,batch[j],day)
-                if not record:continue
+                if not record or record['china']=='unclear':continue
                 u=record['url']
                 if u in rows:record['found']=rows[u]['found']
                 rows[u]=record

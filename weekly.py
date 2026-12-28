@@ -21,7 +21,7 @@ def pending(data,day):
         age=max(0,(today-date.fromisoformat(r['found'])).days)
         deadline=r.get('deadline') or '9999-12-31'
         return (r.get('attempt',''),deadline>(today+timedelta(days=7)).isoformat(),-priority-age//7,deadline,r['found'])
-    return sorted([r for r in data['items'] if not r.get('ai') and not editions.closed(r,day)],key=rank)
+    return sorted([r for r in data['items'] if r.get('chinaSignal',True) and not r.get('ai') and not editions.closed(r,day)],key=rank)
 
 def reread(r):
     url=r['url']

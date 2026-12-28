@@ -1,5 +1,5 @@
 """Read dated public announcements. All discoveries stay in the unverified lane."""
-import editions
+import editions, channels, hashlib, sys
 import json, re, html, unicodedata
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
@@ -35,6 +35,7 @@ FEEDS = [
 'www.youthopportunitieshub.com/feed/']
 MAPS=[h+'/sitemap_index.xml' for h in ['opportunitiescorners.com','opportunitiesforyouth.org','opportunitydesk.org','www.opportunitiescircle.com','scholarshipscorner.website']]
 ARCHIVE='voluntouring.org'
+FEEDS+=channels.RSS+list(channels.CAMPUS)
 WINDOW=90
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'site'/'discoveries.js'
@@ -59,7 +60,8 @@ def download(u):
         return data.decode('utf8','replace')
 def kind(name):
     if re.search(SKIP,name,re.I):return ''
-    return next((k for k,v in TYPES.items() if re.search(v,name,re.I)),'')
+    if re.search('回顾|来华|線上限定|純線上|仅线上|仅限外籍',name):return ''
+    return next((k for table in (TYPES,channels.TYPES) for k,v in table.items() if re.search(v,name,re.I)),'')
 def key(name):
     name=re.sub(r'^the |^\[scholarship opportunity\]:?\s*','',name,flags=re.I)
     s=unicodedata.normalize('NFKC',name).lower()
@@ -83,8 +85,18 @@ def parse(feed,raw):
             rows.append(dict(title=name,url=u,source=host(u),published=published.isoformat(),kind=typ,body=body[:22000]))
         except (ValueError,TypeError,OverflowError,IndexError):continue
     return rows
+LAST_POST={}
 def read(feed):
-    try:return parse(feed,download('https://'+feed))
+    try:
+        raw=download('https://'+feed)
+        if feed in channels.CAMPUS:return channels.campus(feed,raw,sys.modules[__name__])
+        rows=parse(feed,raw)
+        dates=[]
+        for item in ET.fromstring(raw).findall('.//item')[:60]:
+            try:dates.append(parsedate_to_datetime(item.findtext('pubDate')).date())
+            except (ValueError,TypeError,IndexError,OverflowError):pass
+        if dates:LAST_POST[feed]=max(dates).isoformat()
+        return rows
     except Exception as e:
         print(feed,type(e).__name__)
         return None
@@ -180,6 +192,8 @@ def student_signals(text):
     hint=bool(levels or re.search(r'\b(?:university|college) students?|enrolled (?:at|in) (?:a |an )?(?:university|college)|student exchange|university enrollment',text,re.I))
     return dict(levels=levels,studentHint=hint)
 def china_signal(text):
+    if channels.blocked(text):return False
+    if re.search(channels.WORLD,text,re.I):return True
     """Conservative gate for unverified leads, not proof of acceptance."""
     t=' '.join(unicodedata.normalize('NFKC',text).lower().split())
     if re.search(r'(?:except|excluding|ineligible|not open to|restricted to|only available to|only for|only open to)\b|(?:china|chinese)[^.]{0,80}(?:not eligible|cannot apply|ineligible)|不含中国|不接受中国|中国.{0,12}不得申请',t):
@@ -191,6 +205,16 @@ def china_signal(text):
 
 def analyze(r):
     body=r.pop('body')
+    if r.get('campus'):
+        try:
+            body=clean(download(r['url']))
+            if len(body)<160:return None
+            if not r['published']:
+                pub=channels.date_in(body[:500])
+                if not pub or not 0<=(TODAY-pub).days<=WINDOW:return None
+                r['published']=pub.isoformat()
+            r['full']=True
+        except Exception:return {'unavailable':True}
     if not r.pop('full',False) and len(body)<1100:
         try:
             page=clean(download(r['url']))
@@ -227,13 +251,18 @@ def analyze(r):
         meals=has(r'\bmeals?\b|breakfast|lunch|full board|room and board|food allowance'),
         round=has(r'round.trip (?:economy |international )?(?:airfare|flights?|air tickets?)|return (?:international |economy )?(?:flights?|airfare|air tickets?)'),
         checked=DAY)
-    return r
+    r['contentId']=hashlib.sha256(t[:12000].encode()).hexdigest()
+    return channels.localize(r,t)
+
+def analyze_safe(row):
+    try:return analyze(dict(row))
+    except (ValueError,OverflowError,TypeError,IndexError):return None
+
 def main():
     old=json.loads(OUT.read_text(encoding='utf8')[len(PREFIX):]) if OUT.exists() else {}
     known=json.loads((ROOT/'projects.json').read_text(encoding='utf-8-sig'))
-    patterns=[p['match'] for p in known if p.get('match')]
     def eligible(r):
-        return (not r.get('periods') or r['periods'][-1][1]>=DAY) and kind(r['title']) and r['published']>=(TODAY-timedelta(days=WINDOW)).isoformat() and (not r['deadline'] or r['deadline']>=DAY) and not any(re.search(x,r['title'],re.I) for x in patterns)
+        return (not r.get('periods') or r['periods'][-1][1]>=DAY) and kind(r['title']) and (r['published'] or DAY)>=(TODAY-timedelta(days=WINDOW)).isoformat() and (not r['deadline'] or r['deadline']>=DAY) and not channels.duplicate(r['title'],known)
     history=editions.archive(old,DAY)
     pool={r['url']:r for r in old.get('items',[]) if eligible(r) or
           (not editions.closed(r,DAY) and (r.get('deadline') or r.get('periods')))}
@@ -245,34 +274,49 @@ def main():
         feeds.extend(extra)
         urls=list(dict.fromkeys(u for rows in extra if rows for u in rows))
         # Recheck older listings weekly, always parse genuinely new announcements.
-        urls=[u for u in urls if u not in pool or 'chinaSignal' not in pool[u] or pool[u]['checked']<=(TODAY-timedelta(days=7)).isoformat()]
+        urls=[u for u in urls if u not in pool or 'contentId' not in pool[u] or pool[u]['checked']<=(TODAY-timedelta(days=7)).isoformat()]
         for item in workers.map(article,urls):
             if item and eligible(dict(item,deadline='')):batch[item['url']]=item
+        known_urls={channels.canonical(u) for p in known for u in p['urls']}
+        batch={channels.canonical(u):dict(r,url=channels.canonical(u)) for u,r in batch.items() if channels.canonical(u) not in known_urls}
+        pool={channels.canonical(u):dict(r,url=channels.canonical(u)) for u,r in pool.items() if channels.canonical(u) not in known_urls and not channels.duplicate(r['title'],known)}
+        for r in pool.values():
+            if not r.get('contentId'):r['chinaSignal']=False
         fresh=list(batch.values())
-        for row,result in zip(fresh,workers.map(analyze,fresh)):
+        for row,result in zip(fresh,workers.map(analyze_safe,fresh)):
             prev=pool.get(row['url'])
+            if result and result.get('unavailable'):continue
             if not result or not eligible(result):pool.pop(row['url'],None);continue
-            if prev and not any(result[k] for k in ('flight','bed','meals','globalHint','fee')) and prev.get('flight'):
+            if prev and prev.get('contentId')==result['contentId'] and not any(result[k] for k in ('flight','bed','meals','globalHint','fee')) and prev.get('flight'):
                 result.update({k:prev[k] for k in ('flight','bed','meals','round','globalHint','fee','age','checked')})
             if prev and not result['periods'] and prev.get('periods'):result['periods']=prev['periods']
-            if prev and not result['deadline']:result['deadline']=prev['deadline']
+            if prev and prev.get('contentId')==result['contentId'] and not result['deadline']:result['deadline']=prev['deadline']
             # Keep the queue across runner instances, but recheck changed eligibility or costs.
-            tracked=('chinaSignal','title','deadline','periods','levels','age','globalHint','flight','bed','meals','round','fee','selfFlight')
+            tracked=('contentId','chinaSignal','title','deadline','periods','levels','age','globalHint','flight','bed','meals','round','fee','selfFlight')
             if prev and all(result.get(k)==prev.get(k) for k in tracked):
                 for k in ('ai','attempt'):
                     if k in prev:result[k]=prev[k]
             result['found']=prev['found'] if prev else DAY
             pool[row['url']]=result
-    def rank(r):return (r.get('studentHint',False)*4+r['globalHint']*3+r['flight']+r['bed']+r['meals']+r['round']*3-r['fee']*2-6*r.get('selfFlight',False)+int(r['kind']!='青年论坛'),r['published'])
+    def rank(r):return (int(bool(r.get('chinaSignal'))),r.get('studentHint',False)*4+r['globalHint']*3+r['flight']+r['bed']+r['meals']+r['round']*3-r['fee']*2-6*r.get('selfFlight',False)+int(r['kind']!='青年论坛'),r['published'])
     unique={}
     for r in sorted(pool.values(),key=rank,reverse=True):
-        k=key(r['title']) or r['url']
+        k=re.sub(r'[^\w]','',unicodedata.normalize('NFKC',re.sub(r'\s*[\[(](?:fully funded|funded)[\])]', '',r['title'],flags=re.I)).casefold().replace('programme','program')) or r['url']
         if k not in unique:unique[k]=r
         else:unique[k]['found']=min(unique[k]['found'],r['found'])
     data={'run':CLOCK.isoformat(timespec='minutes'),'feeds':[dict(source=f,count=None if rows is None else len(rows)) for f,rows in zip(FEEDS+listings,feeds)],'items':list(unique.values())[:400]}
     excerpt={r['url']:r.pop('_excerpt','') for r in data['items']}
     (ROOT/'.notices.json').write_text(json.dumps(excerpt,ensure_ascii=False),encoding='utf8')
     data['history']=history
+    previous={r['source']:r for r in old.get('feeds',[])}
+    for f in data['feeds']:
+        last=previous.get(f['source'],{})
+        f['latest']=LAST_POST.get(f['source'],last.get('latest'))
+        f['stale']=bool(f['latest'] and f['latest']<(TODAY-timedelta(days=WINDOW)).isoformat())
+        f['lastOK']=DAY if f['count'] is not None else last.get('lastOK')
+        f['failedDays']=0 if f['count'] is not None else last.get('failedDays',0)+int((old.get('run') or '')[:10]!=DAY or last.get('count') is not None)
+    data['scan']=dict(candidates=len(pool),merged=len(pool)-len(unique),held=sum(not r.get('chinaSignal') for r in data['items']),campus=len(channels.CAMPUS))
+    print('Screening',data['scan'])
     data['upcoming']=old.get('upcoming',{})
     if 'web' in old:
         data['web']=old['web']
