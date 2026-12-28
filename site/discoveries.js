@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-28T19:56+08:00",
+  "run": "2026-12-28T20:05+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -91,11 +91,11 @@ window.DISCOVERY = {
     },
     {
       "source": "www.scholarshipregion.com/feed/",
-      "count": null,
-      "latest": null,
+      "count": 0,
+      "latest": "2026-12-25",
       "stale": false,
-      "lastOK": null,
-      "failedDays": 1
+      "lastOK": "2026-12-28",
+      "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/category/volunteering/feed/",
@@ -347,10 +347,10 @@ window.DISCOVERY = {
     },
     {
       "source": "abroad.bit.edu.cn/xwtz/index.htm",
-      "count": null,
+      "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": null,
+      "lastOK": "2026-12-28",
       "failedDays": 0
     },
     {
