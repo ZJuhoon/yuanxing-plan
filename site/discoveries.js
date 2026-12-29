@@ -1,13 +1,13 @@
 window.DISCOVERY = {
-  "run": "2026-12-29T17:48+08:00",
+  "run": "2026-12-29T19:32+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
-      "count": 7,
+      "count": null,
       "latest": "2026-12-28",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "opportunitiescorners.com/feed/",
@@ -59,7 +59,7 @@ window.DISCOVERY = {
     },
     {
       "source": "oyaop.com/feed/",
-      "count": 1,
+      "count": 0,
       "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
@@ -67,19 +67,19 @@ window.DISCOVERY = {
     },
     {
       "source": "www.opportunitiescircle.com/feed/",
-      "count": 1,
+      "count": null,
       "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "ayfnhq.org/feed/",
-      "count": 2,
+      "count": null,
       "latest": "2026-12-28",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "www.youthbreaktheboundaries.com/feed/",
@@ -91,11 +91,11 @@ window.DISCOVERY = {
     },
     {
       "source": "www.scholarshipregion.com/feed/",
-      "count": 0,
+      "count": null,
       "latest": "2026-12-28",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "opportunitiesforyouth.org/category/volunteering/feed/",
@@ -115,27 +115,27 @@ window.DISCOVERY = {
     },
     {
       "source": "scholarshipscorner.website/category/conferences/feed/",
-      "count": 0,
+      "count": null,
       "latest": "2026-12-11",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "scholarshipscorner.website/category/training-programs/feed/",
-      "count": 2,
+      "count": null,
       "latest": "2026-12-27",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "scholarshipscorner.website/category/exchange-programs/feed/",
-      "count": 1,
+      "count": null,
       "latest": "2026-12-09",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "www.youthassembly.org/feed/",
@@ -147,11 +147,11 @@ window.DISCOVERY = {
     },
     {
       "source": "www.profellow.com/feed/",
-      "count": 0,
+      "count": null,
       "latest": "2026-12-22",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "scholarshipunion.com/feed/",
@@ -163,27 +163,27 @@ window.DISCOVERY = {
     },
     {
       "source": "www.opportunityhub.co.uk/feed/",
-      "count": 1,
+      "count": null,
       "latest": "2026-12-18",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "www.opportunityforafrica.org/feed/",
-      "count": 1,
+      "count": null,
       "latest": "2026-12-22",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "www.youthopportunitieshub.com/feed/",
-      "count": 0,
+      "count": null,
       "latest": "2026-12-28",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "www.allhandsandhearts.org/feed/",
@@ -243,11 +243,11 @@ window.DISCOVERY = {
     },
     {
       "source": "scholarshipscorner.website/feed/",
-      "count": 1,
+      "count": null,
       "latest": "2026-12-28",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "www.fundacioncarolina.es/feed/",
@@ -267,11 +267,11 @@ window.DISCOVERY = {
     },
     {
       "source": "headwayinstitute.org/feed/",
-      "count": 5,
+      "count": null,
       "latest": "2026-11-15",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "www.iswi.org/feed/",
@@ -283,11 +283,11 @@ window.DISCOVERY = {
     },
     {
       "source": "www.touteleurope.eu/feed/",
-      "count": 0,
+      "count": null,
       "latest": "2026-12-25",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "ie.usst.edu.cn/8800/list.htm",
@@ -347,27 +347,27 @@ window.DISCOVERY = {
     },
     {
       "source": "abroad.bit.edu.cn/xwtz/index.htm",
-      "count": 0,
+      "count": null,
+      "latest": null,
+      "stale": false,
+      "lastOK": "2026-12-29",
+      "failedDays": 1
+    },
+    {
+      "source": "fao.sdust.edu.cn/",
+      "count": 2,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
       "failedDays": 0
     },
     {
-      "source": "fao.sdust.edu.cn/",
-      "count": null,
-      "latest": null,
-      "stale": false,
-      "lastOK": "2026-12-29",
-      "failedDays": 1
-    },
-    {
       "source": "www.law.sdu.edu.cn/xysh/tzgg.htm",
-      "count": null,
+      "count": 0,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "opportunitiescorners.com/sitemap_index.xml",
@@ -395,27 +395,27 @@ window.DISCOVERY = {
     },
     {
       "source": "www.opportunitiescircle.com/sitemap_index.xml",
-      "count": 17,
+      "count": null,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "scholarshipscorner.website/sitemap_index.xml",
-      "count": 36,
+      "count": null,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "voluntouring.org",
-      "count": 33,
+      "count": null,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     }
   ],
   "items": [
@@ -747,34 +747,6 @@ window.DISCOVERY = {
       "checked": "2026-12-28",
       "contentId": "3699ee9b2a4ddb746f59306007b6ff82b5ff0d3c3e74835c68a00e84c5abb3ca",
       "found": "2026-12-27"
-    },
-    {
-      "title": "NIG Summer Internship 2027 in Japan | NIG-INTERN2027",
-      "url": "https://www.opportunitiescircle.com/nig-summer-internship-program-in-japan/",
-      "source": "opportunitiescircle.com",
-      "published": "2026-12-18",
-      "kind": "高校交流",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": false,
-      "levels": [
-        "本科生",
-        "硕士生",
-        "博士生"
-      ],
-      "studentHint": true,
-      "periods": [],
-      "age": "年龄待核实",
-      "deadline": "2027-01-04",
-      "globalHint": true,
-      "fee": false,
-      "flight": true,
-      "bed": true,
-      "meals": false,
-      "round": true,
-      "checked": "2026-12-28",
-      "contentId": "46659122fb6d131fd70f1f3f796a475cc12761e522acc64d494f2be47ab9f4e2",
-      "found": "2026-12-28"
     },
     {
       "title": "RIPS Summer Internship 2027 in USA | Fully Funded",
@@ -1936,9 +1908,9 @@ window.DISCOVERY = {
   ],
   "history": [],
   "scan": {
-    "candidates": 58,
+    "candidates": 57,
     "merged": 0,
-    "held": 46,
+    "held": 45,
     "campus": 10
   },
   "upcoming": {},
