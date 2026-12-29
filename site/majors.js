@@ -64,6 +64,11 @@ open.cscio='按国际组织岗位职责匹配专业，拿到合格的实习邀�
 const science=['计算与软件','数学与统计','电子与通信','机械与物理','化学与药学','生命科学','环境与地理','海洋与动物']
 const polar=['环境与地理','海洋与动物','生命科学']
 const pathways=[
+ [['外语与翻译', '环境与地理', '旅游与会展'],'jalvisit','用日语拟一份社区调研提纲，比较两地的可持续发展实践。'],
+ [['数学与统计', '计算与软件', '社会与教育'],'sfiuc27','把一个校园现象转化为可测量的问题，列出数据来源与分析思路。'],
+ [['医疗与健康', '生命科学'],'nig27','选择意向实验室，整理研究问题与自己的课程基础。'],
+ [['国际事务', '社会与教育', '新闻传播'],'cwf27 yeftr27','用校园议题写一页英文提案，说明自己的分工和实际成果。'],
+ [['医疗与健康', '环境与地理'],'afsyhp','用校园健康或气候行动的数据说明项目成效。'],
  [['环境与地理', '农林与食品', '旅游与会展'],'bwpbannwaldgalgenensz bwpgrabssg bwpsoazzagr bwpbregagliagr bwpvalmedelgr bwpaversgr bwphabkernbe bwpelmgl bwplutschentalbe bwpuriur bwpsumvitggr bwptrientvs bwpmattgl bwpjaunfr bwpentlebuchlu bwpbedrettoti bwphaslengl bwpststephanbe bwpdisentisgr bwpschwagalpar bwpblonaystlegiervaud bwpjuraso','记录坡度、植被与养护方法，写一份兼顾游客安全和生境保护的步道建议。'],
  [['农林与食品', '旅游与会展'],'niceozuchi niceerabu niceakame niceshiiba nicegose nicemaki nicekami','记录村落生产与社区协作过程，设计一条尊重居民生活的体验路线。'],
  [['社会与教育', '国际事务'],'nicegold niceyck nicevang','设计跨语言小组活动，记录匿名反馈并改进活动流程。'],

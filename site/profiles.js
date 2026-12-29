@@ -3,6 +3,12 @@
 ;(()=>{
  const iceland={experienceRequired:false,languageCertificate:null,workingLanguage:'英语',interests:['自然保护','户外实践'],careers:['环境保护','户外教育'],participationFee:{amount:0,currency:'ISK'}}
  const extra={
+  jalvisit:{workingLanguage:'日语'},
+  sfiuc27:{nominationRequired:false,majorRestricted:false,experienceRequired:false,advanceRequired:true,stipend:{amount:7000,currency:'USD'}},
+  nig27:{nominationRequired:false,airfareCap:{amount:200000,currency:'JPY'}},
+  cwf27:{workingLanguage:'英语',languageCertificate:false,applicationFee:{amount:17.99,currency:'USD'}},
+  yeftr27:{applicationFee:{amount:18.50,currency:'USD'}},
+  afsyhp:{workingLanguage:'英语',advanceRequired:true},
   trailthree:iceland,trailfour:iceland,
   glfgva:{applicationFee:{amount:17.59,currency:'USD'}},
   gycber:{applicationFee:{amount:20,currency:'USD'}},
