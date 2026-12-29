@@ -1,0 +1,47 @@
+#schoolGate,.sFlex,.sFilters,.sInputs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#schoolGate{width:100%;padding:15px 23px;background:#fff1d0;color:#674710;border-radius:16px;margin:-10px 0 25px;text-align:left}
+#schoolGate b{font-size:19px}#schoolGate strong{margin-left:auto}
+#schoolBox{width:min(1030px,95vw);max-width:95vw;max-height:91dvh;padding:0;border:0;border-radius:22px;color:#133d33;background:#f4f8f6;overscroll-behavior:contain}
+#schoolBox::backdrop{background:#071e1abb}
+#schoolBox .sHead{padding:24px 30px;background:linear-gradient(95deg,#083c34 15%,#0c5549df 48%,#123d3933),url(images/campus.jpg) center 44%/cover;color:white}
+#schoolBox .sHead h2{font-size:30px;color:white;margin:4px 0}
+#schoolBox .sHead p{color:white;margin:0}
+#sClose{position:sticky;top:10px;float:right;background:white;border-radius:50%;width:38px;height:38px;color:#143c35;font-size:24px;line-height:1}
+.sBody{padding:22px 28px}
+.sFilters>*{flex:1;min-width:0}
+.sFilters input,.sFilters select,#sText{height:46px;border:1px solid #c9ded7;border-radius:11px;background:white;padding:8px;font-size:15px}
+.sFilters input{flex:2.3}
+.sFlex{margin:12px 0}.sFlex button:not(.bGo),#sCopy{color:#007458;font-weight:650}
+#sCount{margin-right:auto}
+#schoolBox p,#sAid p{font-size:14px;line-height:1.65;color:#49675f;margin:8px 0}
+#sList{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+#sList article,#sSubmit{background:white;padding:19px;border-radius:16px;border:1px solid #d4e6df}
+#schoolBox h3{font-size:21px;margin:10px 0 2px}
+#sList span{float:right;font-size:12px;padding:3px 8px;background:#dcf4e7;border-radius:7px;color:#075845}
+#sList .sOld{background:#eee;color:#595959}
+#sList .sMoney{font-weight:700;color:#00684f}
+#schoolBox summary{cursor:pointer;font-size:14px;font-weight:600}
+#sList .sFlex{justify-content:space-between;margin-bottom:0}
+#sText{height:150px;display:block;width:100%;margin-bottom:10px}
+#sCopy{margin-left:15px}
+#sAid{padding:12px 18px;background:#fff6df;border-radius:15px;margin-top:15px}
+#sAid .sFlex{justify-content:space-between;margin:5px 0}
+.sInputs label{flex:1}
+#sAid .sCheck{display:block;margin:14px 0}
+#sAid input[type=checkbox]{display:inline-block;width:18px;height:18px;vertical-align:middle;margin:0 6px 0 0}
+#sAid #sMsg{color:#953c12;font-weight:700}
+@media(max-width:700px){
+#schoolGate{padding:13px;gap:4px}#schoolGate span{order:3;width:100%;font-size:13px}
+#schoolGate strong{font-size:14px}
+#schoolBox .sHead{padding:16px}.sBody{padding:12px}
+#sList{grid-template-columns:1fr}
+.sFilters,.sFlex{gap:6px;font-size:14px}
+.sFilters input{flex:100%}.sFilters select{font-size:13px;padding:4px}
+.sInputs label{flex:100%}#sList article{padding:14px}
+}
+
+.sDest{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-weight:600;font-size:14px}
+#sDest{min-width:0;max-width:100%;padding:7px;border:1px solid #c9ded7;background:white;border-radius:9px}
+#schoolBox #sPrompt{color:#a1421b}
+#schoolBox:modal{position:fixed}
+body:has(#schoolBox[open]){overflow:hidden}
