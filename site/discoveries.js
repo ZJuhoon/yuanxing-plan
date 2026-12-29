@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-29T12:17+08:00",
+  "run": "2026-12-29T15:51+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -36,7 +36,7 @@ window.DISCOVERY = {
     {
       "source": "opportunitiesforyouth.org/feed/",
       "count": 1,
-      "latest": "2026-12-28",
+      "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
       "failedDays": 0
@@ -60,7 +60,7 @@ window.DISCOVERY = {
     {
       "source": "oyaop.com/feed/",
       "count": 1,
-      "latest": "2026-12-28",
+      "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
       "failedDays": 0
@@ -68,7 +68,7 @@ window.DISCOVERY = {
     {
       "source": "www.opportunitiescircle.com/feed/",
       "count": 1,
-      "latest": "2026-12-28",
+      "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
       "failedDays": 0
@@ -84,18 +84,18 @@ window.DISCOVERY = {
     {
       "source": "www.youthbreaktheboundaries.com/feed/",
       "count": 0,
-      "latest": "2026-12-27",
+      "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
       "failedDays": 0
     },
     {
       "source": "www.scholarshipregion.com/feed/",
-      "count": null,
-      "latest": "2026-12-25",
+      "count": 0,
+      "latest": "2026-12-28",
       "stale": false,
-      "lastOK": "2026-12-28",
-      "failedDays": 1
+      "lastOK": "2026-12-29",
+      "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/category/volunteering/feed/",
@@ -155,7 +155,7 @@ window.DISCOVERY = {
     },
     {
       "source": "scholarshipunion.com/feed/",
-      "count": 2,
+      "count": 3,
       "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
@@ -347,11 +347,11 @@ window.DISCOVERY = {
     },
     {
       "source": "abroad.bit.edu.cn/xwtz/index.htm",
-      "count": null,
+      "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-28",
-      "failedDays": 1
+      "lastOK": "2026-12-29",
+      "failedDays": 0
     },
     {
       "source": "fao.sdust.edu.cn/",
@@ -395,7 +395,7 @@ window.DISCOVERY = {
     },
     {
       "source": "www.opportunitiescircle.com/sitemap_index.xml",
-      "count": 18,
+      "count": 17,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
@@ -581,8 +581,32 @@ window.DISCOVERY = {
       "meals": true,
       "round": false,
       "checked": "2026-12-29",
-      "contentId": "20fbf2e3fb757914f613db1cc3b275e8845b0c79f93cbb1968e99bb7e85e2934",
+      "contentId": "c8f5cf62fe703ba55157bb2f6fbf8bf51f516afce7b853c1015cf71c25960695",
       "found": "2026-12-27"
+    },
+    {
+      "title": "AYFN Korean Culture Camp 2027 in South Korea | Fully Funded",
+      "url": "https://scholarshipunion.com/ayfn-korean-culture-camp-2027-south-korea/",
+      "source": "scholarshipunion.com",
+      "published": "2026-12-29",
+      "kind": "文化交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": true,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "17–40 岁？",
+      "deadline": "2027-02-10",
+      "globalHint": true,
+      "fee": true,
+      "flight": true,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2026-12-29",
+      "contentId": "49a307bc0e42d8fd1a780cdd03b84f3ef0b0c16101d17964d9094195435f63ec",
+      "found": "2026-12-29"
     },
     {
       "title": "Young Economic Forum 2027 in Dubai, UAE | YEF Dubai",
@@ -1497,6 +1521,30 @@ window.DISCOVERY = {
       "found": "2026-12-27"
     },
     {
+      "title": "Istituto Svizzero Residencies 2027/2028: Apply for Creative and Academic Residency Opportunities in Rome, Milan and Palermo, Italy",
+      "url": "https://opportunitiesforyouth.org/2026/12/29/istituto-svizzero-residencies-2027-2028-apply-for-creative-and-academic-residency-opportunities-in-rome-milan-and-palermo-italy/",
+      "source": "opportunitiesforyouth.org",
+      "published": "2026-12-29",
+      "kind": "文化交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "2027-01-17",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2026-12-29",
+      "contentId": "40b0cc8e50641d42905f16b230b6185c97f4c215e01d6d9b04e78b1538e38a95",
+      "found": "2026-12-29"
+    },
+    {
       "title": "Quaker United Nations Summer School 2027 in Switzerland: Applications Now Open for Young People Aged 20–26",
       "url": "https://opportunitiesforyouth.org/2026/12/24/quaker-united-nations-summer-school-2027-in-switzerland-applications-now-open-for-young-people-aged-20-26/",
       "source": "opportunitiesforyouth.org",
@@ -1888,9 +1936,9 @@ window.DISCOVERY = {
   ],
   "history": [],
   "scan": {
-    "candidates": 56,
+    "candidates": 58,
     "merged": 0,
-    "held": 45,
+    "held": 46,
     "campus": 10
   },
   "upcoming": {},
