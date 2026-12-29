@@ -15,25 +15,25 @@ const Funding=(()=>{
  const checks={individual:'个人可申 · 不限院校专业',major:'不限专业',english:'免雅思托福',novice:'无需相关经验',participation:'免参与费',advance:'需垫旅费',avoid:'隐藏已知收费',star:'我的收藏'}
  const hints={noAdvance:'仅列明确无需先付主要费用的项目。主办方订机票并不代表食宿也免垫付。',full:'仅收录 S+ 和 S 档。任何一项缺少证明都不会归入此处。',free:'免申请费仅指基础申请或规定数量内投稿免费，其他费用单独核对。',booked:'仅列明主办方直接预订机票的记录，签证、保险等仍可能需要自己付款。',round:'含全奖、另申、限额和报销方式，请先核对航段与上限。',board:'包括部分供餐、营地及志愿服务食宿，请看每项说明。',cash:'津贴可能需要用于支付食宿，请核对发放时间。'}
  const sets={
-  A:'jalvisit sfiuc27 cwf27 yeftr27 afsyhp hlf merck kindling madrid berlin brussels hli sg ayfn baku tyen parisfas nyydf iiitam seoul27 gyis gycber ydcbru facbud ofcswiss glfgva',
-  B:'bwpbannwaldgalgenensz bwpgrabssg bwpsoazzagr bwpbregagliagr bwpvalmedelgr bwpaversgr bwphabkernbe bwpelmgl bwplutschentalbe bwpuriur bwpsumvitggr bwptrientvs bwpmattgl bwpjaunfr bwpentlebuchlu bwpbedrettoti bwphaslengl bwpststephanbe bwpdisentisgr bwpschwagalpar bwpblonaystlegiervaud bwpjuraso aha haslen faroe farm trin calanca biasca gallenat rellstal matona alpila grindel mustair pfyn montreux naters trailthree trailfour taizevol apng',
-  C:'nig27 efa27 desy27 riken gmp games icann next ias kaust oist turkey cern erasmus epfl sonyone sonyseries tokyoam kyotoam nusam vbcopen cernsum asci kaix pennex uctoyo ustepg snuex helsinkiex ediex suex jassoex sakurajst cscio mgrip ntugcf istasci utrip ethssrf epflsv asigrant whupolar iaatof comnapf ccamlrs',
+  A:'gldbp27 baliiy27 jalvisit sfiuc27 cwf27 yeftr27 afsyhp hlf merck kindling madrid berlin brussels hli sg ayfn baku tyen parisfas nyydf iiitam seoul27 gyis gycber ydcbru facbud ofcswiss glfgva',
+  B:'isfit27 bwpbannwaldgalgenensz bwpgrabssg bwpsoazzagr bwpbregagliagr bwpvalmedelgr bwpaversgr bwphabkernbe bwpelmgl bwplutschentalbe bwpuriur bwpsumvitggr bwptrientvs bwpmattgl bwpjaunfr bwpentlebuchlu bwpbedrettoti bwphaslengl bwpststephanbe bwpdisentisgr bwpschwagalpar bwpblonaystlegiervaud bwpjuraso aha haslen faroe farm trin calanca biasca gallenat rellstal matona alpila grindel mustair pfyn montreux naters trailthree trailfour taizevol apng',
+  C:'ttkvisit nig27 efa27 desy27 riken gmp games icann next ias kaust oist turkey cern erasmus epfl sonyone sonyseries tokyoam kyotoam nusam vbcopen cernsum asci kaix pennex uctoyo ustepg snuex helsinkiex ediex suex jassoex sakurajst cscio mgrip ntugcf istasci utrip ethssrf epflsv asigrant whupolar iaatof comnapf ccamlrs',
   D:'niceozuchi niceerabu niceakame niceshiiba nicegose nicemaki nicekami nicegold niceyck nicevang toyox thulaw kanazawax taizeweek',
-  competition:'cwf27 yeftr27 afsyhp efa27 kindling madrid berlin brussels apng ias ayfn baku parisfas nyydf seoul27 gyis gycber ydcbru facbud ofcswiss glfgva erasmus turkey jassoex',
+  competition:'gldbp27 baliiy27 cwf27 yeftr27 afsyhp efa27 kindling madrid berlin brussels apng ias ayfn baku parisfas nyydf seoul27 gyis gycber ydcbru facbud ofcswiss glfgva erasmus turkey jassoex',
   separate:'hlf riken ethworld asigrant iaatof comnapf ccamlrs',
   included:'jalvisit sfiuc27 nig27 bwpbannwaldgalgenensz bwpgrabssg bwpsoazzagr bwpbregagliagr bwpvalmedelgr bwpaversgr bwphabkernbe bwpelmgl bwplutschentalbe bwpuriur bwpsumvitggr bwptrientvs bwpmattgl bwpjaunfr bwpentlebuchlu bwpbedrettoti bwphaslengl bwpststephanbe bwpdisentisgr bwpschwagalpar bwpblonaystlegiervaud bwpjuraso desy27 merck sg gmp trailthree trailfour faroe kaust oist mgrip iiitam tokyoam kyotoam vbcopen ntugcf',
-  prize:'sonyone sonyseries wpp nomads',
-  round:'jalvisit sfiuc27 nig27 cwf27 hlf riken kindling madrid berlin gmp baku kaust oist parisfas nyydf iiitam tokyoam nusam vbcopen kaix cscio gycber ydcbru facbud ofcswiss glfgva',
+  prize:'ttkvisit sonyone sonyseries wpp nomads',
+  round:'gldbp27 jalvisit sfiuc27 nig27 cwf27 hlf riken kindling madrid berlin gmp baku kaust oist parisfas nyydf iiitam tokyoam nusam vbcopen kaix cscio gycber ydcbru facbud ofcswiss glfgva',
   booked:'icann',
   cash:'sfiuc27 desy27 icann next kaust oist turkey cern epfl iiitam tokyoam kyotoam vbcopen cernsum kaix jassoex mgrip ntugcf utrip ethssrf epflsv',
-  advance:'sfiuc27 afsyhp desy27 riken baku ethssrf facbud ydcbru ofcswiss',
+  advance:'gldbp27 sfiuc27 afsyhp desy27 riken baku ethssrf facbud ydcbru ofcswiss',
   maybe:'hlf vbcopen epfl kaix epflsv',
-  english:'cwf27 yeftr27 baku parisfas gyis glfgva',
+  english:'gldbp27 cwf27 yeftr27 baku parisfas gyis glfgva',
   novice:'sfiuc27 bwpbannwaldgalgenensz bwpgrabssg bwpsoazzagr bwpbregagliagr bwpvalmedelgr bwpaversgr bwphabkernbe bwpelmgl bwplutschentalbe bwpuriur bwpsumvitggr bwptrientvs bwpmattgl bwpjaunfr bwpentlebuchlu bwpbedrettoti bwphaslengl bwpststephanbe bwpdisentisgr bwpschwagalpar bwpblonaystlegiervaud bwpjuraso nicemaki trailthree trailfour aha gycber',
   participation:'bwpbannwaldgalgenensz bwpgrabssg bwpsoazzagr bwpbregagliagr bwpvalmedelgr bwpaversgr bwphabkernbe bwpelmgl bwplutschentalbe bwpuriur bwpsumvitggr bwptrientvs bwpmattgl bwpjaunfr bwpentlebuchlu bwpbedrettoti bwphaslengl bwpststephanbe bwpdisentisgr bwpschwagalpar bwpblonaystlegiervaud bwpjuraso trailthree trailfour aha trin calanca biasca haslen gallenat rellstal matona alpila grindel mustair pfyn montreux naters',
   free:'sonyone sonyseries vbcopen wpp',
-  major:'sfiuc27 sg iiitam sonyone',
-  capped:'nig27 sfiuc27 ayfn seoul27 ofcswiss vbcopen kaix epflsv tyen nusam'
+  major:'ttkvisit sfiuc27 sg iiitam sonyone',
+  capped:'baliiy27 nig27 sfiuc27 ayfn seoul27 ofcswiss vbcopen kaix epflsv tyen nusam'
  }
  for(const k in sets)sets[k]=new Set(sets[k].split(' '))
  const fees={oist:'申请费 5,000 日元，不退',farm:'目的地会员费另核',sonyone:'最多 3 张免费，额外投稿可能收费'}
