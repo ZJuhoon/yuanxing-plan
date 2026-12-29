@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-29T15:51+08:00",
+  "run": "2026-12-29T17:02+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -35,27 +35,27 @@ window.DISCOVERY = {
     },
     {
       "source": "opportunitiesforyouth.org/feed/",
-      "count": 1,
+      "count": null,
       "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "opportunitiesforyouth.org/category/conferences/feed/",
-      "count": 3,
+      "count": null,
       "latest": "2026-12-23",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "opportunitiesforyouth.org/category/training/feed/",
-      "count": 2,
+      "count": null,
       "latest": "2026-12-24",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "oyaop.com/feed/",
@@ -99,11 +99,11 @@ window.DISCOVERY = {
     },
     {
       "source": "opportunitiesforyouth.org/category/volunteering/feed/",
-      "count": 0,
+      "count": null,
       "latest": "2026-12-21",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "opportunitydesk.org/feed/",
@@ -212,7 +212,7 @@ window.DISCOVERY = {
     {
       "source": "www.scambieuropei.info/feed/",
       "count": 2,
-      "latest": "2026-12-28",
+      "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
       "failedDays": 0
@@ -379,11 +379,11 @@ window.DISCOVERY = {
     },
     {
       "source": "opportunitiesforyouth.org/sitemap_index.xml",
-      "count": 34,
+      "count": null,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "opportunitydesk.org/sitemap_index.xml",
