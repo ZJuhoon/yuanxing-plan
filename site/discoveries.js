@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-29T19:56+08:00",
+  "run": "2026-12-29T20:24+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -67,11 +67,11 @@ window.DISCOVERY = {
     },
     {
       "source": "www.opportunitiescircle.com/feed/",
-      "count": null,
+      "count": 1,
       "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "ayfnhq.org/feed/",
@@ -147,11 +147,11 @@ window.DISCOVERY = {
     },
     {
       "source": "www.profellow.com/feed/",
-      "count": null,
+      "count": 0,
       "latest": "2026-12-22",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "scholarshipunion.com/feed/",
@@ -179,11 +179,11 @@ window.DISCOVERY = {
     },
     {
       "source": "www.youthopportunitieshub.com/feed/",
-      "count": null,
+      "count": 0,
       "latest": "2026-12-28",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "www.allhandsandhearts.org/feed/",
@@ -347,11 +347,11 @@ window.DISCOVERY = {
     },
     {
       "source": "abroad.bit.edu.cn/xwtz/index.htm",
-      "count": null,
+      "count": 0,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "fao.sdust.edu.cn/",
@@ -395,11 +395,11 @@ window.DISCOVERY = {
     },
     {
       "source": "www.opportunitiescircle.com/sitemap_index.xml",
-      "count": null,
+      "count": 18,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "scholarshipscorner.website/sitemap_index.xml",
