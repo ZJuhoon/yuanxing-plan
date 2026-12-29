@@ -30,11 +30,11 @@ const Budget=(()=>{
   const k=[.75,1,1.45][tier],scale=v=>v==null?null:Math.ceil(v*k)
   const costs=[scale(flight),scale([120,150,110,120,140,180,200][$('bCity').selectedIndex]),n&&bed?scale((n-1)*bed*number('Stay')):null,n&&food?scale(n*food):null,650,n?80+10*n:null,n&&bus?scale(bus*n):null,fee(p),scale(p.id.startsWith('trail')?1200:250),scale(300)]
   const manual=edits.get(p.id)||{}
-  const board=['trailthree','trailfour','trin','calanca','biasca','haslen','gallenat','rellstal','matona','alpila','grindel','mustair','pfyn','montreux','naters'].includes(p.id)
+  const board=['bwpbannwaldgalgenensz','bwpgrabssg','bwpsoazzagr','bwpbregagliagr','bwpvalmedelgr','bwpaversgr','bwphabkernbe','bwpelmgl','bwplutschentalbe','bwpuriur','bwpsumvitggr','bwptrientvs','bwpmattgl','bwpjaunfr','bwpentlebuchlu','bwpbedrettoti','bwphaslengl','bwpststephanbe','bwpdisentisgr','bwpschwagalpar','bwpblonaystlegiervaud','bwpjuraso','trailthree','trailfour','trin','calanca','biasca','haslen','gallenat','rellstal','matona','alpila','grindel','mustair','pfyn','montreux','naters'].includes(p.id)
   const rows=costs.map((cost,i)=>{
    const value=(j,v)=>Object.hasOwn(manual,i+'-'+j)?manual[i+'-'+j]:v
    const a=value(0,cost)
-   const paid=!p.failed&&!p.changed&&((board&&[2,3].includes(i))||(p.id==='icann'&&[0,2].includes(i)))
+   const paid=!p.failed&&!p.changed&&(((['efa27','desy27'].includes(p.id))&&i===2)||(board&&[2,3].includes(i))||(p.id==='icann'&&[0,2].includes(i)))
    return [a,value(1,paid?a:0),value(2,0)]
   })
   const missing=rows.flatMap(([a,b,c],i)=>[a,b,c].some(v=>v==null||!Number.isFinite(v))?[names[i]]:[])

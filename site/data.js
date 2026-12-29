@@ -4719,6 +4719,1883 @@ window.CATALOG = {
       "bed": "第二周起宿舍",
       "food": "首周分担",
       "aid": "首周后免分担"
+    },
+    {
+      "id": "bwpbannwaldgalgenensz",
+      "title": "瑞士山林志愿周 · 苏黎世湖畔混交林重建",
+      "place": "瑞士 · 加尔格嫩 Bannwald Galgenen SZ",
+      "kind": "国际志愿者",
+      "photo": "alps",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/bannwald-galgenen-sz",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-03-28",
+          "2027-04-03"
+        ],
+        [
+          "2027-04-04",
+          "2027-04-10"
+        ],
+        [
+          "2027-04-11",
+          "2027-04-17"
+        ],
+        [
+          "2027-09-12",
+          "2027-09-18"
+        ],
+        [
+          "2027-09-19",
+          "2027-09-25"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "补植适地树种，清理竞争植被，帮助幼树生长。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为950 米集体宿舍，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。950 米集体宿舍，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "950 米集体宿舍",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Bannwald Galgenen SZ"
+    },
+    {
+      "id": "bwpgrabssg",
+      "title": "瑞士山林志愿周 · 莱茵河谷幼林与步道",
+      "place": "瑞士 · 格拉布斯 Grabs SG",
+      "kind": "国际志愿者",
+      "photo": "forest",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/grabs-sg",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-04-18",
+          "2027-04-24"
+        ],
+        [
+          "2027-04-25",
+          "2027-05-01"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "参与幼林养护、栽种及步道和围栏维护。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1183 米山屋，冷水洗漱，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1183 米山屋，冷水洗漱，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1183 米山屋，冷水洗漱",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Grabs SG"
+    },
+    {
+      "id": "bwpsoazzagr",
+      "title": "瑞士山林志愿周 · 山村文化景观维护",
+      "place": "瑞士 · 索阿扎 Soazza GR",
+      "kind": "国际志愿者",
+      "photo": "lake",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/soazza-gr",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-05-09",
+          "2027-05-15"
+        ],
+        [
+          "2027-05-16",
+          "2027-05-22"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "兼顾村落周边防护林和传统乡村景观维护。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为改建集体住处，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。改建集体住处，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "改建集体住处",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Soazza GR"
+    },
+    {
+      "id": "bwpbregagliagr",
+      "title": "瑞士山林志愿周 · 山谷防护林养护",
+      "place": "瑞士 · 布雷加利亚 Bregaglia GR",
+      "kind": "国际志愿者",
+      "photo": "alps",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/bregaglia-gr",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-05-30",
+          "2027-06-05"
+        ],
+        [
+          "2027-06-06",
+          "2027-06-12"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "维护防护林，观察林地如何保护山谷聚落。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为Vicosoprano 集体宿舍，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。Vicosoprano 集体宿舍，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "Vicosoprano 集体宿舍",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Bregaglia GR"
+    },
+    {
+      "id": "bwpvalmedelgr",
+      "title": "瑞士山林志愿周 · 高海拔林地与牧场",
+      "place": "瑞士 · 梅德尔谷 Val Medel GR",
+      "kind": "国际志愿者",
+      "photo": "forest",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/val-medel-gr",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-06-13",
+          "2027-06-19"
+        ],
+        [
+          "2027-06-20",
+          "2027-06-26"
+        ],
+        [
+          "2027-08-01",
+          "2027-08-07"
+        ],
+        [
+          "2027-08-08",
+          "2027-08-14"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "维护高山文化景观和防护林，需适应高海拔集体生活。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1970 米林间小屋，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1970 米林间小屋，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1970 米林间小屋",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Val Medel GR"
+    },
+    {
+      "id": "bwpaversgr",
+      "title": "瑞士山林志愿周 · 高山生态劳动",
+      "place": "瑞士 · 阿弗斯 Avers GR",
+      "kind": "国际志愿者",
+      "photo": "lake",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/avers-gr",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-06-20",
+          "2027-06-26"
+        ],
+        [
+          "2027-06-27",
+          "2027-07-03"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "参加高山自然环境维护，注意山区温差。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1600 米多人宿舍，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1600 米多人宿舍，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1600 米多人宿舍",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Avers GR"
+    },
+    {
+      "id": "bwphabkernbe",
+      "title": "瑞士山林志愿周 · 生物多样性维护",
+      "place": "瑞士 · 哈布克恩 Habkern BE",
+      "kind": "国际志愿者",
+      "photo": "alps",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/habkern-be",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-06-27",
+          "2027-07-03"
+        ],
+        [
+          "2027-07-04",
+          "2027-07-10"
+        ],
+        [
+          "2027-07-11",
+          "2027-07-17"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "在生物多样性丰富的林区开展手工作业。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1100 米多人间，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1100 米多人间，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1100 米多人间",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Habkern BE"
+    },
+    {
+      "id": "bwpelmgl",
+      "title": "瑞士山林志愿周 · 草地生境与割草实践",
+      "place": "瑞士 · 埃尔姆 Elm GL",
+      "kind": "国际志愿者",
+      "photo": "forest",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/elm-gl",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-07-18",
+          "2027-07-24"
+        ],
+        [
+          "2027-07-25",
+          "2027-07-31"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "在指导下用镰刀养护草地。乘缆车后需负重步行约 40 分钟。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1500 米林舍，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1500 米林舍，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1500 米林舍",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Elm GL"
+    },
+    {
+      "id": "bwplutschentalbe",
+      "title": "瑞士山林志愿周 · 伯尔尼山林保护",
+      "place": "瑞士 · 吕琴塔尔 Lütschental BE",
+      "kind": "国际志愿者",
+      "photo": "lake",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/lutschental-be",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-07-18",
+          "2027-07-24"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "参与山地林木保护和日常养护。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为700 米集体宿舍，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。700 米集体宿舍，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "700 米集体宿舍",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Lütschental BE"
+    },
+    {
+      "id": "bwpuriur",
+      "title": "瑞士山林志愿周 · 野生生境与林地清理",
+      "place": "瑞士 · 乌里 Uri UR",
+      "kind": "国际志愿者",
+      "photo": "alps",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/uri-ur",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-07-25",
+          "2027-07-31"
+        ],
+        [
+          "2027-08-01",
+          "2027-08-07"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "开展防护林和野生动物生境维护，参与林地清理。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为700 米农舍，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。700 米农舍，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "700 米农舍",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Uri UR"
+    },
+    {
+      "id": "bwpsumvitggr",
+      "title": "瑞士山林志愿周 · 山村灾害防护林",
+      "place": "瑞士 · 苏姆维特格 Sumvitg GR",
+      "kind": "国际志愿者",
+      "photo": "forest",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/sumvitg-gr",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-08-01",
+          "2027-08-07"
+        ],
+        [
+          "2027-08-08",
+          "2027-08-14"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "参与老龄防护林更新，了解落石与雪崩防护。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为双人间，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。双人间，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "双人间",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Sumvitg GR"
+    },
+    {
+      "id": "bwptrientvs",
+      "title": "瑞士山林志愿周 · 法语区高山草甸",
+      "place": "瑞士 · 特里安 Trient VS",
+      "kind": "国际志愿者",
+      "photo": "lake",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/trient-vs",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-08-08",
+          "2027-08-14"
+        ],
+        [
+          "2027-08-15",
+          "2027-08-21"
+        ],
+        [
+          "2027-08-22",
+          "2027-08-28"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "维护瓦莱州法语区的防护林和山地草甸。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为约 1100 米集体住宿，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。约 1100 米集体住宿，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "约 1100 米集体住宿",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Trient VS"
+    },
+    {
+      "id": "bwpmattgl",
+      "title": "瑞士山林志愿周 · 塞尔恩夫谷生境维护",
+      "place": "瑞士 · 马特 Matt GL",
+      "kind": "国际志愿者",
+      "photo": "alps",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/matt-gl",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-08-15",
+          "2027-08-21"
+        ],
+        [
+          "2027-08-22",
+          "2027-08-28"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "维护山谷林地与野生生物栖息地。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1420 米林间小屋，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1420 米林间小屋，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1420 米林间小屋",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Matt GL"
+    },
+    {
+      "id": "bwpjaunfr",
+      "title": "瑞士山林志愿周 · 山口村落防护林",
+      "place": "瑞士 · 雅温 Jaun FR",
+      "kind": "国际志愿者",
+      "photo": "forest",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/jaun-fr",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-08-15",
+          "2027-08-21"
+        ],
+        [
+          "2027-08-22",
+          "2027-08-28"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "帮助稳定村庄周边的山地防护林。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1020 米集体宿舍，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1020 米集体宿舍，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1020 米集体宿舍",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Jaun FR"
+    },
+    {
+      "id": "bwpentlebuchlu",
+      "title": "瑞士山林志愿周 · 山谷文化景观与森林",
+      "place": "瑞士 · 恩特勒布赫 Entlebuch LU",
+      "kind": "国际志愿者",
+      "photo": "lake",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/entlebuch-lu",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-08-22",
+          "2027-08-28"
+        ],
+        [
+          "2027-08-29",
+          "2027-09-04"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "维护 Hilferntal 山谷防护林和传统景观。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1500 米山屋，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1500 米山屋，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1500 米山屋",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Entlebuch LU"
+    },
+    {
+      "id": "bwpbedrettoti",
+      "title": "瑞士山林志愿周 · 阿尔卑斯南坡草甸",
+      "place": "瑞士 · 贝德雷托 Bedretto TI",
+      "kind": "国际志愿者",
+      "photo": "alps",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/bedretto-ti",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-08-22",
+          "2027-08-28"
+        ],
+        [
+          "2027-08-29",
+          "2027-09-04"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "维护贝德雷托谷及艾罗洛附近的山林和草甸。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1550 米多人间，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1550 米多人间，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1550 米多人间",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Bedretto TI"
+    },
+    {
+      "id": "bwphaslengl",
+      "title": "瑞士山林志愿周 · 野生动物保护区林地",
+      "place": "瑞士 · 哈斯伦 Haslen GL",
+      "kind": "国际志愿者",
+      "photo": "forest",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/haslen-gl",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-09-12",
+          "2027-09-18"
+        ],
+        [
+          "2027-09-19",
+          "2027-09-25"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "维护 Kärpf 保护区内的防护林及野生生境，区别于当地干砌石墙项目。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为850 米集体宿舍，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。850 米集体宿舍，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "850 米集体宿舍",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Haslen GL"
+    },
+    {
+      "id": "bwpststephanbe",
+      "title": "瑞士山林志愿周 · 西门谷山林景观",
+      "place": "瑞士 · 圣施特凡 St. Stephan BE",
+      "kind": "国际志愿者",
+      "photo": "lake",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/st-stephan-be",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-09-19",
+          "2027-09-25"
+        ],
+        [
+          "2027-09-26",
+          "2027-10-02"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "参加上西门谷林地与文化景观保护。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1000 米多人间，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1000 米多人间，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1000 米多人间",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt St. Stephan BE"
+    },
+    {
+      "id": "bwpdisentisgr",
+      "title": "瑞士山林志愿周 · 高海拔森林培育",
+      "place": "瑞士 · 迪森蒂斯 Disentis GR",
+      "kind": "国际志愿者",
+      "photo": "alps",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/disentis-gr",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-10-03",
+          "2027-10-09"
+        ],
+        [
+          "2027-10-10",
+          "2027-10-16"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "参与防护林营造及后续养护，需适应高海拔住宿。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1990 米林间小屋，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1990 米林间小屋，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1990 米林间小屋",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Disentis GR"
+    },
+    {
+      "id": "bwpschwagalpar",
+      "title": "瑞士山林志愿周 · 泥炭湿地与森林",
+      "place": "瑞士 · 施韦格阿尔卑 Schwägalp AR",
+      "kind": "国际志愿者",
+      "photo": "forest",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/schwagalp-ar",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-10-24",
+          "2027-10-30"
+        ],
+        [
+          "2027-10-31",
+          "2027-11-06"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "参与湿地及周围山林生态维护。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1400 米多人间，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1400 米多人间，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1400 米多人间",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Schwägalp AR"
+    },
+    {
+      "id": "bwpblonaystlegiervaud",
+      "title": "瑞士山林志愿周 · 日内瓦湖畔水仙草地",
+      "place": "瑞士 · 布洛奈 Blonay – St-Légier Vaud",
+      "kind": "国际志愿者",
+      "photo": "lake",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/blonay-st-legier-vaud",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-10-24",
+          "2027-10-30"
+        ],
+        [
+          "2027-10-31",
+          "2027-11-06"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "保护传统水仙花草地和周围防护林，非赏花团。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1200 米农舍，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1200 米农舍，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1200 米农舍",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Blonay – St-Légier Vaud"
+    },
+    {
+      "id": "bwpjuraso",
+      "title": "瑞士山林志愿周 · 物种多样性与防护林",
+      "place": "瑞士 · 汝拉 Jura SO",
+      "kind": "国际志愿者",
+      "photo": "alps",
+      "min": null,
+      "max": null,
+      "age": "成人周，未列具体年龄上下限",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.bergwaldprojekt.ch/en/jura-so",
+        "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked"
+      ],
+      "chinaSource": "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked",
+      "chinaNote": "主办方 FAQ 原则上向所有人开放，未限定专业或院校。未单列中国护照及签证支持，先取得报名确认再订票。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-11-14",
+          "2027-11-20"
+        ],
+        [
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "分期报名 · 余位见官网",
+      "match": "bergwaldprojekt",
+      "duration": "7 天",
+      "eligibility": "参与多树种森林和防护林维护。不要求林业经验，须能在坡地整日劳动并分担家务，周日至周六全程参加。",
+      "cover": "成人周原则上免参与费，含三餐与住宿。住宿为1150 米山舍，具体作业依天气安排。",
+      "extra": "往返机票、抵离集合点的交通、保险、签证和个人装备自理。未单列申请费用。",
+      "tip": "在官网核对周日集合站点与末班车，先问清带队语言、装备清单和境外报名要求。1150 米山舍，请确认睡袋要求。",
+      "flight": "自理",
+      "bed": "1150 米山舍",
+      "food": "三餐",
+      "aid": "提供食宿",
+      "series": "Bergwaldprojekt Jura SO"
+    },
+    {
+      "id": "niceozuchi",
+      "title": "NICE · 石川山村民居与田地维护",
+      "place": "日本 · 石川 · Ozuchi",
+      "kind": "国际志愿者",
+      "photo": "japan",
+      "min": 16,
+      "max": 99,
+      "age": "16–99 岁（项目表）",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=16",
+        "https://www.nice1.gr.jp/en/wcj_list/"
+      ],
+      "chinaSource": "https://www.nice1.gr.jp/en/wcj_list/",
+      "chinaNote": "NICE 列明中国合作机构 Dream Walker，按派出机构渠道申请，不要求高校提名。先核实接收、收费和邀请函。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": false,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-02-12",
+          "2027-02-18"
+        ],
+        [
+          "2027-03-09",
+          "2027-03-15"
+        ]
+      ],
+      "fee": "参与费 18,000 日元",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "经派出机构确认余位",
+      "match": "NICE",
+      "duration": "7 天",
+      "eligibility": "英语协作，欢迎使用日语。维护传统民居和田地，视积雪协助清雪，能适应偏远村落。",
+      "cover": "收费志愿营，营期安排住宿与餐食，可能须轮值做饭。集体住宿。",
+      "extra": "参与费 18,000 日元，另核中国派出机构注册费。机票、境内交通、保险和签证自理，勿当作免费游学。",
+      "tip": "提前一天抵日，结束次日再离境。未满 18 岁先请派出机构确认。 向派出机构报项目名及日期，查 2027 手册第 16、19 页。",
+      "flight": "自理",
+      "bed": "营期安排",
+      "food": "营期安排",
+      "aid": "收费营 · 含食宿安排",
+      "series": "NICE ozuchi"
+    },
+    {
+      "id": "niceerabu",
+      "title": "NICE · 冲永良部岛花卉农场",
+      "place": "日本 · 鹿儿岛 · Erabu",
+      "kind": "国际志愿者",
+      "photo": "japan",
+      "min": 18,
+      "max": 99,
+      "age": "18–99 岁（项目表）",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=17",
+        "https://www.nice1.gr.jp/en/wcj_list/"
+      ],
+      "chinaSource": "https://www.nice1.gr.jp/en/wcj_list/",
+      "chinaNote": "NICE 列明中国合作机构 Dream Walker，按派出机构渠道申请，不要求高校提名。先核实接收、收费和邀请函。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": false,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-02-21",
+          "2027-03-14"
+        ]
+      ],
+      "fee": "参与费 18,000 日元",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "经派出机构确认余位",
+      "match": "NICE",
+      "duration": "22 天",
+      "eligibility": "仅用日语，须能以日语工作和生活。重复性花卉农活，需要耐心和体力。",
+      "cover": "收费志愿营，营期安排住宿与餐食，可能须轮值做饭。集体住宿。",
+      "extra": "参与费 18,000 日元，另核中国派出机构注册费。机票、境内交通、保险和签证自理，勿当作免费游学。",
+      "tip": "2 月 20 日前抵那霸，预留轮渡及 3 月 15 日返程时间。 向派出机构报项目名及日期，查 2027 手册第 17 页。",
+      "flight": "自理",
+      "bed": "营期安排",
+      "food": "营期安排",
+      "aid": "收费营 · 含食宿安排",
+      "series": "NICE erabu"
+    },
+    {
+      "id": "niceakame",
+      "title": "NICE · 赤目里山森林保育",
+      "place": "日本 · 三重 · 名张",
+      "kind": "国际志愿者",
+      "photo": "forest",
+      "min": 18,
+      "max": 65,
+      "age": "18–65 岁（项目表）",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=18",
+        "https://www.nice1.gr.jp/en/wcj_list/"
+      ],
+      "chinaSource": "https://www.nice1.gr.jp/en/wcj_list/",
+      "chinaNote": "NICE 列明中国合作机构 Dream Walker，按派出机构渠道申请，不要求高校提名。先核实接收、收费和邀请函。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": false,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-03-08",
+          "2027-03-22"
+        ]
+      ],
+      "fee": "参与费 18,000 日元",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "经派出机构确认余位",
+      "match": "NICE",
+      "duration": "15 天",
+      "eligibility": "英语协作，欢迎使用日语。参与里山环境保育，要求较强体力。",
+      "cover": "收费志愿营，营期安排住宿与餐食，可能须轮值做饭。集体住宿。",
+      "extra": "参与费 18,000 日元，另核中国派出机构注册费。机票、境内交通、保险和签证自理，勿当作免费游学。",
+      "tip": "首日中午前到关西或中部机场，预留两三小时转车。 向派出机构报项目名及日期，查 2027 手册第 18 页。",
+      "flight": "自理",
+      "bed": "营期安排",
+      "food": "营期安排",
+      "aid": "收费营 · 含食宿安排",
+      "series": "NICE akame"
+    },
+    {
+      "id": "niceshiiba",
+      "title": "NICE · 椎叶村乡居共建",
+      "place": "日本 · 宫崎 · 椎叶村",
+      "kind": "国际志愿者",
+      "photo": "japan",
+      "min": 18,
+      "max": 99,
+      "age": "18–99 岁（项目表）",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=20",
+        "https://www.nice1.gr.jp/en/wcj_list/"
+      ],
+      "chinaSource": "https://www.nice1.gr.jp/en/wcj_list/",
+      "chinaNote": "NICE 列明中国合作机构 Dream Walker，按派出机构渠道申请，不要求高校提名。先核实接收、收费和邀请函。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": false,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-03-09",
+          "2027-03-16"
+        ]
+      ],
+      "fee": "参与费 18,000 日元",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "经派出机构确认余位",
+      "match": "NICE",
+      "duration": "8 天",
+      "eligibility": "英语协作，欢迎使用日语。参与山村共享住宅配套建设，须适应集体生活。",
+      "cover": "收费志愿营，营期安排住宿与餐食，可能须轮值做饭。集体住宿。",
+      "extra": "参与费 18,000 日元，另核中国派出机构注册费。机票、境内交通、保险和签证自理，勿当作免费游学。",
+      "tip": "3 月 8 日前抵日，3 月 17 日起离境。 向派出机构报项目名及日期，查 2027 手册第 20 页。",
+      "flight": "自理",
+      "bed": "营期安排",
+      "food": "营期安排",
+      "aid": "收费营 · 含食宿安排",
+      "series": "NICE shiiba"
+    },
+    {
+      "id": "nicegose",
+      "title": "NICE · 御所有机农场实践",
+      "place": "日本 · 奈良 · 御所",
+      "kind": "国际志愿者",
+      "photo": "japan",
+      "min": 18,
+      "max": 60,
+      "age": "18–60 岁（项目表）",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=21",
+        "https://www.nice1.gr.jp/en/wcj_list/"
+      ],
+      "chinaSource": "https://www.nice1.gr.jp/en/wcj_list/",
+      "chinaNote": "NICE 列明中国合作机构 Dream Walker，按派出机构渠道申请，不要求高校提名。先核实接收、收费和邀请函。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": false,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-03-23",
+          "2027-03-31"
+        ]
+      ],
+      "fee": "参与费 18,000 日元",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "经派出机构确认余位",
+      "match": "NICE",
+      "duration": "9 天",
+      "eligibility": "英语协作，欢迎使用日语。对有机农业有兴趣，愿意学日语及参加山村劳动。",
+      "cover": "收费志愿营，营期安排住宿与餐食，可能须轮值做饭。集体住宿。",
+      "extra": "参与费 18,000 日元，另核中国派出机构注册费。机票、境内交通、保险和签证自理，勿当作免费游学。",
+      "tip": "3 月 23 日上午到达，返程安排在末日下午以后。 向派出机构报项目名及日期，查 2027 手册第 21 页。",
+      "flight": "自理",
+      "bed": "营期安排",
+      "food": "营期安排",
+      "aid": "收费营 · 含食宿安排",
+      "series": "NICE gose"
+    },
+    {
+      "id": "nicemaki",
+      "title": "NICE · 长野高山农耕与社区生活",
+      "place": "日本 · 长野 · Maki",
+      "kind": "国际志愿者",
+      "photo": "backpack",
+      "min": 18,
+      "max": 99,
+      "age": "18–99 岁（项目表）",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=22",
+        "https://www.nice1.gr.jp/en/wcj_list/"
+      ],
+      "chinaSource": "https://www.nice1.gr.jp/en/wcj_list/",
+      "chinaNote": "NICE 列明中国合作机构 Dream Walker，按派出机构渠道申请，不要求高校提名。先核实接收、收费和邀请函。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": false,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-05-31",
+          "2027-06-12"
+        ],
+        [
+          "2027-10-18",
+          "2027-10-30"
+        ]
+      ],
+      "fee": "参与费 18,000 日元",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "经派出机构确认余位",
+      "match": "NICE",
+      "duration": "13 天",
+      "eligibility": "英语协作，欢迎使用日语。徒步约 1.5 小时进村。农耕及社区劳动强度高，无需特定技能经验，须动机信。",
+      "cover": "收费志愿营，营期安排住宿与餐食，可能须轮值做饭。集体住宿。",
+      "extra": "参与费 18,000 日元，另核中国派出机构注册费。机票、境内交通、保险和签证自理，勿当作免费游学。",
+      "tip": "说明徒步经历、集体生活和长时间劳动适应性。 向派出机构报项目名及日期，查 2027 手册第 22、24 页。",
+      "flight": "自理",
+      "bed": "营期安排",
+      "food": "营期安排",
+      "aid": "收费营 · 含食宿安排",
+      "series": "NICE maki"
+    },
+    {
+      "id": "nicekami",
+      "title": "NICE · 石川乡村活化与农作",
+      "place": "日本 · 石川 · Kamimamakuchi",
+      "kind": "国际志愿者",
+      "photo": "japan",
+      "min": 18,
+      "max": 99,
+      "age": "18–99 岁（项目表）",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=23",
+        "https://www.nice1.gr.jp/en/wcj_list/"
+      ],
+      "chinaSource": "https://www.nice1.gr.jp/en/wcj_list/",
+      "chinaNote": "NICE 列明中国合作机构 Dream Walker，按派出机构渠道申请，不要求高校提名。先核实接收、收费和邀请函。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": false,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-09-03",
+          "2027-09-14"
+        ]
+      ],
+      "fee": "参与费 18,000 日元",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "经派出机构确认余位",
+      "match": "NICE",
+      "duration": "12 天",
+      "eligibility": "英语协作，欢迎使用日语。参加农作和乡村维护，须提出地方振兴想法。",
+      "cover": "收费志愿营，营期安排住宿与餐食，可能须轮值做饭。集体住宿。",
+      "extra": "参与费 18,000 日元，另核中国派出机构注册费。机票、境内交通、保险和签证自理，勿当作免费游学。",
+      "tip": "9 月 2 日前抵日，9 月 15 日起离境，自备睡袋。 向派出机构报项目名及日期，查 2027 手册第 23 页。",
+      "flight": "自理",
+      "bed": "营期安排",
+      "food": "营期安排",
+      "aid": "收费营 · 含食宿安排",
+      "series": "NICE kami"
+    },
+    {
+      "id": "nicegold",
+      "title": "NICE · Golden Age 长者陪伴",
+      "place": "马来西亚 · 吉隆坡",
+      "kind": "国际志愿者",
+      "photo": "team",
+      "min": 18,
+      "max": 99,
+      "age": "18–99 岁（项目表）",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=34",
+        "https://www.nice1.gr.jp/en/wcj_list/"
+      ],
+      "chinaSource": "https://www.nice1.gr.jp/en/wcj_list/",
+      "chinaNote": "NICE 列明中国合作机构 Dream Walker，按派出机构渠道申请，不要求高校提名。先核实接收、收费和邀请函。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": false,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-02-07",
+          "2027-02-13"
+        ],
+        [
+          "2027-02-14",
+          "2027-02-20"
+        ],
+        [
+          "2027-02-21",
+          "2027-02-27"
+        ],
+        [
+          "2027-02-28",
+          "2027-03-06"
+        ],
+        [
+          "2027-03-07",
+          "2027-03-13"
+        ],
+        [
+          "2027-03-14",
+          "2027-03-20"
+        ],
+        [
+          "2027-03-21",
+          "2027-03-27"
+        ],
+        [
+          "2027-03-28",
+          "2027-04-03"
+        ],
+        [
+          "2027-08-01",
+          "2027-08-07"
+        ],
+        [
+          "2027-08-08",
+          "2027-08-14"
+        ],
+        [
+          "2027-08-15",
+          "2027-08-21"
+        ],
+        [
+          "2027-08-22",
+          "2027-08-28"
+        ],
+        [
+          "2027-08-29",
+          "2027-09-04"
+        ],
+        [
+          "2027-09-05",
+          "2027-09-11"
+        ],
+        [
+          "2027-09-12",
+          "2027-09-18"
+        ],
+        [
+          "2027-09-19",
+          "2027-09-25"
+        ]
+      ],
+      "fee": "参与费 每周 750 林吉特",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "经派出机构确认余位",
+      "match": "NICE",
+      "duration": "7 天",
+      "eligibility": "英语协作。以手工、园艺、音乐等陪伴长者，需动机信。",
+      "cover": "收费志愿营，营期安排住宿与餐食，可能须轮值做饭。寄宿，需自备睡袋。",
+      "extra": "参与费 每周 750 林吉特，另核中国派出机构注册费。机票、境内交通、保险和签证自理，勿当作免费游学。",
+      "tip": "按单周计费，不含工作交通。连报多期须另核周末食宿。 向派出机构报项目名及日期，查 2027 手册第 34 页。",
+      "flight": "自理",
+      "bed": "营期安排",
+      "food": "营期安排",
+      "aid": "收费营 · 含食宿安排",
+      "series": "NICE gold"
+    },
+    {
+      "id": "niceyck",
+      "title": "NICE · YCK 社区儿童教育",
+      "place": "马来西亚 · 吉隆坡",
+      "kind": "国际志愿者",
+      "photo": "volunteer",
+      "min": 18,
+      "max": 99,
+      "age": "18–99 岁（项目表）",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=36",
+        "https://www.nice1.gr.jp/en/wcj_list/"
+      ],
+      "chinaSource": "https://www.nice1.gr.jp/en/wcj_list/",
+      "chinaNote": "NICE 列明中国合作机构 Dream Walker，按派出机构渠道申请，不要求高校提名。先核实接收、收费和邀请函。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": false,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-02-14",
+          "2027-02-27"
+        ],
+        [
+          "2027-03-14",
+          "2027-03-27"
+        ],
+        [
+          "2027-08-01",
+          "2027-08-14"
+        ],
+        [
+          "2027-08-15",
+          "2027-08-28"
+        ],
+        [
+          "2027-09-05",
+          "2027-09-18"
+        ]
+      ],
+      "fee": "参与费 两周 1,100 林吉特",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "经派出机构确认余位",
+      "match": "NICE",
+      "duration": "14 天",
+      "eligibility": "英语协作。在机构指导下协助儿童教育，需动机信，遵守儿童保护要求。",
+      "cover": "收费志愿营，营期安排住宿与餐食，可能须轮值做饭。简易地铺。",
+      "extra": "参与费 两周 1,100 林吉特，另核中国派出机构注册费。机票、境内交通、保险和签证自理，勿当作免费游学。",
+      "tip": "只列完整两周班次，适应无空调和地铺，自带睡袋。 向派出机构报项目名及日期，查 2027 手册第 36、38、40、42、44 页。",
+      "flight": "自理",
+      "bed": "营期安排",
+      "food": "营期安排",
+      "aid": "收费营 · 含食宿安排",
+      "series": "NICE yck"
+    },
+    {
+      "id": "nicevang",
+      "title": "NICE · 万荣青年中心共建与教育",
+      "place": "老挝 · 万荣",
+      "kind": "国际志愿者",
+      "photo": "team",
+      "min": 18,
+      "max": 99,
+      "age": "18–99 岁（项目表）",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=35",
+        "https://www.nice1.gr.jp/en/wcj_list/"
+      ],
+      "chinaSource": "https://www.nice1.gr.jp/en/wcj_list/",
+      "chinaNote": "NICE 列明中国合作机构 Dream Walker，按派出机构渠道申请，不要求高校提名。先核实接收、收费和邀请函。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": false,
+      "flex": false,
+      "localDate": "",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-02-14",
+          "2027-02-27"
+        ],
+        [
+          "2027-03-07",
+          "2027-03-20"
+        ],
+        [
+          "2027-04-29",
+          "2027-05-08"
+        ],
+        [
+          "2027-08-08",
+          "2027-08-21"
+        ],
+        [
+          "2027-09-05",
+          "2027-09-18"
+        ]
+      ],
+      "fee": "参与费 14 天 280 美元，10 天 240 美元",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "经派出机构确认余位",
+      "match": "NICE",
+      "duration": "10或14 天",
+      "eligibility": "英语协作。参与社区建设和儿童交流，需体力并愿意轮值做饭。",
+      "cover": "收费志愿营，营期安排住宿与餐食，可能须轮值做饭。分组住宿，自带睡袋。",
+      "extra": "参与费 14 天 280 美元，10 天 240 美元，另核中国派出机构注册费。机票、境内交通、保险和签证自理，勿当作免费游学。",
+      "tip": "只列各期完整班次，预留万象至万荣交通时间。 向派出机构报项目名及日期，查 2027 手册第 35、37、39、41、43 页。",
+      "flight": "自理",
+      "bed": "营期安排",
+      "food": "营期安排",
+      "aid": "收费营 · 含食宿安排",
+      "series": "NICE vang"
+    },
+    {
+      "id": "efa27",
+      "title": "欧洲阿尔卑巴赫论坛 EFA 2027 奖学金",
+      "place": "奥地利 · 阿尔卑巴赫",
+      "kind": "青年论坛",
+      "photo": "meeting",
+      "min": 18,
+      "max": 35,
+      "age": "通常 18–30 岁，全球南方国家公民上限放宽至 35 岁，31 岁以上先确认适用资格",
+      "group": "本科生 硕士生 博士生",
+      "urls": [
+        "https://www.alpbach.org/blog/scholarship-programme"
+      ],
+      "chinaSource": "https://www.alpbach.org/blog/scholarship-programme",
+      "chinaNote": "官方面向全球所有学科，可从中国直接申请。超龄放宽条件请向主办方确认。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": true,
+      "flex": false,
+      "localDate": "2027-03-31",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-08-23",
+          "2027-09-03"
+        ]
+      ],
+      "fee": "",
+      "ticket": false,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "2027 年 3 月 1–31 日申请",
+      "match": "alpbach",
+      "duration": "12 天",
+      "eligibility": "面向各专业首次获该奖学金者，须提供英语 B2 证明、近期学业记录并全程出席。",
+      "cover": "奖学金涵盖论坛参与费与住宿。",
+      "extra": "机票和餐食需另申请补助，取决于经费，建议按自费准备。签证和保险另核。",
+      "tip": "3 月 1–31 日申请。选一个与专业或社团有关的公共议题，说明希望和哪些领域的同伴合作。",
+      "flight": "另申补助",
+      "bed": "提供",
+      "food": "另申补助",
+      "aid": "奖学金 · 参与费及住宿"
+    },
+    {
+      "id": "desy27",
+      "title": "DESY 2027 暑期学生科研计划",
+      "place": "德国 · 汉堡 / Zeuthen",
+      "kind": "科研实习",
+      "photo": "lab",
+      "min": null,
+      "max": null,
+      "age": "未列年龄限制，按学业阶段审核",
+      "group": "本科生 硕士生",
+      "urls": [
+        "https://summerstudents.desy.de/application/",
+        "https://summerstudents.desy.de/conditions/",
+        "https://summerstudents.desy.de/frequently_asked_questions/",
+        "https://summerstudents.desy.de/sites/sites_desygroups/sites_extern/site_summerstudents/content/e329742/DESY_Sommerstudenten_PosterA3hoch2027_final.pdf"
+      ],
+      "chinaSource": "https://summerstudents.desy.de/sites/sites_desygroups/sites_extern/site_summerstudents/content/e329742/DESY_Sommerstudenten_PosterA3hoch2027_final.pdf",
+      "chinaNote": "2027 官方海报面向全球招募，中国高校学生可申请。俄、白俄罗斯高校在读者受限。",
+      "reviewed": "2026-12-29",
+      "public": true,
+      "campus": false,
+      "short": true,
+      "independent": false,
+      "flex": false,
+      "localDate": "2027-01-31",
+      "deadline": "",
+      "periods": [
+        [
+          "2027-07-20",
+          "2027-09-09"
+        ]
+      ],
+      "fee": "",
+      "ticket": true,
+      "allIn": false,
+      "returnBoard": false,
+      "explicitFree": false,
+      "priority": 3,
+      "status": "2027 年 1 月 31 日截止",
+      "match": "desy",
+      "duration": "52 天",
+      "eligibility": "物理、相关自然科学或计算方向，至暑期完成至少三年全日制大学学习。本科末期或硕士在读，全程保留学籍，尚未取得硕士学位。需英语和基础计算能力，往届 DESY 暑期学生不能再报。",
+      "cover": "官网 FAQ 列有免费宿舍、每日 28.5 欧元津贴和 125 欧元交通补贴。",
+      "extra": "餐费从津贴中支出。旅费超过 300 欧元的部分可申请补助 80%，需先垫付。FAQ 含往届日期，金额以本届录取函为准。须有医疗保险。",
+      "tip": "准备英文动机说明，提前联系推荐人，按非欧盟申请清单上传护照及在读证明等材料。",
+      "flight": "部分补助",
+      "bed": "提供",
+      "food": "津贴自理",
+      "aid": "宿舍、津贴及交通补助"
     }
   ],
   "logs": {

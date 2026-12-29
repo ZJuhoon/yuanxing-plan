@@ -64,6 +64,11 @@ open.cscio='按国际组织岗位职责匹配专业，拿到合格的实习邀�
 const science=['计算与软件','数学与统计','电子与通信','机械与物理','化学与药学','生命科学','环境与地理','海洋与动物']
 const polar=['环境与地理','海洋与动物','生命科学']
 const pathways=[
+ [['环境与地理', '农林与食品', '旅游与会展'],'bwpbannwaldgalgenensz bwpgrabssg bwpsoazzagr bwpbregagliagr bwpvalmedelgr bwpaversgr bwphabkernbe bwpelmgl bwplutschentalbe bwpuriur bwpsumvitggr bwptrientvs bwpmattgl bwpjaunfr bwpentlebuchlu bwpbedrettoti bwphaslengl bwpststephanbe bwpdisentisgr bwpschwagalpar bwpblonaystlegiervaud bwpjuraso','记录坡度、植被与养护方法，写一份兼顾游客安全和生境保护的步道建议。'],
+ [['农林与食品', '旅游与会展'],'niceozuchi niceerabu niceakame niceshiiba nicegose nicemaki nicekami','记录村落生产与社区协作过程，设计一条尊重居民生活的体验路线。'],
+ [['社会与教育', '国际事务'],'nicegold niceyck nicevang','设计跨语言小组活动，记录匿名反馈并改进活动流程。'],
+ [['国际事务', '新闻传播'],'efa27','围绕同一公共议题比较不同地区的观点，整理双语简报。'],
+ [['机械与物理', '计算与软件', '电子与通信'],'desy27','用实验数据处理或编程作品证明你能参与具体课题。'],
  [['国际事务','企业管理','新闻传播'],'gycber ydcbru facbud ofcswiss glfgva','选择一个校园公共议题，整理各方立场并写一份可执行的合作提案。'],
  [['环境与地理','旅游与会展'],'trailthree trailfour','记录一段步道的磨损和修复方式，整理游客引导与环境保护建议。'],
  [['社会与教育','国际事务'],'taizeweek taizevol','在尊重社区意愿的前提下，记录跨文化小组的协作与分工。'],
