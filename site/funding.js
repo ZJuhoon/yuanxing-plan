@@ -30,7 +30,7 @@ const Funding=(()=>{
   maybe:'hlf vbcopen epfl kaix epflsv',
   english:'gldbp27 cwf27 yeftr27 baku parisfas gyis glfgva',
   novice:'sfiuc27 bwpbannwaldgalgenensz bwpgrabssg bwpsoazzagr bwpbregagliagr bwpvalmedelgr bwpaversgr bwphabkernbe bwpelmgl bwplutschentalbe bwpuriur bwpsumvitggr bwptrientvs bwpmattgl bwpjaunfr bwpentlebuchlu bwpbedrettoti bwphaslengl bwpststephanbe bwpdisentisgr bwpschwagalpar bwpblonaystlegiervaud bwpjuraso nicemaki trailthree trailfour aha gycber',
-  participation:'bwpbannwaldgalgenensz bwpgrabssg bwpsoazzagr bwpbregagliagr bwpvalmedelgr bwpaversgr bwphabkernbe bwpelmgl bwplutschentalbe bwpuriur bwpsumvitggr bwptrientvs bwpmattgl bwpjaunfr bwpentlebuchlu bwpbedrettoti bwphaslengl bwpststephanbe bwpdisentisgr bwpschwagalpar bwpblonaystlegiervaud bwpjuraso trailthree trailfour aha trin calanca biasca haslen gallenat rellstal matona alpila grindel mustair pfyn montreux naters',
+  participation:'apng bwpbannwaldgalgenensz bwpgrabssg bwpsoazzagr bwpbregagliagr bwpvalmedelgr bwpaversgr bwphabkernbe bwpelmgl bwplutschentalbe bwpuriur bwpsumvitggr bwptrientvs bwpmattgl bwpjaunfr bwpentlebuchlu bwpbedrettoti bwphaslengl bwpststephanbe bwpdisentisgr bwpschwagalpar bwpblonaystlegiervaud bwpjuraso trailthree trailfour aha trin calanca biasca haslen gallenat rellstal matona alpila grindel mustair pfyn montreux naters',
   free:'sonyone sonyseries vbcopen wpp',
   major:'ttkvisit sfiuc27 sg iiitam sonyone',
   capped:'baliiy27 nig27 sfiuc27 ayfn seoul27 ofcswiss vbcopen kaix epflsv tyen nusam'
