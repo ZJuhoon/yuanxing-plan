@@ -1,13 +1,13 @@
 window.DISCOVERY = {
-  "run": "2026-12-29T19:32+08:00",
+  "run": "2026-12-29T19:56+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
-      "count": null,
+      "count": 7,
       "latest": "2026-12-28",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "opportunitiescorners.com/feed/",
@@ -75,11 +75,11 @@ window.DISCOVERY = {
     },
     {
       "source": "ayfnhq.org/feed/",
-      "count": null,
+      "count": 2,
       "latest": "2026-12-28",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "www.youthbreaktheboundaries.com/feed/",
@@ -91,11 +91,11 @@ window.DISCOVERY = {
     },
     {
       "source": "www.scholarshipregion.com/feed/",
-      "count": null,
+      "count": 0,
       "latest": "2026-12-28",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/category/volunteering/feed/",
@@ -115,27 +115,27 @@ window.DISCOVERY = {
     },
     {
       "source": "scholarshipscorner.website/category/conferences/feed/",
-      "count": null,
+      "count": 0,
       "latest": "2026-12-11",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "scholarshipscorner.website/category/training-programs/feed/",
-      "count": null,
+      "count": 2,
       "latest": "2026-12-27",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "scholarshipscorner.website/category/exchange-programs/feed/",
-      "count": null,
+      "count": 1,
       "latest": "2026-12-09",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "www.youthassembly.org/feed/",
@@ -163,19 +163,19 @@ window.DISCOVERY = {
     },
     {
       "source": "www.opportunityhub.co.uk/feed/",
-      "count": null,
+      "count": 1,
       "latest": "2026-12-18",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "www.opportunityforafrica.org/feed/",
-      "count": null,
+      "count": 1,
       "latest": "2026-12-22",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "www.youthopportunitieshub.com/feed/",
@@ -243,11 +243,11 @@ window.DISCOVERY = {
     },
     {
       "source": "scholarshipscorner.website/feed/",
-      "count": null,
-      "latest": "2026-12-28",
+      "count": 1,
+      "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "www.fundacioncarolina.es/feed/",
@@ -267,11 +267,11 @@ window.DISCOVERY = {
     },
     {
       "source": "headwayinstitute.org/feed/",
-      "count": null,
+      "count": 5,
       "latest": "2026-11-15",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "www.iswi.org/feed/",
@@ -283,11 +283,11 @@ window.DISCOVERY = {
     },
     {
       "source": "www.touteleurope.eu/feed/",
-      "count": null,
+      "count": 0,
       "latest": "2026-12-25",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "ie.usst.edu.cn/8800/list.htm",
@@ -403,19 +403,19 @@ window.DISCOVERY = {
     },
     {
       "source": "scholarshipscorner.website/sitemap_index.xml",
-      "count": null,
+      "count": 36,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "voluntouring.org",
-      "count": null,
+      "count": 33,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     }
   ],
   "items": [
