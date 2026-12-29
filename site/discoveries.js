@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2026-12-29T17:02+08:00",
+  "run": "2026-12-29T17:48+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -35,27 +35,27 @@ window.DISCOVERY = {
     },
     {
       "source": "opportunitiesforyouth.org/feed/",
-      "count": null,
+      "count": 1,
       "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/category/conferences/feed/",
-      "count": null,
+      "count": 3,
       "latest": "2026-12-23",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/category/training/feed/",
-      "count": null,
+      "count": 2,
       "latest": "2026-12-24",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "oyaop.com/feed/",
@@ -99,16 +99,16 @@ window.DISCOVERY = {
     },
     {
       "source": "opportunitiesforyouth.org/category/volunteering/feed/",
-      "count": null,
+      "count": 0,
       "latest": "2026-12-21",
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "opportunitydesk.org/feed/",
       "count": 0,
-      "latest": "2026-12-28",
+      "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
       "failedDays": 0
@@ -155,7 +155,7 @@ window.DISCOVERY = {
     },
     {
       "source": "scholarshipunion.com/feed/",
-      "count": 3,
+      "count": 2,
       "latest": "2026-12-29",
       "stale": false,
       "lastOK": "2026-12-29",
@@ -355,19 +355,19 @@ window.DISCOVERY = {
     },
     {
       "source": "fao.sdust.edu.cn/",
-      "count": 2,
+      "count": null,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "www.law.sdu.edu.cn/xysh/tzgg.htm",
-      "count": 0,
+      "count": null,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 0
+      "failedDays": 1
     },
     {
       "source": "opportunitiescorners.com/sitemap_index.xml",
@@ -379,11 +379,11 @@ window.DISCOVERY = {
     },
     {
       "source": "opportunitiesforyouth.org/sitemap_index.xml",
-      "count": null,
+      "count": 34,
       "latest": null,
       "stale": false,
       "lastOK": "2026-12-29",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "opportunitydesk.org/sitemap_index.xml",
