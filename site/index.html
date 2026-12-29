@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>远行计划 · 本硕博海外机会</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="discoveries.js"></script><script defer src="time.js"></script><script defer src="majors.js"></script><script defer src="profiles.js"></script><link rel="stylesheet" href="funding.css"><script defer src="funding.js"></script><script defer src="app.js"></script><link rel="stylesheet" href="calendar.css"><link rel="stylesheet" href="home.css"><script defer src="home.js"></script></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>远行计划 · 本硕博海外机会</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="discoveries.js"></script><script defer src="time.js"></script><script defer src="majors.js"></script><script defer src="profiles.js"></script><link rel="stylesheet" href="funding.css"><script defer src="funding.js"></script><script defer src="app.js"></script><link rel="stylesheet" href="calendar.css"><link rel="stylesheet" href="home.css"><script defer src="home.js"></script><link rel="stylesheet" href="budget.css"><script defer src="budget.js"></script></head>
 <body><header><div class="wrap bar"><a class="brand" href="./index.html"><img width="38" src="favicon.svg" alt="">远行计划</a><nav><button data-start="home">首页</button><button data-mode="all">探索项目</button><button data-mode="fund">资助专区</button><a class="calLink" href="calendar.html">截止日历</a><button data-start="fit">专业匹配</button><button data-mode="web">全球搜寻</button><button data-mode="fresh">每日发现</button><button data-mode="saved">我的收藏</button><button data-mode="news">更新动态</button></nav><button id="help">收录说明</button></div></header>
 <main id="landing" class="wrap" hidden>
 <section class="voyage">
@@ -14,12 +14,40 @@
 <button>寻找适合我的项目　→</button>
 </form>
 <div id="doors"></div>
+<button class="budgetGate" data-mode="budget"><span>¥</span><b>我只有 2,000 元，可以去哪里？</b><em>按预算找项目 →</em></button>
 <button class="fundBanner" data-mode="fund"><b>资助专区</b><span>查申请费、机票垫付和退款条件</span><strong>查看资助等级 →</strong></button>
 <div class="shelf"><h2>精选海外机会</h2><button data-mode="all">全部项目 ↗</button></div>
 <div id="slices"><button data-slice="pick">个人可申</button><button data-slice="soon">即将截止</button><button data-slice="new">近期核对</button><button data-slice="story">往届体验</button></div>
 <div id="showcase"></div>
 <div class="moreHome"><button data-mode="fresh">查看每日发现 →</button><button data-mode="history">往届与下一届 →</button><button data-mode="news">官网更新记录 →</button></div>
 </main>
+<main id="budget" class="wrap" hidden>
+<section class="bHero"><small>远行计划　 /　 出行工具</small><h1>出国预算计算器</h1><p>先算自己要花多少，再看报销前手头的钱够不够。</p></section>
+<section class="bPanel" id="bForm">
+<div class="bGrid">
+<label>自费预算上限 · 元<input id="bLimit" type="number" min="0" value="2000"></label>
+<label>另可垫付 · 元<input id="bFloat" type="number" min="0" value="4000"></label>
+<label>出发城市<select id="bCity"><option>上海</option><option>北京</option><option>广州</option><option>深圳</option><option>成都</option><option>杭州</option><option>其他城市</option></select></label>
+<label>目的地<select id="bPlace"><option value="">全部目的地</option></select></label>
+<label>最早出发月份<input id="bFrom" type="month"></label><label>最晚返回月份<input id="bTo" type="month"></label>
+<label>住宿偏好<select id="bStay"><option value="1">青旅床位</option><option value="1.6">双人合住</option><option value="2.4">独立房间</option></select></label>
+<label>消费水平<select id="bTier"><option value="0">最低</option><option value="1" selected>普通</option><option value="2">宽裕</option></select></label>
+</div><div class="bActions"><span>选择月份后只匹配完整落在假期内的活动，不含往返路程。</span><button class="bGo" id="bFind">帮我寻找海外机会 →</button></div>
+</section>
+<details class="bPanel"><summary>估算依据与汇率　·　2026-12-29 版</summary>
+<p>以下为手动设置的规划假设，不是实时票价、银行汇率或资助承诺。按目的地区域设往返机票、住宿与生活费基准，出发城市调整机场接驳费。最低、普通、宽裕分别按可变费用的 75%、100%、145% 试算。住宿默认天数减一晚。请用实际报价替换，尤其是签证、保险、转机、行李和长住费用。</p>
+<div class="bGrid" id="bRates"></div><p>每单位外币折合人民币。项目的外币申请费按此换算，其他外币可在下方试算后填入明细。</p>
+<div class="bActions"><input id="bForeign" type="number" aria-label="外币金额" value="100" min="0"><select id="bCode" aria-label="币种"></select><strong id="bFx"></strong></div></details>
+<div id="bError" role="alert"></div>
+<section id="bResults"><h2>按预算找项目</h2><div id="bTabs"></div><p id="bTip"></p><div id="bCards"></div></section>
+<section class="bPanel" id="bCalc"><h2>单个项目试算</h2>
+<div class="bGrid"><label>选择项目<select id="bProject"></select></label><label>活动天数<input type="number" min="1" max="3650" id="bDays"></label></div>
+<div id="bNote"></div><div id="bTotals" aria-live="polite"></div>
+<h3>费用明细 · 人民币</h3><p>填整趟行程的总价。主办方直接承担和事后报销分开填，空白代表待核。无该项请填 0。</p>
+<div id="bLines"></div><div class="bActions"><button id="bReset">恢复本项目参考值</button><button class="bGo" id="bCompare">返回推荐列表 ↑</button></div>
+<h3>三档预算与资助情景</h3><div id="bScenarios"></div>
+<p>部分、全额为对照假设，分别覆盖国际机票、住宿和餐饮的 50% 和 100%，不与上方资助叠加。其他支出仍自理。手填金额固定，未修改的可变费用随档位变化。</p>
+<p>自费和垫付分别受限，缺口为两项超限部分之和。更改仅在本页保留，刷新后清空。活动日期及申请条件以当届官网为准。</p></section></main>
 <main id="fund" hidden class="wrap">
 <section class="fundIntro">
 <small>远行计划　 /　 出国费用指南</small>
