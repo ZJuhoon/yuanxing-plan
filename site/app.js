@@ -244,6 +244,15 @@ function news(p){
  return '<article class="news"><h3><button data-open="'+p.id+'">'+p.title+' · '+p.phase+'</button></h3><p>'+sources(p).filter(x=>x.checked&&!x.failed).length+'/'+p.urls.length+' 个来源读取成功　'+(p.failed?'读取失败的来源保留原资料。':'')+(last?'最近变化 '+stamp(last):'')+'</p><p>'+((p.localDate||p.end)?'截止 '+fmt(p)+(p.localDate?'（原公告日期）':'（北京时间）')+(r.deadline?' · 官网提取':' · 人工整理'):'无已确认的统一截止时间')+'</p>'+(p.late?nextHTML(p,true):'')+(r.notice?'<p class="muted">官网时间提示（节选）　'+escapeText(r.notice)+'</p>':'')+'</article>'
 }
 function render(){
+ $('stories').hidden=mode!=='stories'
+ if(mode==='stories'){
+  for(const id of ['personal','landing','library','fund','budget','atlas','versus','apply'])$(id).hidden=true
+  $('apply').dataset.away='1'
+  document.querySelectorAll('[data-mode],[data-start]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)))
+  projects.forEach(refresh)
+  Stories.render()
+  return
+ }
  $('apply').hidden=!['materials','tracker'].includes(mode)
  if(!$('apply').hidden){
   for(const id of ['personal','landing','library','fund','budget','atlas','versus'])$(id).hidden=true
@@ -368,7 +377,7 @@ function reviewsHTML(p){
    return '<button type="button" data-tone="'+t+'" aria-pressed="'+(t===select)+'" '+(count?'':'disabled')+'>'+t+' '+count+'</button>'
  }).join('')+'</div>':''
  const entries=rows.map(r=>'<article data-sentiment="'+escapeText(r.tone)+'" '+(select!=='全部'&&r.tone!==select?'hidden':'')+'><b class="tone">'+escapeText(r.tone)+'</b><strong>'+escapeText(r.author)+'</strong><small>'+escapeText(r.when)+' · '+(r.checked?'自动核对 '+escapeText(r.checked):'人工整理')+'</small><p>'+escapeText(r.summary)+'</p><a href="'+escapeText(r.url)+'" target="_blank" rel="noopener noreferrer">来源 · '+escapeText(r.source)+' ↗</a></article>').join('')
- return '<section id="reviews" tabindex="-1"><h3>往届参与者评价 · '+rows.length+'</h3><p class="muted">'+(rows.length?'以下为个人经历的中文摘要。不同届次、营地与资助条件可能不同。':'暂未找到可核实的亲历评价。')+'</p>'+controls+(rows.length?'<small>自动核对依据搜索返回的原文与署名，不能独立证明身份。零条表示尚未收录。</small>':'')+entries+
+ return '<section id="reviews" tabindex="-1"><h3>往届参与者评价 · '+rows.length+'</h3><p class="muted">'+(rows.length?'以下为个人经历的中文摘要。不同届次、营地与资助条件可能不同。':'暂未找到可核实的亲历评价。')+'</p>'+(rows.length?Stories.panel(p):'')+controls+(rows.length?'<small>自动核对依据搜索返回的原文与署名，不能独立证明身份。零条表示尚未收录。</small>':'')+entries+
  '<div class="contribute"><strong>你参加过这个项目吗？</strong><p>登录 GitHub 后可公开投稿。请保留预填标题，勿附证件或联系方式。投稿经人工核实后才会收录。</p><a href="'+escapeText(submit)+'" target="_blank" rel="noopener noreferrer">分享我的经历 ↗</a><a href="'+escapeText(list)+'" target="_blank" rel="noopener noreferrer">查看社区投稿（未核实）↗</a></div></section>'
 }
 function details(p){
