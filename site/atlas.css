@@ -1,0 +1,45 @@
+header .bar{gap:16px}
+header nav{gap:15px;min-width:0;overflow-x:auto;white-space:nowrap;scrollbar-width:thin;font-size:14px}
+header nav>*{flex-shrink:0}
+.atGate,.atFlex,#atRows{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.atGate{margin-top:16px}
+.atGate button,.atPrimary,#atMore{background:#096650;color:white;border-radius:13px;padding:14px;font-weight:650}
+.atGate button+button{background:#183c3d}
+#atlas,#versus{padding:24px 0 110px;color:#173f37}
+.atTitle,.atFilters,.atActions,#atZones,#atPlaces{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.atTitle,.atActions{justify-content:space-between}
+.atTitle h1{font-size:clamp(25px,3vw,38px);margin:12px 0}
+.atTitle h2{font-size:21px;margin:24px 0 14px}
+.atFilters{margin:14px 0 20px}
+.atFilters select,.atFilters input:not([type=checkbox]){background:white;color:inherit;border-radius:10px;border:1px solid #ccdeda;padding:11px;min-width:0;max-width:100%;font:inherit}
+.atFilters label,.atFilters,#atRows,.vsScroll{font-size:14px}
+.atFilters input[type=checkbox]{width:16px;height:16px;vertical-align:middle;accent-color:#096650}
+.atFlex{grid-template-columns:2fr 1fr;margin-bottom:10px}
+.atWorld{align-self:center;position:relative;aspect-ratio:2;border-radius:20px;background:url(world.svg) center/contain no-repeat,repeating-linear-gradient(#b4dddd55 0 1px,transparent 1px 10%),repeating-linear-gradient(90deg,#b4dddd55 0 1px,transparent 1px 5%),#e5f5f8}
+.atWorld button{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;background:#fff;color:#124c43;padding:7px 11px;border-radius:30px;font-size:14px;box-shadow:0 3px 12px #053c4026}
+#atlas button:disabled,#versus button:disabled{opacity:.55;cursor:default}
+.atSide,#atRows article,.vsScroll{background:white;border:1px solid #d7e7e2;border-radius:18px;overflow:hidden}
+.atSide{padding:15px;align-self:center}
+#atZones,#atPlaces{gap:6px}
+#atPlaces{border-top:1px solid #e1ece6;margin-top:12px;padding-top:12px;max-height:215px;overflow:auto}
+.atSide button,.atAdd,.atNote{background:#edf7f2;color:#156454;font-size:14px;padding:7px 10px;border-radius:9px}
+#atlas .atFlex button[aria-pressed=true],button.atAdd[aria-pressed=true]{background:#076650;color:white}
+#atRows article{display:grid;grid-template-columns:28% 1fr;line-height:1.6}
+#atRows article>div{padding:15px}
+#atRows img{width:100%;height:100%;object-fit:cover;min-height:0}
+#atRows h3{margin:6px 0;font-size:18px}
+#atRows button,.vsScroll button{text-align:left;font-weight:600}
+#atRows p{margin:6px 0}
+#atRows strong,.vsScroll button{color:#08715a}
+.atActions{margin-top:12px}
+#atMore{margin-top:18px;width:100%}
+#vsSelect{flex:1;min-width:200px}
+.vsScroll{overflow:auto;max-height:72vh}
+.vsScroll table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;line-height:1.65}
+.vsScroll th,.vsScroll td{padding:14px;vertical-align:top;border-right:1px solid #dfebe5;border-bottom:1px solid #dfebe5;overflow-wrap:anywhere}
+.vsScroll th:first-child{position:sticky;left:0;width:88px;background:#f2f8f5}
+.vsScroll thead th{background:#dff2ea;position:sticky;top:0;z-index:1}
+.vsScroll thead th:first-child{z-index:2}
+.vsScroll [data-pick]{color:#945030;font-size:13px;margin-top:6px}
+@media(max-width:900px){.atFlex,#atRows{grid-template-columns:1fr}.atWorld button{font-size:12px;padding:5px 6px}.atGate{gap:8px}.atGate button{padding:12px 3px;font-size:14px}#atRows article{grid-template-columns:1fr}#atRows img{height:138px}.atFilters{gap:8px}#vsSelect{flex-basis:100%}.atTitle{gap:4px}.vsScroll th,.vsScroll td{padding:9px}header .bar{gap:6px}}
+.card .atAdd{position:relative;z-index:3;align-self:flex-start;margin:8px 0}
