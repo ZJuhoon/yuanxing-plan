@@ -1,20 +1,20 @@
 window.DISCOVERY = {
-  "run": "2027-01-01T15:05+08:00",
+  "run": "2027-01-02T00:33+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
       "count": 7,
       "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
       "source": "opportunitiescorners.com/feed/",
-      "count": 2,
-      "latest": "2026-12-30",
+      "count": 1,
+      "latest": "2027-01-01",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -22,7 +22,7 @@ window.DISCOVERY = {
       "count": 3,
       "latest": "2026-12-28",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -30,7 +30,7 @@ window.DISCOVERY = {
       "count": 4,
       "latest": "2026-12-30",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -38,7 +38,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2027-01-01",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -46,15 +46,15 @@ window.DISCOVERY = {
       "count": 3,
       "latest": "2026-12-23",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/category/training/feed/",
-      "count": 4,
-      "latest": "2026-12-31",
+      "count": 3,
+      "latest": "2027-01-01",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -62,15 +62,15 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2027-01-01",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
       "source": "www.opportunitiescircle.com/feed/",
       "count": 1,
-      "latest": "2026-12-31",
+      "latest": "2027-01-01",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -78,7 +78,7 @@ window.DISCOVERY = {
       "count": 2,
       "latest": "2026-12-28",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -86,7 +86,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2027-01-01",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -94,7 +94,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -102,15 +102,15 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-30",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
       "source": "opportunitydesk.org/feed/",
       "count": 0,
-      "latest": "2026-12-31",
+      "latest": "2027-01-01",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -118,7 +118,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-11",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -126,7 +126,7 @@ window.DISCOVERY = {
       "count": 2,
       "latest": "2026-12-27",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -134,7 +134,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-09",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -142,7 +142,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-18",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -150,15 +150,15 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
       "source": "scholarshipunion.com/feed/",
-      "count": 1,
+      "count": 0,
       "latest": "2027-01-01",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -166,7 +166,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-18",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -174,7 +174,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-22",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -182,7 +182,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-28",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -190,7 +190,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-25",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -198,7 +198,7 @@ window.DISCOVERY = {
       "count": 2,
       "latest": "2026-12-18",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -206,15 +206,15 @@ window.DISCOVERY = {
       "count": 4,
       "latest": "2026-12-10",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
       "source": "www.scambieuropei.info/feed/",
       "count": 1,
-      "latest": "2026-12-31",
+      "latest": "2027-01-01",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -222,7 +222,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-29",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -230,7 +230,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-07",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -238,7 +238,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-28",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -246,7 +246,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -254,7 +254,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-16",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -262,7 +262,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-15",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -270,7 +270,7 @@ window.DISCOVERY = {
       "count": 5,
       "latest": "2026-11-15",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -278,15 +278,15 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-10-27",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
       "source": "www.touteleurope.eu/feed/",
-      "count": 0,
+      "count": 1,
       "latest": "2027-01-01",
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -294,7 +294,7 @@ window.DISCOVERY = {
       "count": 5,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -302,7 +302,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -310,7 +310,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -318,7 +318,7 @@ window.DISCOVERY = {
       "count": 2,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -326,7 +326,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -334,7 +334,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -342,7 +342,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -350,7 +350,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -358,7 +358,7 @@ window.DISCOVERY = {
       "count": 2,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -366,7 +366,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -374,7 +374,7 @@ window.DISCOVERY = {
       "count": 45,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -382,7 +382,7 @@ window.DISCOVERY = {
       "count": 34,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -390,7 +390,7 @@ window.DISCOVERY = {
       "count": 18,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -398,7 +398,7 @@ window.DISCOVERY = {
       "count": 18,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -406,7 +406,7 @@ window.DISCOVERY = {
       "count": 36,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     },
     {
@@ -414,7 +414,7 @@ window.DISCOVERY = {
       "count": 35,
       "latest": null,
       "stale": false,
-      "lastOK": "2027-01-01",
+      "lastOK": "2027-01-02",
       "failedDays": 0
     }
   ],
@@ -494,8 +494,8 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
-      "contentId": "be980d9a7b5a87c51e99b032d25150d0da26935c677a4a64931525294956279e",
+      "checked": "2027-01-02",
+      "contentId": "25da3b697b7b22db29b33801704c4a141b4051c846b6170fabf0dd64d26776d7",
       "found": "2026-12-27"
     },
     {
@@ -877,7 +877,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "e5895f35d3d9944b3f6f5b652765013f739dec3f8aaefcfd60675410260df903",
       "found": "2026-12-28"
     },
@@ -1021,7 +1021,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "53341e4ca83999c217a95c60dbbc1d0cb205c675364de8250a3f1559b49146b5",
       "found": "2026-12-31"
     },
@@ -1182,7 +1182,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "b183f3e55795a659be01f4a29c29fe75342533a102717b361da9b41615b983f3",
       "found": "2026-12-27"
     },
@@ -1289,7 +1289,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "1ce4ed1f2aa0d15e209fde1ad8f5fe5a58dde953fb3daa2256abff73ad0bf44b",
       "found": "2026-12-31"
     },
@@ -1363,8 +1363,8 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
-      "contentId": "0d60fcb0def86b72408c16e12cc1deee6af0b8ce531dae863ccddeee2c4232c5",
+      "checked": "2027-01-02",
+      "contentId": "6dc2d90904ce122791cfd73efea4d58c71778b8a2e8405854bcc2fab347002fe",
       "found": "2027-01-01"
     },
     {
@@ -1488,7 +1488,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "93d566013f6d4b9ec5b4852442964db438732559106992708036b852803fc07c",
       "found": "2026-12-27"
     },
@@ -1517,8 +1517,8 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2027-01-01",
-      "contentId": "81d3011f2326c6b6f71dbc764feabc9a5169e04021f34f7ec3c31823204de938",
+      "checked": "2027-01-02",
+      "contentId": "fa18a936b1e513f3bd10c9ee35b15d6281cae33883d38f39ce9c31240b8a835f",
       "found": "2026-12-27"
     },
     {
@@ -1541,7 +1541,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "08df008676f9a8b887a6109f8c54f042966c61ea12972905c0a6e50d93975155",
       "found": "2026-12-27"
     },
@@ -1589,8 +1589,8 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
-      "contentId": "a7cba9d9870acf79df8572be75335ab5c1fe19a49275efd587183a661482cd79",
+      "checked": "2027-01-02",
+      "contentId": "57c908e768a4ab596b9cb0daac38c2a0ad7dfc9367c9fd79ea32d3ccc33c9bd0",
       "found": "2027-01-01"
     },
     {
@@ -1613,7 +1613,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "176b7eb07a083d6b3098f78ebca23605c8f0f12a9f25845bb9dcd8e26e3c673f",
       "found": "2026-12-28"
     },
@@ -1676,6 +1676,30 @@ window.DISCOVERY = {
       "found": "2026-12-27"
     },
     {
+      "title": "Les capitales européennes de la culture",
+      "url": "https://www.touteleurope.eu/societe/les-capitales-europeennes-de-la-culture/",
+      "source": "touteleurope.eu",
+      "published": "2027-01-01",
+      "kind": "文化交流",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": false,
+      "meals": false,
+      "round": false,
+      "checked": "2027-01-02",
+      "contentId": "c69457e688c1cb263629c4440a7b21af657aef4696c72c834feff533cc4f416a",
+      "found": "2027-01-02"
+    },
+    {
       "title": "NRICH International Cultural Heritage Cooperation 2027: ICPC Call for Applications Opens in South Korea",
       "url": "https://opportunitiesforyouth.org/2026/12/30/nrich-international-cultural-heritage-cooperation-2027-icpc-call-for-applications-opens-in-south-korea/",
       "source": "opportunitiesforyouth.org",
@@ -1695,7 +1719,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "38ea0d7f509c0c296ede0df9a4cbe0492ae852b3c32e6892b22043063647c676",
       "found": "2026-12-31"
     },
@@ -1719,7 +1743,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "e0a90f35090620db3c20ba4b9b1732be4d9290a3fa2d94389aa3f804512755f3",
       "found": "2026-12-31"
     },
@@ -1796,7 +1820,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "6f33db9b7a81fce0418117aa6c32784ef3d4243d8f5948925db21b468917d797",
       "found": "2026-12-28"
     },
@@ -1820,7 +1844,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "0d33b5ba6a45d1b8e95ca955cf05803a4095eb50446b943e8b50d88915855a56",
       "found": "2026-12-28"
     },
@@ -1868,7 +1892,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "0687438c6028f883f40707dc0c4d666f47d5a0236424fd38a79b9a098da75732",
       "found": "2026-12-28"
     },
@@ -1892,7 +1916,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "46b2c2eadf32ec0963c17a3ac5e2070ada6dc2c3c3e1f1075f1cfd92a729b141",
       "found": "2026-12-28"
     },
@@ -1916,7 +1940,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "0f2ac1b6feef40920e708955f3108e6c1f350cd53bf8ffbca593f32be8a9e508",
       "found": "2026-12-28"
     },
@@ -1964,7 +1988,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "5f4306959a24ebcd9f9b3d1dd37176bd76ac2c4fd88b612bc8eb250316d21c37",
       "found": "2026-12-27"
     },
@@ -1988,7 +2012,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "cf54e503b9ddf47eddafb53823cc9d032efe5d1a439f375e118d41b053f04cd7",
       "found": "2026-12-28"
     },
@@ -2012,7 +2036,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "a6cf0de075c2fc749e8ca942f01c89bae6b93201d52020f773e83d57dd5c1780",
       "found": "2026-12-28"
     },
@@ -2036,7 +2060,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "9d7b44dc02488f6717a07c25ee72e8f07657218735a881538efca2f604b651c9",
       "found": "2026-12-28"
     },
@@ -2060,7 +2084,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": true,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "19306b16823b6b27a0fe901cc9c8e1795fc8ef61e8b32e9be53d622192662df3",
       "found": "2026-12-28"
     },
@@ -2084,7 +2108,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "333cc125033749569220dab976140d792224601dc2cb1e4b81100934f0613fd0",
       "found": "2026-12-28"
     },
@@ -2108,7 +2132,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "contentId": "54ba309e83822ed4d6e824e49582d5fb68668a09dfa302391188a0ef23292d01",
       "found": "2026-12-28"
     }
@@ -2141,9 +2165,9 @@ window.DISCOVERY = {
     }
   ],
   "scan": {
-    "candidates": 66,
+    "candidates": 67,
     "merged": 1,
-    "held": 54,
+    "held": 55,
     "campus": 10
   },
   "upcoming": {},
