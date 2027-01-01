@@ -1,0 +1,41 @@
+@media(min-width:901px){.atGate{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#trip{padding:24px 0 110px;line-height:1.6;color:#173e37;font-size:15px}
+.trHero,.trSetup,.trRow,.trItem,#trCustom{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.trHero{background:linear-gradient(104deg,#dcf3e9,#f9f0d6);padding:26px 34px;border-radius:22px}
+#trip h1,#trip h2,#trip h3,#trip p{margin:6px 0}
+#trip h1{font-size:clamp(24px,3vw,38px);line-height:1.3}
+#trip small{display:block;color:#536d65;font-size:13px;font-weight:400}
+#trRing{width:110px;aspect-ratio:1;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(closest-side,#fff 82%,transparent 84%),conic-gradient(#097051 var(--pct),#d6e3d9 0)}
+#trRing b{font-size:20px}
+#trip button,button.trLink,#trip a{color:#08644e;font-weight:600;font-size:14px;padding:7px 8px}
+#trip a{display:block;padding-left:0}
+.trSetup,#trCustom{flex-wrap:wrap;align-items:flex-end;margin:18px 0}
+.trSetup label:first-child,#trName{flex:1;min-width:0}
+#trip select,#trip input:not([type=checkbox]),#trip textarea{width:100%;min-width:0;max-width:100%;background:white;padding:11px;border:1px solid #cbded7;border-radius:10px;color:inherit;font:inherit;font-size:14px;box-sizing:border-box;display:block}
+#trip input[type=checkbox]{accent-color:#076651;width:17px;height:17px;flex:none;vertical-align:middle}
+#trip #trExport,#trCustom button{background:#09664f;color:white;border-radius:11px;padding:12px 16px}
+.trGrid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px}
+#trTasks section,.trGrid aside>*{padding:18px 21px;border-radius:16px;background:#fff;border:1px solid #d8e7e0;margin:14px 0;overflow-wrap:anywhere}
+#trTasks h3{color:#07644e}
+.trItem{border-top:1px solid #ebf1ee;padding:12px 0}
+.trItem label{display:flex;gap:10px;cursor:pointer;min-width:0}
+.trItem>div{flex:none}
+#trip .trItem button{font-size:13px}
+.trItem.done b,.trItem.skip b{color:#648075;text-decoration:line-through}
+.trItem.skip{opacity:.75}
+#trip #trPhase{width:auto}
+#trip textarea{min-height:125px;margin:10px 0}
+#trip #trClear{color:#964e31}
+#trStatus{font-size:13px;color:#09654e}
+@media(max-width:800px){
+.trGrid{display:flex;flex-direction:column;gap:4px}
+.trHero{padding:16px;gap:6px}
+#trRing{width:80px}
+#trRing b{font-size:15px}
+#trClock{font-size:13px}
+.trSetup label:first-child,#trip #trName{flex-basis:100%}
+.trSetup label{flex:1;min-width:0}
+#trTasks section,.trGrid aside>*{padding:13px}
+.trItem{gap:4px}
+.trItem>div button{display:block}
+}

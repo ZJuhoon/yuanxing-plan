@@ -152,7 +152,7 @@ Best regards,
   if(!r){$('apDetail').innerHTML='<h2>开始你的第一份申请</h2><p>选择项目后，逐项核对申请材料、设置下一步日期，再记录提交和面试进度。</p><button data-mode="atlas">去全球地图选项目 →</button>';return}
   $('apDetail').innerHTML=`<small>${p?h(p.place+' · '+p.phase):'项目已不在当前库，保留本地记录'}</small><h2>${h(r.name)}</h2>
   <div class="apRow"><strong>${p&&(p.end||p.localDate)?'截止 '+h(fmt(p))+(p.localDate?'（公告日期）':'（北京时间）'):'截止时间待核实'}</strong>${p?'<button data-open="'+h(active)+'">项目详情 ↗</button>':''}</div>
-  <div class="apPair"><label>申请进度<select id="apStage">${options(stages)}</select></label><label>下一步日期<input type="date" id="apDate" value="${h(r.date)}"></label></div>
+  <button class="trLink" data-trip="${h(r.id)}">打开此项目的出国准备清单 →</button><div class="apPair"><label>申请进度<select id="apStage">${options(stages)}</select></label><label>下一步日期<input type="date" id="apDate" value="${h(r.date)}"></label></div>
   <label>下一步与备注<textarea id="apMemo" maxlength="5000" placeholder="例如：周五之前联系推荐人，确认面试时区">${h(r.note)}</textarea></label>
   <div class="apRow"><h3>材料清单 · <span id="apDone"></span></h3><button id="apWrite">准备英文材料 →</button></div>
   <small>以下是通用建议，可按官网要求删改。勾选仅记录本地进度。</small>
@@ -228,7 +228,7 @@ Best regards,
   if(name==='tracker')track();else material()
   notice(storage?'草稿和进度自动保存在本机。':'本机存储不可用，请及时导出备份。')
  }
- return {show,button:p=>'<button class="apMain" data-apply="'+h(p.id)+'">'+(data.records.some(r=>r.id===p.id)?'查看申请进度':'＋ 加入我的申请')+'</button>'}
+ return {show,applications:()=>data.records.map(({id,name,stage})=>({id,name,stage})),button:p=>'<button class="apMain" data-apply="'+h(p.id)+'">'+(data.records.some(r=>r.id===p.id)?'查看申请进度':'＋ 加入我的申请')+'</button>'}
 })()
 // Minimal uncompressed OOXML package. No external converters or uploads.
 function applicationWord(title,text){
