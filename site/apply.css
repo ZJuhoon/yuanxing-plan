@@ -1,0 +1,54 @@
+#apply{padding:22px 0 110px;color:#173e37;font-size:15px;line-height:1.65}
+#apply [hidden]{display:none!important}
+#apply h1,#apply h2,#apply h3{margin:6px 0 12px;line-height:1.35}
+#apply h1{font-size:clamp(25px,3vw,38px)}
+#apply h2{font-size:22px}
+#apply small,#apply footer{color:#496a62;font-size:13px}
+.apHead,.apRow,.apBar,.apTabs,#apNew,#apTasks>div{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.apHead{background:linear-gradient(105deg,#def4e8,#eef4e3);padding:22px 26px;border-radius:20px;margin-bottom:22px}
+.apTabs{padding:5px;background:#fff;border-radius:14px;gap:3px}
+#apply button,.apMain{color:#076951;font-weight:600;font-size:14px;padding:9px 12px;border-radius:10px}
+#apply button.apMain,button.apMain,#apply .apTabs [aria-pressed=true],#apDocs button[aria-pressed=true]{background:#086852;color:white}
+dialog .apMain{margin:5px}
+#apply button:disabled{opacity:.45}
+.apGrid{display:grid;grid-template-columns:minmax(0,32%) minmax(0,1fr);gap:24px;align-items:start}
+.apPaper,#apStats>div,#apList button,#apDocs button{background:white;border:1px solid #d8e7e0;border-radius:16px;padding:22px;min-width:0;overflow-wrap:anywhere}
+#apDetail{scroll-margin-top:105px}
+#apply input:not([type=checkbox]),#apply select,#apply textarea{font:inherit;font-size:14px;color:#183f37;padding:10px;border:1px solid #cedfd8;border-radius:10px;max-width:100%;min-width:0;background:white;box-sizing:border-box}
+#apply label{display:block;font-size:14px;font-weight:600;min-width:0}
+#apply label select,#apply label input[type=date],#apply textarea{display:block;width:100%;margin:5px 0 14px;font-weight:400}
+#apply textarea{resize:vertical;min-height:85px}
+#apply #apText{height:390px;line-height:1.7;background:#fffef9;font:16px/1.7 Georgia,serif;padding:18px}
+#apStats,.apPair{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.apPair{grid-template-columns:1fr 1fr;margin-top:15px}
+#apStats>div{font-size:14px;padding:12px 20px}
+#apStats strong{display:block;font-size:26px;color:#126d57}
+.apBar{margin:20px 0}
+#apChoose,#apNew input{flex:1}
+#apDocs button,#apList button{display:block;width:100%;text-align:left;margin-bottom:10px;padding:15px}
+#apList button[aria-pressed=true]{border-color:#198568;background:#ecf8f2}
+#apList b{display:block;font-size:16px;margin:5px 0}
+#apList progress{width:55%;height:10px;accent-color:#047054}
+#apTasks>div{border-bottom:1px solid #edf2ee;flex-wrap:nowrap}
+#apTasks label{display:flex;gap:9px;align-items:center;cursor:pointer;font-weight:400}
+#apTasks input{width:17px;height:17px;flex:none;accent-color:#076951}
+#apTasks input:checked+span{color:#607a70;text-decoration:line-through}
+#apNew,#apply footer{margin-top:18px}
+#apply #apDelete{color:#975943;margin-top:15px}
+#apNotice{color:#076951;font-weight:600}
+#apply footer .apRow{justify-content:flex-start}
+@media(min-width:901px){.atGate{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:800px){
+.apGrid{grid-template-columns:minmax(0,1fr);gap:16px}
+.apHead,.apPaper{padding:15px}
+#apDocs{display:flex;overflow:auto}
+#apDocs button{flex:none;width:auto;padding:10px}
+#apMaterials aside .apPaper{display:none}
+#apStats{gap:6px}
+#apStats>div{padding:9px 4px;font-size:12px;text-align:center}
+#apStats strong{font-size:21px}
+#apQuery,#apChoose{flex-basis:100%;width:100%}
+#apList{max-height:265px;overflow:auto}
+.apPair{grid-template-columns:1fr;gap:0}
+#apply button{padding:8px}
+}
