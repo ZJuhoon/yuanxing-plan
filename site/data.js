@@ -13,7 +13,7 @@ window.CATALOG = {
     "added": 3,
     "errors": 0
   },
-  "run": "2027-01-01T13:50+08:00",
+  "run": "2027-01-01T14:40+08:00",
   "projects": [
     {
       "id": "hlf",
@@ -7097,12 +7097,12 @@ window.CATALOG = {
   "logs": {
     "https://www.heidelberg-laureate-forum.org/forum/14th-hlf-2027/": {
       "hash": "4af526fa42028725d7bbbc701056663874e25a3dd6fb8f423222eb032ba10617",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.heidelberg-laureate-forum.org/young-researchers/faq/": {
       "hash": "0be96923123e302376ea92d0c2c7f6254df319c6b2ea007ca7c70664078ccea5",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.merckgroup.com/en/research/open-innovation/innovation-cup.html": {
@@ -7110,142 +7110,142 @@ window.CATALOG = {
     },
     "https://cbs.riken.jp/en/summer/index.html": {
       "hash": "ca2dc8ffb7a55333fb92586c6b26fb2a28da7fdd63d90dfcaf593e177e522c62",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://cbs.riken.jp/en/summer/before-applying.html": {
       "hash": "80be93a3589c3dc3d04d6f1527ac67b3bc5418a388a5ea0e55b7a9318a92e898",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://cbs.riken.jp/en/summer/apply.html": {
       "hash": "05dca2184b7ecce803e7ffba9ece2cd067e94a189fcc1b9f0fa5975a2ecd3819",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://kindlingglobalsummit.com/": {
       "hash": "14bc3ee9c4364e3d94695518f5bcb50319d068b2a268067797d6d72c58045225",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2027-01-01T10:57+08:00"
     },
     "https://kindlingglobalsummit.com/terms-of-application": {
       "hash": "0791ba6a19906c9ec7d345087afdfda849c219576e9b75674887a9087cd7d913",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://kindlingglobalsummit.com/blog/applications-open": {
       "hash": "f5f5aa0457d9b5c81afdc23278972f21b6eca5038e134fd9e3b15155cf93fbc4",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.allhandsandhearts.org/volunteer/": {
       "hash": "a3a821098b3b6d30a0f2f5293675aed2be0951da8c2cb1d1c067e4d20d63f528",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://thecda.co/european-youth-summit-2027-madrid/": {
       "hash": "562bb2e2230592c050286c0507a10dae955b4fa637d8f615c099d18e7262e700",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2027-01-01T10:57+08:00",
       "notice": "DEADLINE IN Days Hours Minutes Seconds Summit dates 13–16 April 2027 Location Madrid, Spain"
     },
     "https://theogpd.org/gcs-2027/": {
       "hash": "1dec55b2cf42820c4e6282d0c5af98ddbc5c6a9bfa9b34fed8f28b967bebbb5d",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Deadline APR 10 000 Days 00 Hours 00 Minutes 00 Seconds Application Deadline April"
     },
     "https://thecgad.org/european-diplomacy-summit-2027/": {
       "hash": "77b6847ee3ce9fcea4e4086abd9b1bb900319f5c5bcc57d326170137dd65c467",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Deadline 26 February 2027 Dates 23–26 April 2027 Host city Brussels, Belgium Delegate seats"
     },
     "https://hansenleadershipinstitute.org/apply-now/": {
       "hash": "d81dfff26478177725a63228e095686bb98c1ba1ed534e717988d6d3984b6a17",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "deadline": "2027-01-15T23:55:00-08:00",
       "notice": "deadline is 11:55 PM Pacific Time on March 15, 2027. Apply now !"
     },
     "https://hansenleadershipinstitute.org/faq/": {
       "hash": "1526dbbce0222d01181fcb5a3f48e4b0c55411cef9e59f094090856fd3d13b3f",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://apngcamp.asia/19/index.html": {
       "hash": "89521b0fb421b24fe8f39480267bd12dabae653071de30eefff9703fdbab887e",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Applications Open Friday, 11 December 2026 Fellowship Applications Close Monday, 4 January 2027 Review"
     },
     "https://fellowship.apnic.net/": {
       "hash": "f87798fef3c1c38585f1509719c09bcfeee1be49f614a2103c0a8cc385231c30",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://fellowship.apnic.net/faq": {
       "hash": "9720ea5fe7991ccbe125488e1d3b16c4c00a273d929f8bf68097caba63456bc3",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.apnic.net/about-apnic/corporate-documents/documents/corporate/apnic-service-region/": {
       "hash": "a2ed1da6f066b8be0b019bd883af9f1475d2bac7e8428bbbf9aa45aca7cb9459",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://symposium.org/initiatives/global-ideas-competition/": {
       "hash": "f70ef87f9c037842622687f5e5a001333dc73dad77cfabd23ccb08ac236a3d09",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "deadline": "2027-02-01T23:59:00-12:00",
       "notice": "DEADLINE: 1 FEBRUARY 2027 For any unanswered questions please contact us via e-mail at"
     },
     "https://www.fastretailing.com/employment/en/uniqlo/graduate/gmp/": {
       "hash": "307858f8966222d9c8ba5bde59c78ec509985c9d9ee3d0c0a2e3df7efd06713e",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "deadline": "2027-02-28T09:00:00+09:00",
       "notice": "Deadline: 28 February GLOBAL MANAGEMENT PROGRAM 2027 Fast Retailing Global Headquarters, Tokyo ["
     },
     "https://www.bergwaldprojekt.ch/en/haslen-dry-stone-walls-gl": {
       "hash": "e0a27fd80bc665f2848f3fec732dec1d0ceaa3c96771d3caaa60f83410a04465",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/worth-knowing-frequently-asked": {
       "hash": "4f439925e0e475e0cbaa74baf849076249b84d114d76b935eb3a2c0873e69323",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://visitfaroeislands.com/en/closedformaintenance/sign-up-for-closed-for-maintenance": {
       "hash": "a655743db78f2a5aa6ad1400da8c2564f14960c9e34f08ef07cc9606df044722",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://visitfaroeislands.com/en/closedformaintenance": {
       "hash": "2e57b5b8679f495d71cd2a9e3de38ffeb1f687aec988141e39b30cf18f89b9ff",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.unv.org/become-volunteer/volunteer-abroad": {
       "hash": "d1bbd531346ecbe13abaa8f90850bab448fce66725a31aa36feddb2a53feb225",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://explore.unv.org/cos/": {
       "hash": "cdd6c0e9ba7ab4107cdb8661904437190b9b8d933dc5280623b4847e98a723ce",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.unv.org/member-states/china": {
       "hash": "a711920fc6e82e92c7ac582b1fa39e0c769cce16e4e301730dc9e29428b99c90",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://wwoof.net/": {
       "hash": "1ef5ccf34e95fb7ef62ee05cde59ea641bad112f5515130a61b44c274cc18353",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2027-01-01T10:57+08:00"
     },
     "https://help.wwoof.net/hc/en-us/articles/16654294014365-Is-there-an-age-limit-for-WWOOFing": {
@@ -7256,22 +7256,22 @@ window.CATALOG = {
     },
     "https://volunteer.2027istanbul.org/": {
       "hash": "b9a4ad27951af2424b8248f0e441a1160d8696586258ee945e5744e3073c52db",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.icann.org/en/fellowship/how-to-apply": {
       "hash": "9f9829f57f493db4432c43bab378f5dc82af4a3a018eb15164732afda7ef653c",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.icann.org/en/fellowship/program-terms-and-conditions": {
       "hash": "18a3d8706cc20bdae88d74826b7934a06e67720bc9ced9270f794af00eb2491c",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.icann.org/en/nextgen/how-to-apply": {
       "hash": "e08ba3d83223eae7c88e3eb36c45352e5a74eaba29bfea3151c608a77dbaf8d9",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://iasociety.org/scholarships": {
@@ -7279,7 +7279,7 @@ window.CATALOG = {
     },
     "https://www.iasociety.org/sites/default/files/hivscience2027/GENEVA-2027_Terms-conditions_scholarships.pdf": {
       "hash": "4220e9e564bf9687b2f83cc94fcc2d628b30273290d64c2db8205431c7abe21c",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.iasociety.org/conferences/hivscience2027/about/key-dates": {
@@ -7287,24 +7287,24 @@ window.CATALOG = {
     },
     "https://ayfnhq.org/funded-track-spring-japan-culture-camp-2027/": {
       "hash": "a96cfd132164c637905150ef74a4f2fe9334214dcec7e07252cfd80680a1ac36",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Deadline of submission: 15 January 2027 STEP 3 STEP 4 Announcement of phase 1"
     },
     "https://ayfnhq.org/fully-funded-vs-self-funded-japan-camp-2027-spring-winter/": {
       "hash": "550bcc90b342355b0abfcbbe95f73a1a5a03ac142b26537a8c084777308c6774",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://internationalvolunteerfellowship.org/international-volunteer-fellowship-azerbaijan-2027/": {
       "hash": "9d7a7869a32986132d383bba15fc9830a32ab58f311e105d10d5c3002f3b7642",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Applications now open Apply for a Fully Funded Cultural Exchange Opportunity 120 Scholarships 15"
     },
     "https://internationalvolunteerfellowship.org/fullyfunded/": {
       "hash": "e5f33bd6ae3b9115e684cc78e8a6f15019fc0c6cb16203c2d83de98b54d20fe7",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2026-12-29T12:18+08:00"
     },
     "https://tyen.tcs-asia.org/": {
@@ -7314,9 +7314,9 @@ window.CATALOG = {
       "failed": true
     },
     "https://admissions.kaust.edu.sa/study/internships": {
-      "hash": "94d0e820d2c46979c22c4cc64328dfb2926700c47a7a706efac5d15802baf0c3",
-      "checked": "2027-01-01T13:50+08:00",
-      "changed": "2026-12-30T10:52+08:00"
+      "hash": "29f87a721f5bdf55910c370b37cf1bae96520df4136840473926d92896c59e5d",
+      "checked": "2027-01-01T14:40+08:00",
+      "changed": "2027-01-01T14:40+08:00"
     },
     "https://www.oist.jp/admissions/research-internship/apply-research-internship": {
       "hash": "ade1a3b90afa0d3faf6cf14958b44f03edb4f18daa6ad3b80a72ee2f43616480",
@@ -7334,30 +7334,30 @@ window.CATALOG = {
     },
     "https://turkiyeburslari.gov.tr/fulltimeprograms": {
       "hash": "777bb16a4ae8b890f491ad4861102c36b0af97564c34ddd20c61e20f8124ba17",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "phase": "按年度招募"
     },
     "https://turkiyeburslari.gov.tr/scholarshipsprograms": {
       "hash": "b3bed0b9db3d0fd690abc924de69473cc7cdfbcf6d335b4a089b4e61d2d963ba",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027": {
       "hash": "eff9ba7aade2164939ebfdfe07362bfcb30a30af8c6be6bfec6d79c41bef4632",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "deadline": "2027-01-21T23:59:00+01:00",
       "notice": "Before 21/01/2027 at 23:59 (Geneva Time)"
     },
     "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters": {
       "hash": "ad8d989c02f256cb731fbfd382e23a3958a34615562cbc470b203ba88e26adc7",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://summer.epfl.ch/": {
       "hash": "b20c67cc68e242cbb4420270fd66d9685e85723a0bc321820c649fb5b9894c42",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "nextDeadline": "2027-11-28T23:59:00-12:00",
       "upcoming": {
@@ -7370,213 +7370,213 @@ window.CATALOG = {
     },
     "https://www.worldnomads.com/create/scholarships": {
       "hash": "90abc36122668ce7e822bc1f4ef74bc398771e73935faccafa3e3d92f108fa36",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.worldnomads.com/create/scholarships/photofilm/2024/faq": {
       "hash": "d82b3d2e65703d14a8930af19f4734ad781e5ae47d6f6008a9be6503e02836ff",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.worldnomads.com/create/scholarships/photofilm/2024/terms": {
       "hash": "4469a24c8c9d7686beef1253e0b6d3adce776d605be45882c364a6bc42e55bff",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/trin-gr": {
       "hash": "d2e58ecd245dc99e85bf9a198e0da0357ea698d3bd54501d1bf01aa32efb4f0d",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/val-calanca-gr": {
       "hash": "07144d47b7b4eed164f0f1cfc8c34796957f27ab97f26386b414dfd3a9b8c62f",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/biasca-ti": {
       "hash": "3f478e0e18bc6f7bb2a823c1a03a9b2432c299cc2737222bd5f09737dd3a02a1",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2026-12-29T12:18+08:00"
     },
     "https://futureactionsummit.org/": {
       "hash": "2996068eec52c6b70fabd43cb68f0f9b7f534c531379ec762d4b8dd2b40566fb",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2026-12-31T10:52+08:00",
       "notice": "deadline: 5 January 2027 Apply by 5 January 2027 Days Hours Minutes Seconds Empowering"
     },
     "https://thecgdl.org/ydf2027/": {
       "hash": "5dded98bcdccabc3fff10150c0daed37c21fe08d4664b88950980eb029618f8f",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2026-12-31T10:52+08:00",
       "notice": "applications open until March 15, 2027 Applications open Apply now → info@thecgdl.org Apply Now"
     },
     "https://thecgdl.org/refund-policies/": {
       "hash": "deb88cf3c215e74a7dac710e0f4b37678206081c0c54ae0b22e5b7b6d9d4ae75",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.worldphoto.org/sony-world-photography-awards/single-image": {
       "hash": "47506247caeab5b78d5ecf0e9c3bde555feb2bff1f3be85621ef4163cabb94ae",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "eligibility criteria Deadline is 5 January, 2027 at 16.00 GMT Want to enter more"
     },
     "https://www.worldphoto.org/sony-world-photography-awards/series": {
       "hash": "ad5579b182c33b9a837658d9775268516630ccdcc206e396e1e9202ccbd1c454",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "eligibility criteria Deadline is January 12 2027 at 16.00 GMT PRIZES Overall winner Category"
     },
     "https://www.worldpressphoto.org/contest/2027": {
       "hash": "231366a9eb638d696f8d660218524f7aae6eeed317e505a2d38eef8c922ec0f3",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.worldpressphoto.org/contest/how-to-enter": {
       "hash": "85b8cb646e274d26c3d7ab3b9d4a1c86535df3a1d81b77742b78b5ece6b88105",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.worldpressphoto.org/contest/entry-rules": {
       "hash": "47c10921379eb80487a28f41b6338ad8f2f7d38c3e5119d85203f87659396ebd",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://amgenscholars.iiit.ac.in/details.html": {
       "hash": "bc8269bc237aad6c1809241261e4d1ba5e4cd86c091902566bba59efa56612db",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://amgenscholars.iiit.ac.in/": {
       "hash": "732eaf17ec043adf9b03ff152fc29d0e99dd30f1dfba0e778685a7df278549e6",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://amgenscholars.iiit.ac.in/faqs.html": {
       "hash": "73e0bcefda5b866cea320b9046c0f31dacbe84713ad847b70444b5c28c9c13b2",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://amgenscholars.com/asia-program/": {
       "hash": "ae865dc7b7a2733f49c15eff53dc4b2da8a97d357c555fa5838bde78fe03a683",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.u-tokyo.ac.jp/en/prospective-students/amgen_program.html": {
       "hash": "2d8ade9e085c5732d739acd932ecc125bb8d53a76b26c35026ac0dfd76f6a98c",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Deadline 3 p.m. on February 1, 2027 (JST) Screening Result Middle to late March"
     },
     "https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars": {
       "hash": "7a8d824b94142ef7155c517069a7c478f5bc14036c73101b085b0be2cafa0973",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Application Opens: November 1, 2026 3PM JST * Online Application Closes: February 1, 2027"
     },
     "https://amgenscholars.com/university/national-university-of-singapore/": {
       "hash": "425edef65c8f752fdc98af8f9c436dd6d9561eebc8e923befc6500871e6ae555",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "DEADLINE: 1 February 2027 Apply to be an Amgen Scholar Applications to be an"
     },
     "https://training.vbc.ac.at/how-to-apply/": {
       "hash": "19d9bc7404c0297877cf31c1ae4dc0aee3c59586b5778af29d1a208f2106c12e",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Closing Dates 2027 Call The portal opens for applications on 17 November 2026 Applications"
     },
     "https://training.vbc.ac.at/summer-school/housing/benefits/": {
       "hash": "85208e16daf26d2fa4214da2325263cb934a6131dec884b0bddc1621f3a2aab0",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://training.vbc.ac.at/summer-school/application-faqs/": {
       "hash": "5fb709a98e935de31c468b499b585abab6993821561e3ccaf193389e181b0eb3",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/": {
       "hash": "47b2f59655a7ed7a307706ad3aa1cb3a0c6b5433f523d83f7c30872b82518caf",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Before 21/01/2027 at 23:59 (Geneva Time)"
     },
     "https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme": {
       "hash": "5fb61e50df3f47f6e06179d289c6b8e65c81587e876eac8d70d4f0cbe69530f7",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Deadline: 31 January 2027 23:59 (UTC+2) Projects posted on Dec 14, 2026 Image: Matti"
     },
     "https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme": {
       "hash": "64ee94d7889ffbd28125c29ff775ccf035f3da47eeb7cb585881f55982fae1c2",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://kai-x.kaist.ac.kr/experience-internship": {
       "hash": "a0c4c75826636bc6ffc1c1564ec0016a7e2212e8254369ba535991f741059940",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/montafon-sankt-gallenkirch": {
       "hash": "794129e9a2b8ba33c6f1d314f24c841eeb8b2e475ae27735665d87c5e79a7693",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/montafon-rellstal": {
       "hash": "1ba77f7fe575fac0c3ad91b32e745a1328a76b0303f774a4f15690568b637209",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/schaan-matona-fl": {
       "hash": "f97ae602815c09f1e46041af82fdaac2e44847c9609c0b9e1d87c1996639e448",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/schaan-alpila-fl": {
       "hash": "89df8808ece1a204886c20ff659839a042a8aec919748365a2952876fb09469b",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/grindelwald-be": {
       "hash": "983f128b208fc30a37d9e9fd8ee3b34af898e5997d6172473963c668ffb3781b",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2026-12-28T19:57+08:00"
     },
     "https://www.bergwaldprojekt.ch/en/val-mustair-gr": {
       "hash": "6fc69f963e7a542888c36967689b7749c7ed7e33b35878b1e99fe72a283e646b",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/nature-park-pfyn-finges-vs": {
       "hash": "37fd5325bfecb577ec9bd0c85c43928395b56315d3164011aa76766ab9b096dd",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/montreux-vd": {
       "hash": "507bdb4182ac39c53fe30ae9910b338c47b2c943fc528efc79a1945d5c3f42db",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/naters-valais": {
       "hash": "86b6d63d4b015b99f14b8ccdd6f197e140b1be3aec6d719e98af32e1974d71fe",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://ayfnhq.org/funded-track-spring-korean-culture-camp-2027/": {
       "hash": "2f8273f29f45949c1c49e1974099f1caee2eb107304e202c28a1b4be0aab5851",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Deadline of submission: 10 February 2027 STEP 3 STEP 4 Announcement of phase 1"
     },
     "https://ayfnhq.org/event/scholarship-opportunity-spring-korean-culture-camp-2027/": {
       "hash": "759bd9ffaa4bf1440217e6d09baa62cbf53cae5c9bfdaf2da8c9a523d911f676",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://thecgad.org/gyis/": {
       "hash": "f7a15d818f3df0fa6346be60585d7c1c944dde3abd16915de5cbc69e0fd83af5",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Deadline · 27 January 2027 -- Days : -- Hours : -- Minutes :"
     },
@@ -7585,17 +7585,17 @@ window.CATALOG = {
     },
     "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-1-planning-eligibility": {
       "hash": "d8de3200194a6cb4bbc89f17ad3f085e3a1c33f117ed31f9385f1bedc5f8b77d",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/key-dates-applying-ubc-exchange": {
       "hash": "71c15f569355a8510b77c029d2ab3ccd4e7ac9e177b4986bb2f72c04dfed73af",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://learningabroad.utoronto.ca/inbound-visiting/inbound-exchange/how-do-i-apply/": {
       "hash": "837691b0443a7c11df1cdb0b632f5783d94b0a6be5ccd6d07c3a13122170e7eb",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://study.unimelb.edu.au/how-to-apply/international-exchange-and-study-abroad": {
@@ -7609,73 +7609,73 @@ window.CATALOG = {
     },
     "https://study.anu.edu.au/related-information/exchange-and-study-abroad": {
       "hash": "11235dda1087ebb3d1536e6e322ded47a12f6f4f63e9aced76c85618ab43e2c7",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.auckland.ac.nz/en/study/international-students/study-options-for-international-students/study-abroad-and-exchange/study-abroad-programme-options/study-abroad-and-exchange/guide-to-applying.html": {
       "hash": "76924d7ead4299631eb45d1404cd89c32334d2b13e0cf43aefaf1246cd5de282",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.auckland.ac.nz/en/study/international-students/study-options-for-international-students/study-abroad-and-exchange/study-abroad-programme-options/study-abroad-and-exchange/costs-and-fees.html": {
       "hash": "96736e0757e7e1a5ba517b6310462c24f849b39745003a947afe7be83666fc89",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.u-tokyo.ac.jp/en/academics/ustep-type-u.html": {
       "hash": "c161b91f7b899e4a7e34dd1762d1b04d0c8b8f1e34aeeac10b707fb11557eb1d",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "deadline. *For TOEFL iBT tests taken on or after January 21, 2026, the required"
     },
     "https://www.u-tokyo.ac.jp/en/academics/ustep-type-g.html": {
       "hash": "694c3d070cee19dd14f793d427bb9a00ab9ed5463c73cfb635b0272f99983fbd",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/non-degree-programs/exchange-students": {
       "hash": "2fa2cdd1cb4923f8649bef98bd031afd0eb3686faddd804cd01be4fcca79b1c1",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://en.snu.ac.kr/admission/overview/faq/exchange": {
       "hash": "482588c564cbe63b7a34762b01fe265bc5b6bf51db5cbc1fa71a8116d9835ac1",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://en-cdn.snu.ac.kr/admission/exchange/programs": {
       "hash": "3d60280b7870bab34f23329bdbc4bde72825de4ae15d2011b33403a08db39661",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.ntu.edu.sg/education/student-exchanges/exchange-programmes/inbound-programmes": {
       "hash": "ec64adca5fe605a958836f3862199f3f8660511d5b39076472ab946e57013f9e",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://ethz.ch/en/studies/non-degree-courses/exchange/programmes/exchange-programmes/worldwide-programmes.html": {
       "hash": "1909a15236e69b044efec3acfc24db6acfca882af9425a912c511b452df1bcb6",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.global.tum.de/en/global/exchangestudents/general-information-for-international-students/": {
       "hash": "a85b1a49fa213f2df5a7777280c223c6278c8f5b289de636f0d8072972fc6124",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://studies.helsinki.fi/instructions/article/who-can-apply": {
       "hash": "8d826ef27224e73a9bbd2594865504ba5fa5e77624c69e3278f425c52ac5ca72",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2027-01-01T10:57+08:00"
     },
     "https://studies.helsinki.fi/ohjeet/node/1399": {
       "hash": "7c42e00f7e8776195da7d2b5ec756d983424c0916eb97d98fba451adcb02854a",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.ucl.ac.uk/study/international/study-abroad-and-exchange/exchange": {
       "hash": "745b488cdde89d774065abf83811c5114e0722abbc086fdbd36140fdbaed19ba",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://edinburgh-global.ed.ac.uk/study-abroad-in-edinburgh/frequently-asked-questions": {
@@ -7683,22 +7683,22 @@ window.CATALOG = {
     },
     "https://international.au.dk/education/admissions/exchange/admission-to-aarhus-university": {
       "hash": "769d37521468aebe91656c231cf62392ea81de299201c82427d56d387440ba56",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.universite-paris-saclay.fr/en/fact-sheet-2027-2028": {
       "hash": "54dd3f8f0f330c6072a59c528b19a0c2210fd1aa94d46ec081976bec73c42b6c",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.unibo.it/en/study/incoming-outgoing-international-mobility/incoming-exchange-students": {
       "hash": "7413424ec22c2f4d8d9b67dda39534bb4b349eab904e05a3efcb412b9b694c9a",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.unibo.it/en/study/incoming-outgoing-international-mobility/incoming-exchange-students/exchange-students-unibo-and-info-for-partner-universities-student-nominations": {
       "hash": "5ab276e543b5a7f92ab6c33bbd92b9f2f32558c8c5d77e75d390a05c1862811d",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://internationaloffice.usp.br/en/index.php/admissions/studentexchange/": {
@@ -7715,52 +7715,52 @@ window.CATALOG = {
     },
     "https://ie.usst.edu.cn/2026/1217/c8800a377283/page.htm": {
       "hash": "cb1055325c307f3f87487720bdb19a563abbad7f6d9971413cbda185a0028c9a",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.kanazawa-u.ac.jp/en/global-network/study/kuep/": {
       "hash": "d0c1f7eee3e00151fce5fe70ec00e419c00bfdd9517b67697d5a20705c6efd99",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2026-12-28T00:44+08:00"
     },
     "https://shxy.wzu.edu.cn/info/1069/165411.htm": {
       "hash": "3c092ad410bad8ae5a4b9411d43f34a20fab8169b6ad4f85bfea3ee527029abd",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2027-01-01T10:57+08:00"
     },
     "https://www.law.tsinghua.edu.cn/info/1065/20764.htm": {
       "hash": "706a716fc1ec7cbe43ea68775095368e80d878e9cfda8643b565ab5825829660",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/": {
       "hash": "ade2dbdc192861673836c7a836cec8d44c141944613328d2422093ff4cec3cd4",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://ssp.jst.go.jp/en/program/index.html": {
       "hash": "4fa23fd9d5b9a455836ba784bb0f876fc114d2dd91159c01218006c6d1200388",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://ssp.jst.go.jp/media/files/shinsei/2026/cn_guidelines_2026.pdf": {
       "hash": "4f894d84699650ba555b941466a83d5562c752bd345468302f1be51bceb6cee6",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://spxy.shou.edu.cn/2025/0704/c17577a345060/page.htm": {
       "hash": "1c731c11831e4fd8cd388313c2c20152f4383c70e677bfb5fe583265d9f0c852",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://gjjlc.tcu.edu.cn/info/1023/2043.htm": {
       "hash": "402857428928c0ef30a17ac0a26969072a9876b78962660e4144c8b9eeb1d60b",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://global.hainanu.edu.cn/info/1104/16795.htm": {
       "hash": "ef17c0214b74cc56d84567ce57710cfc17a3edc6b20a42810b2a4ad1fa69af74",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2026-12-28T17:33+08:00"
     },
     "https://www.csc.edu.cn/article/4101": {
@@ -7771,59 +7771,59 @@ window.CATALOG = {
     },
     "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/programme-details": {
       "hash": "bff5b6101c14ed9921f0fc2ac9d4a6805b9cb4293a1a7f41102884d6e66e0e5f",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship": {
       "hash": "4371c49fe2a2caf8ee48b73806448dbc52195844277aa189766b31f82369b272",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://phd.ist.ac.at/scientific-internships/": {
       "hash": "e4713d2ea6ea67e3750d49c8bf1dc0e40663bf57e600a2ffe17700f76b35b612",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html": {
       "hash": "96c6a73ecc01223fc2bbc94b743163cbed19d8a73cf741457c3ec09b094b3413",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Deadline The application period is from November 12, 2026 to December 25, 2026 until"
     },
     "https://www.s.u-tokyo.ac.jp/en/utrip/program/schedule.html": {
       "hash": "3150e9599bf0bdd271d8c5d20369c4ef78b57b2fcac341120eae30358c46df44",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.s.u-tokyo.ac.jp/en/utrip/financial-support/": {
       "hash": "7a4138b5cefd0816b2003c6a73f0322ade56cbe0882597490e7e83902009cea9",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html": {
       "hash": "a53308d65342ef3ef417a84f2a8af893a81427a0e41c61968906dadc0bc67e72",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.epfl.ch/schools/sv/education/summer-research-program/how-to-apply/": {
       "hash": "3ee7c65b1e39f01e9007a6a2e37ab09ce76b9518346da7f02e4f5d99e22b4240",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "application are open. Deadline November 15, 2026 – 23:59 CET. Who can apply Students"
     },
     "https://www.epfl.ch/schools/sv/education/summer-research-program/program-description/": {
       "hash": "9f0ee304c9840422cc153b24414920b32b6d3c7e16bec0502baf88aa2fab3881",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.antarcticsciencebursary.org.uk/asi-bursary": {
       "hash": "c0b84fa888535c267f2f086ad7338e8658ad16a6a3bbc33bc4e8b40c022e51cd",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://pole.whu.edu.cn/cn/news/139245.html": {
       "hash": "6956238f1fd5d71f8cee1a6251af8bbe77dafff1d4a21d57843740fe2adfd120",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2026-12-29T12:18+08:00"
     },
     "https://pole.whu.edu.cn/cn/gb_news.php?id=136784&modid=02002": {
@@ -7831,22 +7831,22 @@ window.CATALOG = {
     },
     "https://iaato.org/supporting-science/the-iaato-antarctic-fellowship": {
       "hash": "dbd12120261631d7d30f1501b08c4fab1cac72f24ec00470f0f5af99217194b2",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://iaato.org/supporting-science/the-iaato-antarctic-fellowship/faqs": {
       "hash": "c2611c18cfac0df2e8c1f3b6eb292265b20160a2840f808a3142d7e7ff688c4e",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.ats.aq/devAS/e/Parties/Index": {
       "hash": "2d1159531b70df1960341b942746556ccac84066cd86e447ee419f730450f095",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.comnap.aq/early-career-award": {
       "hash": "f16be8c319bc25167ddad1c759d59173c0f2e20a38cdc1d82962a16bd82bd813",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.ccamlr.org/en/science/ccamlr-scientific-scholarship-scheme": {
@@ -7854,397 +7854,397 @@ window.CATALOG = {
     },
     "https://headwayinstitute.org/global-youth-convention-2027-berlin/": {
       "hash": "a0d6db269c861966fbe01d372023da46988a0cb1057f4897a579adb2df890e8f",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2026-12-31T10:52+08:00",
       "notice": "Deadline · 10 March 2027 Dates June 1-4, 2027 City Berlin Seats 300 Apply"
     },
     "https://headwayinstitute.org/refund-policy/": {
       "hash": "c1ce0ced4456e0b0ebd5f4a087bcc892b4f3283b81b01157339fd4363d2e608e",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://ogps.uk/ydc2027/": {
       "hash": "5f9d4a546bee41ac1a7de52b732636a4d4fb6ae7067dc4af837f360dda72591f",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://ogps.uk/refund-policy/": {
       "hash": "318d6d42d6f5b4a6aa7075b12a3ee0c62e1f94574dcbffa4b97ce3bd77b13026",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://ogps.uk/fac2027/": {
       "hash": "a37a5cc12fab2098b20447ddd872860e0d93218ccf5e3ebec1ac409bab62452b",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "DEADLINE FROM: Your City → TO: Budapest, Hungary Applications Open: 15 NOV 2026 Applications"
     },
     "https://one-future.org/switzerland2027/": {
       "hash": "3148c8cffd63e9797593c1b6bf40abb803f0195580cc558d2829ed079cdd2f3d",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Deadline for funded application seats 25 Feb 2027 -- Days -- Hours -- Minutes"
     },
     "https://one-future.org/refund-cancellation-policy/": {
       "hash": "68bfa997b42b57f576a70596f5009e46ac02b08a2e99bb97a543eda52842d169",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://thegiic.org/global-leaders-forum-2027-geneva/": {
       "hash": "b463bd91c47d3ff21206e706ae5341dbf1b39a44f35191eba8257ac50c0a2c4c",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "deadline: 20 April 2027 · Results: 30 April 2027 Apply Before 20 April →"
     },
     "https://trailteam.is/opportunities/3-week-placements/": {
       "hash": "4d77666fe9f05fa33b3a4aae2e149fdda1ede9990a73f905004cbb4882bdc77f",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://trailteam.is/opportunities/": {
       "hash": "acad6c6cc26cba5cf308c07ed65c0c962c4e5d2ba3e07e39c4c51269f960195c",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://trailteam.is/opportunities/4-week-trailteam-placements/": {
       "hash": "4d77666fe9f05fa33b3a4aae2e149fdda1ede9990a73f905004cbb4882bdc77f",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.taize.fr/en/youth/en": {
       "hash": "57c81ad422b5439939fba2e76905ed8602de07c73501abe39a3418688fe88194",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.taize.fr/en/china": {
       "hash": "9055643650d9f37f4b2ecc3178c7d168542a5a7eb09a15aa0169522be1051915",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.taize.fr/en/become-a-volunteer": {
       "hash": "b1a02cc40bc03ae27212ffd83925b75020cb4fade0f6313b2814f8417a957d4d",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2027-01-01T10:57+08:00"
     },
     "https://www.bergwaldprojekt.ch/en/bannwald-galgenen-sz": {
       "hash": "9df239298ea9bbbd3211a8878c852003172417fb796dcac805f4cd1be6959db9",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/grabs-sg": {
       "hash": "d8363d4597e495bc93cb40462f8d0e22c71ee36e1c6476203355c56175ae129c",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/soazza-gr": {
       "hash": "a563e1cd6f071355c7f06508f0e8115711318948398a349bb6f303bb1036d6dc",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/bregaglia-gr": {
       "hash": "9972b362d0da104259c5991f5c98b08efd1646b9ce0fce1e54793560c5f435ad",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/val-medel-gr": {
       "hash": "ddc4c36df3fcbf681aacf20968a448eda155385ddb2aea068646729dd3451c52",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/avers-gr": {
       "hash": "da30321c7b5d4a24ef194635ce9aa5de558a49bff0bccda43de9e55d85cc8809",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/habkern-be": {
       "hash": "522a2efb2017e61927cea505d83bdb62b9be8c0fe1ab0b8af286b2ad346b84f6",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/elm-gl": {
       "hash": "db263e3a75cdc3ffed532ccd25e207365c7fed2fb0a9426ec4fc0c2f140b4773",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/lutschental-be": {
       "hash": "f773f022097cd45bfd9bb47610a449047d803fbaa13f199911f863033f139537",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/uri-ur": {
       "hash": "5c884f4865ff057654be0417bfb055ba33cedf77d61b533fded7f0c124b2a6e5",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/sumvitg-gr": {
       "hash": "ac9abca4559f2b48d0521e78e9330088d8fe6050afa51b6cc6dac285ee26a7fd",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/trient-vs": {
       "hash": "c255a2454525bf36c027b3d58790f4532168e1c29e027efc95be4046711a7cb6",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/matt-gl": {
       "hash": "59ba951c31e302352fa3479d0972d6a39e725d8d2b7e9092fa48643bd24d7c25",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/jaun-fr": {
       "hash": "619f6bfcafc484d8278399cc58b2c65453de6fa717819f8935aa4c9bc18be1fa",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/entlebuch-lu": {
       "hash": "8f0f1f0ffc692e0313d18736dfc8e3850f4fc7ee8b89d2542b36e3f7b3bce151",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/bedretto-ti": {
       "hash": "da0df019e4dd3dfc721bdda65950bfb95fa005df8576464e6c1ef696271f94f2",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/haslen-gl": {
       "hash": "e0bcff9e0d64b9fa663c6abe39f3380238178f70a4c21c15e13157ab13dcdf75",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/st-stephan-be": {
       "hash": "bb2153694f56031e27ad5664b89f320565bd6d970f1dd236b3268e5802026ca0",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/disentis-gr": {
       "hash": "da8905523a66f509b1be4680f3123d04d256edda53949d0f2398829367cd3803",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/schwagalp-ar": {
       "hash": "26d43d46a76beae1f1583da611c42598697b76b08d07aae3bdbf7333889409b5",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/blonay-st-legier-vaud": {
       "hash": "3de43fb64c73ce6823da17ca6687b490491908cc1bef690e6b2c5a6ce020abf7",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.bergwaldprojekt.ch/en/jura-so": {
       "hash": "fcf25394c2cd276905323106ab69349c6a8b070d52746f8a7f50497e9f07c7c9",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=16": {
       "hash": "d3f9488658b89bbfb58e1c06c6e161597e12e5f7221cda857a9af0f599d3cc98",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/en/wcj_list/": {
       "hash": "bb97ec7884b8d797e48322bfc67d58db7844ac4f0863220c6ccdb719ca2f3742",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=17": {
       "hash": "d3f9488658b89bbfb58e1c06c6e161597e12e5f7221cda857a9af0f599d3cc98",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=18": {
       "hash": "d3f9488658b89bbfb58e1c06c6e161597e12e5f7221cda857a9af0f599d3cc98",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=20": {
       "hash": "d3f9488658b89bbfb58e1c06c6e161597e12e5f7221cda857a9af0f599d3cc98",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=21": {
       "hash": "d3f9488658b89bbfb58e1c06c6e161597e12e5f7221cda857a9af0f599d3cc98",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=22": {
       "hash": "d3f9488658b89bbfb58e1c06c6e161597e12e5f7221cda857a9af0f599d3cc98",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=23": {
       "hash": "d3f9488658b89bbfb58e1c06c6e161597e12e5f7221cda857a9af0f599d3cc98",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=34": {
       "hash": "d3f9488658b89bbfb58e1c06c6e161597e12e5f7221cda857a9af0f599d3cc98",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=36": {
       "hash": "d3f9488658b89bbfb58e1c06c6e161597e12e5f7221cda857a9af0f599d3cc98",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nice1.gr.jp/files/user/reports/NICEprojects2027-Jan-Jun.pdf#page=35": {
       "hash": "d3f9488658b89bbfb58e1c06c6e161597e12e5f7221cda857a9af0f599d3cc98",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.alpbach.org/blog/scholarship-programme": {
       "hash": "013695dcf4eb9b14ae916aef45ceab0716a2c7acff41fb8d1098767389a7e3da",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://summerstudents.desy.de/application/": {
       "hash": "2d8b7b9198efdb344727c4fe8c973e072b4bd254a4bc31e70d4cf77a2812d83e",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Applications are now open and will remain open until 31 January 2027! A link"
     },
     "https://summerstudents.desy.de/conditions/": {
       "hash": "fde5c6d4aa6a9cc38b819c5ee2320a2d8e4472a271ec1c975aaafc112105d77b",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://summerstudents.desy.de/frequently_asked_questions/": {
       "hash": "722a17ec5cd2526c2eeb096384a1e1154a022d04582a9889f93978a536424c17",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://summerstudents.desy.de/sites/sites_desygroups/sites_extern/site_summerstudents/content/e329742/DESY_Sommerstudenten_PosterA3hoch2027_final.pdf": {
       "hash": "710c20c4855d1c48a18a74198732db05d25edb12915436f3f9931bb1a09c736b",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.jal-foundation.or.jp/en/scholarship/": {
       "hash": "24526562553e55e735e688aa35cac270002162b829d827958c03f7f41861b445",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.jal-foundation.or.jp/en/scholarship/program2026/global/": {
       "hash": "311e91d4f14eeb2fc2f46096faac1313975caf94f32b7a10d52d93937bde911d",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.santafe.edu/engage/learn/programs/undergraduate-complexity-research": {
       "hash": "3d96a0275955d8c168317f075348176b73b3ef1dff4048597907f15071d83a97",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Deadline: January 13 by 4 PM MST Apply Now! Dates & Times May 30"
     },
     "https://apply-sfi.smapply.org/prog/ucr2027/": {
       "hash": "51c151f3bff2a02f67d3e111aa3e5839e89421d6598019be19f1a29692af5ca0",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.santafe.edu/engage/learn/programs/undergraduate-complexity-research/logistics": {
       "hash": "8e0fde8380175c61f310cd4f98e142435168f06a8d9776472d9a78bb7729f23d",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.santafe.edu/engage/learn/programs/undergraduate-complexity-research/faq": {
       "hash": "b9c9d828734a05d07de6cfa8fb37871cacb4add51d196b15286266109a650b10",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.santafe.edu/engage/learn/programs/undergraduate-complexity-research/applying": {
       "hash": "9070001904ed114c12eaae77c48a09cdf61e850f17a640441ab35e7b0bb25644",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nig.ac.jp/en/students/application-guideline/": {
       "hash": "140ace702629b1192a8c4db6384936d9ddc283b79045e759c40e5a4f36b28216",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.nig.ac.jp/en/students/nig-intern/": {
       "hash": "462d367037b6c888d57acd12da0f3db89e14870e75c583dc746eca3b60fa5d3c",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://thecips.org/cwf2027/": {
       "hash": "a7819994e6cbe6d6687e5a6eb08d11b518db9f49245db6e94529421012311d86",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Applications open worldwide Canada World Forum 2027 Young leaders, professionals and changemakers from ac"
     },
     "https://thegyn.org/yef-2027": {
-      "hash": "f0ffa53e77ea673fa0053cc25f7854fe4a5f2ad31ecb2563642c4404d961dda3",
-      "checked": "2027-01-01T13:50+08:00",
-      "changed": "2027-01-01T13:50+08:00",
+      "hash": "7ada5bf023608846cb4c0542886804c12003ab60e664aa673a1617c85a8140f1",
+      "checked": "2027-01-01T14:40+08:00",
+      "changed": "2027-01-01T14:40+08:00",
       "notice": "application fee, paid once · Closes 7 Feb 2027 02 02 Open Reviewed application"
     },
     "https://www.youthassembly.org/scholarships/": {
       "hash": "3bd324c58fc5714d5652ef33fdcaa22512ee35fa00bc562ca3739c82ea916a50",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "",
       "notice": "Applications closed on December 15, 2026. Find out more. 2027 Sir Cyril Taylor Young"
     },
     "https://www.youthassembly.org/scholarships/astrazeneca-2027/": {
       "hash": "3725a1ba0f9b7db0b801196b36d829c75e93be050982269340aa06bb350e0c92",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.wlpi.org/global-leadership-dialogue-2027": {
       "hash": "7d4038b5e35f594fb3aa3b59b24fe93cfe927c2e9065b3115aff5df4b1ce6d75",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2027-01-01T13:50+08:00",
       "notice": "deadline 20 January 2027 Apply before this date Register Now Registration closes in 20"
     },
     "https://www.wlpi.org/fully-funded-registration": {
       "hash": "534762908b839d893ec1824f97c1c4a794d1f8f6967af19797e42b8f2437e6af",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": "2027-01-01T13:50+08:00"
     },
     "https://www.wlpi.org/refund-policy": {
       "hash": "ac87b158167587025d1b8859e36ea88e8207d6be72621d22e467934da1b90cfb",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.isfit.org/": {
       "hash": "1dde7c35cc6b0ca022fc88448710e5c1928be5778bf4b83b3e48829a1c4b3dc2",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.isfit.org/host": {
       "hash": "bf7092f94138a7f09d48d4c0609830b170d06e2320a07432f81852319ce63bc6",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.isfit.org/info": {
       "hash": "f9c6252ed087f87892f404508a88bdeb969ed5b4cbcf1d7ae0727e13fd9aefbd",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://ayfnhq.org/event/fully-funded-opportunity-ayfn-international-youth-future-leaders-camp-2027-in-bali-indonesia/": {
       "hash": "876ddd899d9a17072f8cc4311fc60ec74204accb12245bbe6b5f813c383295e0",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://ayfnhq.org/ayfn-international-youth-future-leader-2027/": {
       "hash": "f8398c913dd53d610f73099938bdb0ef8194c7dd3e1f68d04bbf991a58fd2c12",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://ayfnhq.org/funded-track/": {
       "hash": "484aab0196ca7ee6165356931a64e0260fae43c289c09cdb2112c49f4145faef",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.talktalkkorea.or.kr/": {
       "hash": "90ade33721c1ea22ed1ec825a939f9bdb4059a6bc9af842fad05946ac38ec0d0",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.talktalkkorea.or.kr/blank-4": {
       "hash": "8d714d66d1d8f99eb2140336e9d831815e02c9d0a507971abeb96ae5357f21f9",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     },
     "https://www.talktalkkorea.or.kr/zh/promotionvideo-1-2": {
       "hash": "02193e39bcca2891fb9a56384c00e88de3fab16dcd53d7ff6ec6c3fbec1ea9af",
-      "checked": "2027-01-01T13:50+08:00",
+      "checked": "2027-01-01T14:40+08:00",
       "changed": ""
     }
   }

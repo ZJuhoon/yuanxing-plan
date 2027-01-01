@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2027-01-01T13:50+08:00",
+  "run": "2027-01-01T14:39+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -84,7 +84,7 @@ window.DISCOVERY = {
     {
       "source": "www.youthbreaktheboundaries.com/feed/",
       "count": 0,
-      "latest": "2026-12-31",
+      "latest": "2027-01-01",
       "stale": false,
       "lastOK": "2027-01-01",
       "failedDays": 0
@@ -284,7 +284,7 @@ window.DISCOVERY = {
     {
       "source": "www.touteleurope.eu/feed/",
       "count": 0,
-      "latest": "2026-12-30",
+      "latest": "2027-01-01",
       "stale": false,
       "lastOK": "2027-01-01",
       "failedDays": 0
@@ -1364,7 +1364,7 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2027-01-01",
-      "contentId": "6a2c7b94f59b0011c336f07235b0078c78717496c7ed42798047a446c6850e85",
+      "contentId": "0d60fcb0def86b72408c16e12cc1deee6af0b8ce531dae863ccddeee2c4232c5",
       "found": "2027-01-01"
     },
     {
