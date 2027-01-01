@@ -1,12 +1,12 @@
 window.DISCOVERY = {
-  "run": "2026-12-31T10:52+08:00",
+  "run": "2027-01-01T10:56+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
-      "count": 6,
-      "latest": "2026-12-29",
+      "count": 7,
+      "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -14,7 +14,7 @@ window.DISCOVERY = {
       "count": 2,
       "latest": "2026-12-30",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -22,7 +22,7 @@ window.DISCOVERY = {
       "count": 3,
       "latest": "2026-12-28",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -30,15 +30,15 @@ window.DISCOVERY = {
       "count": 4,
       "latest": "2026-12-30",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/feed/",
-      "count": 1,
-      "latest": "2026-12-30",
+      "count": 0,
+      "latest": "2027-01-01",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -46,31 +46,31 @@ window.DISCOVERY = {
       "count": 3,
       "latest": "2026-12-23",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "opportunitiesforyouth.org/category/training/feed/",
       "count": 4,
-      "latest": "2026-12-30",
+      "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "oyaop.com/feed/",
-      "count": 0,
-      "latest": "2026-12-30",
+      "count": 1,
+      "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "www.opportunitiescircle.com/feed/",
-      "count": 2,
-      "latest": "2026-12-30",
+      "count": 1,
+      "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -78,23 +78,23 @@ window.DISCOVERY = {
       "count": 2,
       "latest": "2026-12-28",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "www.youthbreaktheboundaries.com/feed/",
       "count": 0,
-      "latest": "2026-12-30",
+      "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "www.scholarshipregion.com/feed/",
       "count": 0,
-      "latest": "2026-12-30",
+      "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -102,15 +102,15 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-30",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "opportunitydesk.org/feed/",
-      "count": 2,
-      "latest": "2026-12-30",
+      "count": 0,
+      "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -118,7 +118,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-11",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -126,7 +126,7 @@ window.DISCOVERY = {
       "count": 2,
       "latest": "2026-12-27",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -134,7 +134,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-09",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -142,23 +142,23 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-18",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "www.profellow.com/feed/",
       "count": 0,
-      "latest": "2026-12-22",
+      "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "scholarshipunion.com/feed/",
-      "count": 0,
-      "latest": "2026-12-30",
+      "count": 1,
+      "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -166,7 +166,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-18",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -174,7 +174,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-22",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -182,7 +182,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-28",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -190,7 +190,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-25",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -198,7 +198,7 @@ window.DISCOVERY = {
       "count": 2,
       "latest": "2026-12-18",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -206,15 +206,15 @@ window.DISCOVERY = {
       "count": 4,
       "latest": "2026-12-10",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "www.scambieuropei.info/feed/",
-      "count": 2,
-      "latest": "2026-12-30",
+      "count": 1,
+      "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -222,7 +222,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-29",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -230,7 +230,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-07",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -238,15 +238,15 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-28",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "scholarshipscorner.website/feed/",
-      "count": 1,
-      "latest": "2026-12-29",
+      "count": 0,
+      "latest": "2026-12-31",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -254,7 +254,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-16",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -262,7 +262,7 @@ window.DISCOVERY = {
       "count": 1,
       "latest": "2026-12-15",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -270,7 +270,7 @@ window.DISCOVERY = {
       "count": 5,
       "latest": "2026-11-15",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -278,7 +278,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-10-27",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -286,7 +286,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": "2026-12-30",
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -294,7 +294,7 @@ window.DISCOVERY = {
       "count": 5,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -302,7 +302,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -310,7 +310,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -318,7 +318,7 @@ window.DISCOVERY = {
       "count": 2,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -326,7 +326,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -334,7 +334,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -342,7 +342,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -350,7 +350,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -358,7 +358,7 @@ window.DISCOVERY = {
       "count": 2,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -366,7 +366,7 @@ window.DISCOVERY = {
       "count": 0,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -374,7 +374,7 @@ window.DISCOVERY = {
       "count": 45,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -382,7 +382,7 @@ window.DISCOVERY = {
       "count": 34,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -390,15 +390,15 @@ window.DISCOVERY = {
       "count": 18,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
       "source": "www.opportunitiescircle.com/sitemap_index.xml",
-      "count": 17,
+      "count": 18,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -406,7 +406,7 @@ window.DISCOVERY = {
       "count": 36,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     },
     {
@@ -414,7 +414,7 @@ window.DISCOVERY = {
       "count": 35,
       "latest": null,
       "stale": false,
-      "lastOK": "2026-12-31",
+      "lastOK": "2027-01-01",
       "failedDays": 0
     }
   ],
@@ -494,7 +494,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "be980d9a7b5a87c51e99b032d25150d0da26935c677a4a64931525294956279e",
       "found": "2026-12-27"
     },
@@ -877,7 +877,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "e5895f35d3d9944b3f6f5b652765013f739dec3f8aaefcfd60675410260df903",
       "found": "2026-12-28"
     },
@@ -962,6 +962,37 @@ window.DISCOVERY = {
       "found": "2026-12-31"
     },
     {
+      "title": "GIGA International Summer School 2027 in Germany | Fully Funded",
+      "url": "https://scholarshipunion.com/giga-international-summer-school-2027/",
+      "source": "scholarshipunion.com",
+      "published": "2026-12-31",
+      "kind": "短期游学",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [
+        "博士生"
+      ],
+      "studentHint": true,
+      "periods": [
+        [
+          "2027-08-23",
+          "2027-08-27"
+        ]
+      ],
+      "age": "年龄待核实",
+      "deadline": "2027-01-15",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": true,
+      "round": false,
+      "checked": "2027-01-01",
+      "contentId": "dd049e9fa2019556077d71615b3afb9784f7d58fe39fd3f4e1c4ba2e73c6bb57",
+      "found": "2026-12-31"
+    },
+    {
       "title": "KISSINGER SUMMER ACADEMY 2027 IN ENGLAND: FULLY FUNDED ONE-WEEK INTERNATIONAL PROGRAMME ON NUCLEAR WEAPONS, GLOBAL SECURITY AND GRAND STRATEGY AT JOHNS HOPKINS UNIVERSITY",
       "url": "https://opportunitiesforyouth.org/2026/12/30/kissinger-summer-academy-2027-in-england-fully-funded-one-week-international-programme-on-nuclear-weapons-global-security-and-grand-strategy-at-johns-hopkins-university/",
       "source": "opportunitiesforyouth.org",
@@ -990,7 +1021,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "53341e4ca83999c217a95c60dbbc1d0cb205c675364de8250a3f1559b49146b5",
       "found": "2026-12-31"
     },
@@ -1151,7 +1182,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "b183f3e55795a659be01f4a29c29fe75342533a102717b361da9b41615b983f3",
       "found": "2026-12-27"
     },
@@ -1258,7 +1289,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "1ce4ed1f2aa0d15e209fde1ad8f5fe5a58dde953fb3daa2256abff73ad0bf44b",
       "found": "2026-12-31"
     },
@@ -1313,6 +1344,30 @@ window.DISCOVERY = {
       "found": "2026-12-28"
     },
     {
+      "title": "GLF Landscape Leadership Camp 2027 in Africa, Kenya | Apply Now",
+      "url": "https://oyaop.com/opportunity/conferences/glf-landscape-leadership-camp-2027-in-africa-kenya-apply-now/",
+      "source": "oyaop.com",
+      "published": "2026-12-31",
+      "kind": "青年论坛",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "18–35 岁？",
+      "deadline": "2027-01-11",
+      "globalHint": true,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": false,
+      "round": false,
+      "checked": "2027-01-01",
+      "contentId": "2cc72661ab2e50702402065a3c4efeff5fdf4e901b37f5d2be5a6d5a5cf7ecec",
+      "found": "2027-01-01"
+    },
+    {
       "title": "Human Rights Summit 2027 in Canada (Fully Funded)",
       "url": "https://opportunitiescorners.com/human-rights-summit-2027-in-canada/",
       "source": "opportunitiescorners.com",
@@ -1340,35 +1395,6 @@ window.DISCOVERY = {
       "checked": "2026-12-29",
       "contentId": "90a0c01d25bd664766013b5c2922ffaaf2e3d5ac53af761cc77806b342e48556",
       "found": "2026-12-29"
-    },
-    {
-      "title": "GIGA International Summer School 2027 in Germany | Fully Funded",
-      "url": "https://www.opportunitiescircle.com/giga-international-summer-school/",
-      "source": "opportunitiescircle.com",
-      "published": "2026-12-30",
-      "kind": "短期游学",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": false,
-      "levels": [],
-      "studentHint": false,
-      "periods": [
-        [
-          "2027-08-23",
-          "2027-08-27"
-        ]
-      ],
-      "age": "年龄待核实",
-      "deadline": "",
-      "globalHint": false,
-      "fee": false,
-      "flight": false,
-      "bed": true,
-      "meals": true,
-      "round": false,
-      "checked": "2026-12-31",
-      "contentId": "380e8d73119a742f4433e76f9e4d30e56399f1d1c5a42dd7ccd85f5bd4770ea8",
-      "found": "2026-12-31"
     },
     {
       "title": "Arte dopo la guerra: 3 residenze in Bulgaria e Polonia per artisti e operatori culturali",
@@ -1462,7 +1488,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "93d566013f6d4b9ec5b4852442964db438732559106992708036b852803fc07c",
       "found": "2026-12-27"
     },
@@ -1491,7 +1517,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "81d3011f2326c6b6f71dbc764feabc9a5169e04021f34f7ec3c31823204de938",
       "found": "2026-12-27"
     },
@@ -1515,7 +1541,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "08df008676f9a8b887a6109f8c54f042966c61ea12972905c0a6e50d93975155",
       "found": "2026-12-27"
     },
@@ -1544,6 +1570,30 @@ window.DISCOVERY = {
       "found": "2026-12-27"
     },
     {
+      "title": "Volunteer at a 500-year-old farmhouse in rural France",
+      "url": "https://voluntouring.org/2026/12/31/farmhouse-volunteering-rural-france/",
+      "source": "voluntouring.org",
+      "published": "2026-12-31",
+      "kind": "国际志愿者",
+      "selfFlight": false,
+      "studentOnly": false,
+      "chinaSignal": false,
+      "levels": [],
+      "studentHint": false,
+      "periods": [],
+      "age": "年龄待核实",
+      "deadline": "",
+      "globalHint": false,
+      "fee": false,
+      "flight": false,
+      "bed": true,
+      "meals": false,
+      "round": false,
+      "checked": "2027-01-01",
+      "contentId": "a7cba9d9870acf79df8572be75335ab5c1fe19a49275efd587183a661482cd79",
+      "found": "2027-01-01"
+    },
+    {
       "title": "The UNIDIR Women in AI Bootcamp 2027: Nairobi edition for women diplomats and government representatives.",
       "url": "https://opportunityforafrica.org/jobs/the-unidir-women-in-ai-bootcamp-2027-nairobi-edition-for-women-diplomats-and-government-representatives/",
       "source": "opportunityforafrica.org",
@@ -1563,7 +1613,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "176b7eb07a083d6b3098f78ebca23605c8f0f12a9f25845bb9dcd8e26e3c673f",
       "found": "2026-12-28"
     },
@@ -1645,7 +1695,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "38ea0d7f509c0c296ede0df9a4cbe0492ae852b3c32e6892b22043063647c676",
       "found": "2026-12-31"
     },
@@ -1669,7 +1719,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "e0a90f35090620db3c20ba4b9b1732be4d9290a3fa2d94389aa3f804512755f3",
       "found": "2026-12-31"
     },
@@ -1722,32 +1772,8 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "683b4e05e2983543c991bf148bb20f68fcff59696f76787baffc9fca8aa8632a",
-      "found": "2026-12-27"
-    },
-    {
-      "title": "Volunteer programs in Serbia: funded projects and low-cost workcamps",
-      "url": "https://voluntouring.org/2026/12/20/volunteer-programs-in-serbia/",
-      "source": "voluntouring.org",
-      "published": "2026-12-20",
-      "kind": "国际志愿者",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": false,
-      "levels": [],
-      "studentHint": false,
-      "periods": [],
-      "age": "18–30 岁？",
-      "deadline": "2026-12-31",
-      "globalHint": false,
-      "fee": true,
-      "flight": false,
-      "bed": true,
-      "meals": true,
-      "round": false,
-      "checked": "2026-12-31",
-      "contentId": "048301d3c0f4550334e30ed237987704834cb13de18db80e0e7fe59ba7168bc5",
       "found": "2026-12-27"
     },
     {
@@ -1770,7 +1796,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "6f33db9b7a81fce0418117aa6c32784ef3d4243d8f5948925db21b468917d797",
       "found": "2026-12-28"
     },
@@ -1794,7 +1820,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "0d33b5ba6a45d1b8e95ca955cf05803a4095eb50446b943e8b50d88915855a56",
       "found": "2026-12-28"
     },
@@ -1842,7 +1868,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "0687438c6028f883f40707dc0c4d666f47d5a0236424fd38a79b9a098da75732",
       "found": "2026-12-28"
     },
@@ -1866,7 +1892,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "46b2c2eadf32ec0963c17a3ac5e2070ada6dc2c3c3e1f1075f1cfd92a729b141",
       "found": "2026-12-28"
     },
@@ -1890,7 +1916,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "0f2ac1b6feef40920e708955f3108e6c1f350cd53bf8ffbca593f32be8a9e508",
       "found": "2026-12-28"
     },
@@ -1938,7 +1964,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "5f4306959a24ebcd9f9b3d1dd37176bd76ac2c4fd88b612bc8eb250316d21c37",
       "found": "2026-12-27"
     },
@@ -1962,7 +1988,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "cf54e503b9ddf47eddafb53823cc9d032efe5d1a439f375e118d41b053f04cd7",
       "found": "2026-12-28"
     },
@@ -1986,33 +2012,9 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "a6cf0de075c2fc749e8ca942f01c89bae6b93201d52020f773e83d57dd5c1780",
       "found": "2026-12-28"
-    },
-    {
-      "title": "2027 Ocean Decade Conference in Rio de Janeiro, Brazil: Registration, Travel Support, Key Dates and Participation Opportunities",
-      "url": "https://opportunitiesforyouth.org/2026/12/02/2027-ocean-decade-conference-in-rio-de-janeiro-brazil-registration-travel-support-key-dates-and-participation-opportunities/",
-      "source": "opportunitiesforyouth.org",
-      "published": "2026-12-02",
-      "kind": "青年论坛",
-      "selfFlight": false,
-      "studentOnly": false,
-      "chinaSignal": false,
-      "levels": [],
-      "studentHint": false,
-      "periods": [],
-      "age": "年龄待核实",
-      "deadline": "",
-      "globalHint": false,
-      "fee": false,
-      "flight": false,
-      "bed": false,
-      "meals": false,
-      "round": false,
-      "checked": "2026-12-31",
-      "contentId": "ba02c53de5880ec9e392a48b315e92d3d729bbd0928b15de5e106bdbdbef16c9",
-      "found": "2026-12-27"
     },
     {
       "title": "What Actually Happens After You Attend an International Youth Forum?",
@@ -2034,7 +2036,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "9d7b44dc02488f6717a07c25ee72e8f07657218735a881538efca2f604b651c9",
       "found": "2026-12-28"
     },
@@ -2058,7 +2060,7 @@ window.DISCOVERY = {
       "bed": true,
       "meals": true,
       "round": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "19306b16823b6b27a0fe901cc9c8e1795fc8ef61e8b32e9be53d622192662df3",
       "found": "2026-12-28"
     },
@@ -2082,7 +2084,7 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "333cc125033749569220dab976140d792224601dc2cb1e4b81100934f0613fd0",
       "found": "2026-12-28"
     },
@@ -2106,12 +2108,22 @@ window.DISCOVERY = {
       "bed": false,
       "meals": false,
       "round": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "contentId": "54ba309e83822ed4d6e824e49582d5fb68668a09dfa302391188a0ef23292d01",
       "found": "2026-12-28"
     }
   ],
   "history": [
+    {
+      "key": "https://voluntouring.org/2026/12/20/volunteer-programs-in-serbia/|2026-12-31",
+      "lane": "每日发现",
+      "title": "Volunteer programs in Serbia: funded projects and low-cost workcamps",
+      "original": "Volunteer programs in Serbia: funded projects and low-cost workcamps",
+      "levels": [],
+      "url": "https://voluntouring.org/2026/12/20/volunteer-programs-in-serbia/",
+      "deadline": "2026-12-31",
+      "periods": []
+    },
     {
       "key": "https://scholarshipscorner.website/young-economic-forum/|2026-12-30",
       "lane": "每日发现",
@@ -2129,8 +2141,8 @@ window.DISCOVERY = {
     }
   ],
   "scan": {
-    "candidates": 65,
-    "merged": 0,
+    "candidates": 66,
+    "merged": 1,
     "held": 54,
     "campus": 10
   },
