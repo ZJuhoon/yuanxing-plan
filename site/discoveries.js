@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2027-01-01T10:56+08:00",
+  "run": "2027-01-01T13:50+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -60,7 +60,7 @@ window.DISCOVERY = {
     {
       "source": "oyaop.com/feed/",
       "count": 1,
-      "latest": "2026-12-31",
+      "latest": "2027-01-01",
       "stale": false,
       "lastOK": "2027-01-01",
       "failedDays": 0
@@ -91,7 +91,7 @@ window.DISCOVERY = {
     },
     {
       "source": "www.scholarshipregion.com/feed/",
-      "count": 0,
+      "count": 1,
       "latest": "2026-12-31",
       "stale": false,
       "lastOK": "2027-01-01",
@@ -156,7 +156,7 @@ window.DISCOVERY = {
     {
       "source": "scholarshipunion.com/feed/",
       "count": 1,
-      "latest": "2026-12-31",
+      "latest": "2027-01-01",
       "stale": false,
       "lastOK": "2027-01-01",
       "failedDays": 0
@@ -1364,7 +1364,7 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2027-01-01",
-      "contentId": "2cc72661ab2e50702402065a3c4efeff5fdf4e901b37f5d2be5a6d5a5cf7ecec",
+      "contentId": "6a2c7b94f59b0011c336f07235b0078c78717496c7ed42798047a446c6850e85",
       "found": "2027-01-01"
     },
     {
