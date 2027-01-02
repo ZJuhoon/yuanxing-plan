@@ -1,0 +1,28 @@
+header .bar nav{flex:1;min-width:0}
+#jMenu{font-size:14px;color:#086650;white-space:nowrap}
+#jLinks:not([hidden]){position:absolute;top:100%;left:4%;width:92%;background:white;z-index:20;display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:6px;padding:14px;box-shadow:0 12px 36px #193c3626;border-radius:0 0 16px 16px;max-height:66vh;overflow:auto}
+#jLinks>*{padding:11px 4px;background:#edf6f2;text-align:center;border-radius:9px;font-size:14px;color:#17644d}
+#journey{padding:24px 0 110px;line-height:1.65;color:#163d36}
+.jHero,.jRow{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.jHero{background:linear-gradient(104deg,#d9f1e7,#f8eed3);padding:26px;border-radius:20px;margin-bottom:10px}
+#journey h1{font-size:clamp(25px,3vw,38px);line-height:1.3;margin:6px 0}
+#journey h2{font-size:21px;margin:8px 0}
+.jGrid{display:grid;grid-template-columns:minmax(0,35%) minmax(0,1fr);gap:20px;align-items:start;margin-top:18px}
+.jGrid>section,.jGrid>aside{min-width:0;background:white;padding:22px;border:1px solid #dce8e4;border-radius:18px;overflow-wrap:anywhere}
+#journey small{display:block;color:#536c64;font-size:13px}
+#journey label{display:block;margin:8px 0 12px;font-size:14px;font-weight:600}
+#journey select,#journey textarea,#journey input:not([type=checkbox]){display:block;margin-top:5px;width:100%;min-width:0;max-width:100%;border:1px solid #ccdfd6;background:#fcfefd;border-radius:10px;padding:11px;font:inherit;font-size:14px;font-weight:400;color:inherit}
+#journey textarea{height:76px;resize:vertical}
+#journey input[type=checkbox]{width:16px;height:16px;vertical-align:middle;accent-color:#086650}
+#journey button{font-weight:600;font-size:14px;padding:10px 12px;border-radius:10px;color:#086650;text-align:left}
+#journey button[aria-pressed=true],#journey .jPrimary{background:#086650;color:white}
+#journey button:disabled{opacity:.5}
+#journey #jFilter{width:auto}
+#jPicks button,#jFeed [data-open]{display:block;width:100%;background:#eef7f3;margin:9px 0}
+#journey article{padding:15px 0;border-top:1px solid #e2ece6;font-size:14px}
+.jTip,#jDraft{background:#f9f5e9;border-radius:12px;padding:14px;white-space:pre-wrap}
+#journey [data-unsub],#journey #jDelete{color:#95451f}
+@media(min-width:901px){.atGate{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:900px){header .bar{display:grid;grid-template-columns:1fr auto auto;height:auto;padding-top:9px}header .bar nav{grid-column:1/-1;grid-row:2;height:42px;width:100%}#jMenu{grid-row:1;grid-column:2}header #help{grid-row:1;grid-column:3}.jGrid{grid-template-columns:minmax(0,1fr)}.jHero,.jGrid>section,.jGrid>aside{padding:15px}}
+@media(max-width:370px){header #help,#jMenu{font-size:12px}.bar .brand{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*{transition:none!important;animation:none!important}}
