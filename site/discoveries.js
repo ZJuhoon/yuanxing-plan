@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2027-01-02T10:46+08:00",
+  "run": "2027-01-02T14:29+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -36,7 +36,7 @@ window.DISCOVERY = {
     {
       "source": "opportunitiesforyouth.org/feed/",
       "count": 0,
-      "latest": "2027-01-01",
+      "latest": "2027-01-02",
       "stale": false,
       "lastOK": "2027-01-02",
       "failedDays": 0
@@ -156,7 +156,7 @@ window.DISCOVERY = {
     {
       "source": "scholarshipunion.com/feed/",
       "count": 0,
-      "latest": "2027-01-01",
+      "latest": "2027-01-02",
       "stale": false,
       "lastOK": "2027-01-02",
       "failedDays": 0
@@ -347,11 +347,11 @@ window.DISCOVERY = {
     },
     {
       "source": "abroad.bit.edu.cn/xwtz/index.htm",
-      "count": null,
+      "count": 0,
       "latest": null,
       "stale": false,
       "lastOK": "2027-01-02",
-      "failedDays": 1
+      "failedDays": 0
     },
     {
       "source": "fao.sdust.edu.cn/",
@@ -1364,7 +1364,7 @@ window.DISCOVERY = {
       "meals": false,
       "round": false,
       "checked": "2027-01-02",
-      "contentId": "efaa436bca1b4365771f2df5a107fcd435e25864941b21ca1d1eeb0a595e8bd2",
+      "contentId": "6798c3b63d1e7b9d2711a3b03d3aa897158f98d81cf8c90639bc15b8f191e1f2",
       "found": "2027-01-01"
     },
     {
