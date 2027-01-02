@@ -1,5 +1,5 @@
 window.DISCOVERY = {
-  "run": "2027-01-02T14:48+08:00",
+  "run": "2027-01-02T15:08+08:00",
   "feeds": [
     {
       "source": "www.voluntouring.org/feed/",
@@ -67,8 +67,8 @@ window.DISCOVERY = {
     },
     {
       "source": "www.opportunitiescircle.com/feed/",
-      "count": 1,
-      "latest": "2027-01-01",
+      "count": 0,
+      "latest": "2027-01-02",
       "stale": false,
       "lastOK": "2027-01-02",
       "failedDays": 0
@@ -395,7 +395,7 @@ window.DISCOVERY = {
     },
     {
       "source": "www.opportunitiescircle.com/sitemap_index.xml",
-      "count": 18,
+      "count": 19,
       "latest": null,
       "stale": false,
       "lastOK": "2027-01-02",
