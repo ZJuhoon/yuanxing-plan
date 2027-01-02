@@ -1,0 +1,8 @@
+.yxLang{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap;padding:5px 4%;background:#edf6f1;color:#155344;font:13px/1.45 system-ui}
+.yxLang select,.yxLang button{font:inherit;background:white;color:#114d3c;border:1px solid #c5dcd1;border-radius:7px;padding:4px 7px}
+.yxLang span:empty{display:none}
+html:not(:lang(zh)) .voyage h1{font-size:clamp(28px,4vw,54px);letter-spacing:0}
+html:not(:lang(zh)) button{overflow-wrap:anywhere}
+html:not(:lang(zh)) .bar nav button{overflow-wrap:normal}
+@media(max-width:760px){.yxLang{justify-content:center;gap:5px}.yxLang span{width:100%;text-align:center;font-size:11px}html:not(:lang(zh)) .dock{font-size:12px}html:not(:lang(zh)) .atGate button{font-size:12px}}
+html:not(:lang(zh)) .myGate{gap:15px;flex-wrap:wrap;text-align:left}html:not(:lang(zh)) .myGate span{margin-left:auto}
